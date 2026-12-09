@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109569657946730956",
+    "created_at": "2026-10-12T08:59:35.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:59:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109569657946730956"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Fennel_Homura/…",
+          "end": 79,
+          "expanded_url": "https://twitter.com/Fennel_Homura/status/2109114808603951271",
+          "start": 56,
+          "url": "https://t.co/67AfGrgMuO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109569657946730956",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109114808603951271",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "反对鸦片，就是反对在南泥湾种罂粟赚外汇的中国红色政权！就是反对党！反对人民！你这个万恶的资产阶级传话筒，反动派 https://t.co/67AfGrgMuO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109569657946730956",
+        "created_at": "2026-10-12T08:59:35.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:59:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109569657946730956"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Fennel_Homura/…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/Fennel_Homura/status/2109114808603951271",
+              "start": 56,
+              "url": "https://t.co/67AfGrgMuO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109569657946730956",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109114808603951271",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "反对鸦片，就是反对在南泥湾种罂粟赚外汇的中国红色政权！就是反对党！反对人民！你这个万恶的资产阶级传话筒，反动派 https://t.co/67AfGrgMuO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1737507370031611904",
+        "conversation_id": "2108853623002407206",
+        "created_at": "2026-10-11T02:52:10.000Z",
+        "display_text_range": [
+          17,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:52:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109114808603951271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1624480657929043968",
+              "start": 0,
+              "username": "shirokanearashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109114808603951271",
+        "in_reply_to_user_id": "1624480657929043968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 166,
+          "like_count": 4,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108853623002407206",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shirokanearashi 就是因为毒品，中国的国难国耻才开始的。看到你说这句话，我感觉中国的青年真是有了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109569657946730956",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 185,
+          "like_count": 10444,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 981
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T16:17:08.000Z",
+        "description": "我其实很可爱的\n\n出生于2016年\n原则：生命❤️理性💡希望🎆尊重🫡\nMBTI：ENTP\n去糖MTF\n新跨圈运动发起者\nSu8Cents工程创立者\n右倾社会民主主义者\n见人能不能离我远一点",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "drive.google.com/file/d/1CY004X…",
+                "end": 23,
+                "expanded_url": "https://drive.google.com/file/d/1CY004XWvhZyKwha_wPI0Ok_xxrzsVzoC",
+                "start": 0,
+                "url": "https://t.co/5pabDOvRbp"
+              }
+            ]
+          }
+        },
+        "id": "1737507370031611904",
+        "is_identity_verified": false,
+        "location": "93min抵达",
+        "most_recent_tweet_id": "2109526725915033801",
+        "name": "晓虹焰🌹🇹🇼🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2109128444823158844",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737507370031611904/1786456348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099521324117016577/8OIz4CpF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 464,
+          "following_count": 523,
+          "like_count": 3043,
+          "listed_count": 2,
+          "media_count": 173,
+          "tweet_count": 2115
+        },
+        "url": "https://t.co/5pabDOvRbp",
+        "username": "Fennel_Homura",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-11T18:49:21.000Z",
+        "description": "LUCA的附庸\n非二元\n我是疯了的人类，人类是疯了的动物",
+        "id": "1624480657929043968",
+        "is_identity_verified": false,
+        "location": "桶子与盒子之间",
+        "most_recent_tweet_id": "2109567911992144273",
+        "name": "白金岚🏴‍☠️#箕宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1624480657929043968/1772989045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107423836832722944/QVoKcPoj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 432,
+          "like_count": 1052,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 341
+        },
+        "url": "",
+        "username": "shirokanearashi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

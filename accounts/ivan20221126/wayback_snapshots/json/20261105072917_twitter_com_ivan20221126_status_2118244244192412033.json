@@ -1,0 +1,470 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117872516920225792"
+      ],
+      "media_source_tweet_id": [
+        "2117872561694691357"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2118244244192412033",
+    "created_at": "2026-11-05T07:29:17.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:29:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118244244192412033"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1647759527767420929",
+          "start": 3,
+          "username": "bobatesomemayo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GwCt9F5YEz",
+          "end": 43,
+          "expanded_url": "https://x.com/bobatesomemayo/status/2117872561694691357/video/1",
+          "media_key": "13_2117872516920225792",
+          "start": 20,
+          "url": "https://t.co/GwCt9F5YEz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118244244192412033",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2117872516920225792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 723
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117872561694691357",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bobatesomemayo: https://t.co/GwCt9F5YEz"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22600,
+        "height": 328,
+        "media_key": "13_2117872516920225792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117872516920225792/img/K2jzsdyqFrMET4tY.jpg",
+        "public_metrics": {
+          "view_count": 133703
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117872516920225792/vid/avc1/474x270/76WMoQ-Rlyhg4tYy.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117872516920225792/vid/avc1/576x328/Cbpm-MPxcHAuWfzJ.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117872516920225792/pl/8JQ8SXVOu4Dutrx7.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117872516920225792"
+          ],
+          "media_source_tweet_id": [
+            "2117872561694691357"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2118244244192412033",
+        "created_at": "2026-11-05T07:29:17.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:29:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118244244192412033"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1647759527767420929",
+              "start": 3,
+              "username": "bobatesomemayo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GwCt9F5YEz",
+              "end": 43,
+              "expanded_url": "https://x.com/bobatesomemayo/status/2117872561694691357/video/1",
+              "media_key": "13_2117872516920225792",
+              "start": 20,
+              "url": "https://t.co/GwCt9F5YEz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118244244192412033",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117872516920225792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 723
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117872561694691357",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bobatesomemayo: https://t.co/GwCt9F5YEz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117872516920225792"
+          ]
+        },
+        "author_id": "1647759527767420929",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117872561694691357",
+        "created_at": "2026-11-04T06:52:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:52:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117872561694691357"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GwCt9F5YEz",
+              "end": 23,
+              "expanded_url": "https://x.com/bobatesomemayo/status/2117872561694691357/video/1",
+              "media_key": "13_2117872516920225792",
+              "start": 0,
+              "url": "https://t.co/GwCt9F5YEz"
+            },
+            {
+              "display_url": "x.com/GamingFan272/s…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/GamingFan272/status/2117802766362153237",
+              "start": 24,
+              "url": "https://t.co/lSX0GKFZWN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117872561694691357",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117872516920225792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2095,
+          "impression_count": 182245,
+          "like_count": 8430,
+          "quote_count": 8,
+          "reply_count": 32,
+          "retweet_count": 723
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117802766362153237",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/GwCt9F5YEz https://t.co/lSX0GKFZWN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2118244244192412033",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 185,
+          "like_count": 11700,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1105
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-17T00:31:08.000Z",
+        "description": "i do stuff sometimes. im a minor, don't be weird",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bobatesomemayo.neocities.org",
+                "end": 23,
+                "expanded_url": "https://bobatesomemayo.neocities.org/",
+                "start": 0,
+                "url": "https://t.co/rUKFHw6Oxb"
+              }
+            ]
+          }
+        },
+        "id": "1647759527767420929",
+        "is_identity_verified": false,
+        "location": "Apollo 12 S-IVB, HCO",
+        "most_recent_tweet_id": "2118149461461360654",
+        "name": "bobatesomemayo",
+        "pinned_tweet_id": "2088118027959026070",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647759527767420929/1738647779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007129823802474496/CbEJNp98_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1109,
+          "following_count": 1817,
+          "like_count": 90091,
+          "listed_count": 11,
+          "media_count": 2176,
+          "tweet_count": 10518
+        },
+        "url": "https://t.co/rUKFHw6Oxb",
+        "username": "bobatesomemayo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

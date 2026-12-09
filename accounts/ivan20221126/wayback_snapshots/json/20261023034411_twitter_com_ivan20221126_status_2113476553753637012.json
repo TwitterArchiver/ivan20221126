@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2113476553753637012",
+    "created_at": "2026-10-23T03:44:11.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T04:44:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113476553753637012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1556496816430059520",
+          "start": 3,
+          "username": "myoz_chan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113476553753637012",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4098
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113107448890630237",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @myoz_chan: 【お知らせ】\n\n僕の肛門にもPHPを使用していたことが判明したため、緊急メンテナスを行いましたが間に合いませんでした。肛門の鍵穴に侵入され500g程のうんちが漏洩してしまいました。申し訳ございません。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2113476553753637012",
+        "created_at": "2026-10-23T03:44:11.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T04:44:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113476553753637012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1556496816430059520",
+              "start": 3,
+              "username": "myoz_chan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113476553753637012",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4098
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113107448890630237",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @myoz_chan: 【お知らせ】\n\n僕の肛門にもPHPを使用していたことが判明したため、緊急メンテナスを行いましたが間に合いませんでした。肛門の鍵穴に侵入され500g程のうんちが漏洩してしまいました。申し訳ございません。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1556496816430059520",
+        "conversation_id": "2113107448890630237",
+        "created_at": "2026-10-22T03:17:30.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:17:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113107448890630237"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113107448890630237",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2902,
+          "impression_count": 1635573,
+          "like_count": 45528,
+          "quote_count": 198,
+          "reply_count": 194,
+          "retweet_count": 4098
+        },
+        "reply_settings": "everyone",
+        "text": "【お知らせ】\n\n僕の肛門にもPHPを使用していたことが判明したため、緊急メンテナスを行いましたが間に合いませんでした。肛門の鍵穴に侵入され500g程のうんちが漏洩してしまいました。申し訳ございません。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2113476553753637012",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 183,
+          "like_count": 11011,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1029
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-08T04:25:40.000Z",
+        "description": "お絵描きが好き🖼\n日常のことを呟いてます🦪\nよろしくだね言うまでもない‼️\n\n精神障害2級の手帳持ち📓\n障害年金2級でなんとか生きてます😭\n鬱、境界性、統合失調症、ASD😸",
+        "id": "1556496816430059520",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2113475744466891012",
+        "name": "🎀みょずちゃん🎀",
+        "pinned_tweet_id": "2059549095791067163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1556496816430059520/1697499832",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742910854910431232/1Qrad3hP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1863,
+          "following_count": 1766,
+          "like_count": 9155,
+          "listed_count": 17,
+          "media_count": 910,
+          "tweet_count": 6293
+        },
+        "url": "",
+        "username": "myoz_chan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

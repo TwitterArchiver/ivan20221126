@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2116142734989828213",
+    "created_at": "2026-10-30T12:18:38.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T13:18:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116142734989828213"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/susansun060209…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/susansun060209/status/2116060313128976446",
+          "start": 13,
+          "url": "https://t.co/T1zCpEVOYS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116142734989828213",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116060313128976446",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "中国人实现了碳水自由🤣🤣 https://t.co/T1zCpEVOYS"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2116142734989828213",
+        "created_at": "2026-10-30T12:18:38.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:18:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116142734989828213"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/susansun060209…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/susansun060209/status/2116060313128976446",
+              "start": 13,
+              "url": "https://t.co/T1zCpEVOYS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116142734989828213",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116060313128976446",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国人实现了碳水自由🤣🤣 https://t.co/T1zCpEVOYS"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877361822933856261",
+        "conversation_id": "2115725728377360423",
+        "created_at": "2026-10-30T06:51:07.000Z",
+        "display_text_range": [
+          13,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T07:51:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116060313128976446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468158904186068999",
+              "start": 0,
+              "username": "dan03093622"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116060313128976446",
+        "in_reply_to_user_id": "1468158904186068999",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 76,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115725728377360423",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dan03093622 中国人以人民吃饱饭的需求为先，不像德国，环保议题可以碾压人民对保暖和通行的需求。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2116142734989828213",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 184,
+          "like_count": 11458,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1084
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-09T14:28:52.000Z",
+        "description": "",
+        "id": "1877361822933856261",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116062208413364460",
+        "name": "susan sun",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1877361907063205890/VhXFAqvp_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 6,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "susansun060209",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-07T10:02:34.000Z",
+        "description": "für:  🇺🇦, Solidarität, mehr weibliche und migrantische Stimmen in Politik und Gesellschaft.\ngegen: oasch | ❤️:  Gemeindebau -und WienGeschichte, Ex-YU, 🎸",
+        "id": "1468158904186068999",
+        "is_identity_verified": false,
+        "location": "Wien",
+        "most_recent_tweet_id": "2116142739490304168",
+        "name": "Rat ї mir",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468158904186068999/1707613767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761867209696010240/3aGq5_Td_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 707,
+          "following_count": 1011,
+          "like_count": 44962,
+          "listed_count": 10,
+          "media_count": 335,
+          "tweet_count": 12252
+        },
+        "url": "",
+        "username": "dan03093622",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

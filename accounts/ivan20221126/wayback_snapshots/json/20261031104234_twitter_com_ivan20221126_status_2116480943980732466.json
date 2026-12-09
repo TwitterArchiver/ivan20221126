@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2116472846981669234",
+    "created_at": "2026-10-31T10:42:34.000Z",
+    "display_text_range": [
+      16,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:42:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116480943980732466"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2052760341411708928",
+          "start": 0,
+          "username": "Amechan1_alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116480943980732466",
+    "in_reply_to_user_id": "2052760341411708928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116472846981669234",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amechan1_alter 我们终将在没有黑暗的地方相见"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2116472846981669234",
+        "created_at": "2026-10-31T10:42:34.000Z",
+        "display_text_range": [
+          16,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116480943980732466"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2052760341411708928",
+              "start": 0,
+              "username": "Amechan1_alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116480943980732466",
+        "in_reply_to_user_id": "2052760341411708928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116472846981669234",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amechan1_alter 我们终将在没有黑暗的地方相见"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052760341411708928",
+        "conversation_id": "2116472846981669234",
+        "created_at": "2026-10-31T10:10:23.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:10:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116472846981669234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/VentusUta/stat…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/VentusUta/status/2116413086680883498",
+              "start": 21,
+              "url": "https://t.co/L9G9wWPdUM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116472846981669234",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 77,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116413086680883498",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "good night\n我们终将见面... https://t.co/L9G9wWPdUM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2116480943980732466",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 184,
+          "like_count": 11519,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1092
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T14:39:47.000Z",
+        "description": "割o餐券I  ADHD重焦中抑 |  虚无主义 | 顺女女同 | 同类互fo| istp 5w6 | 友全部 |  言切 衛拓 黑红 狛日拒拆逆、生化里昂右向；all昴全肯定 all雷古全肯定    尤昴莱昴奥昴⬆️艾昴蕾昴❤️/绫主  all3 | 骂我者死全家永生永世不得超生",
+        "id": "2052760341411708928",
+        "is_identity_verified": false,
+        "location": "New Zealand  Auckland",
+        "most_recent_tweet_id": "2116472893790101973",
+        "name": "雨鈴2.0互关寻回（账号又被冻结了😭）",
+        "pinned_tweet_id": "2109817348115062944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052760341411708928/1789291905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096042663938273280/B8d49Wio_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 602,
+          "like_count": 13694,
+          "listed_count": 0,
+          "media_count": 224,
+          "tweet_count": 3090
+        },
+        "url": "",
+        "username": "Amechan1_alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2124846890760249499",
+    "created_at": "2026-11-23T12:45:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T13:45:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124846890760249499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1517343141531209747",
+          "start": 3,
+          "username": "VallejosGusti"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124846890760249499",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 143
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124261244588757408",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @VallejosGusti: Saben qué es lo peor que les pasa a los drogadictos? Que todos esos gestos que para vos son indicios de que es está drog…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2124846890760249499",
+        "created_at": "2026-11-23T12:45:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:45:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124846890760249499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1517343141531209747",
+              "start": 3,
+              "username": "VallejosGusti"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124846890760249499",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 143
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124261244588757408",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @VallejosGusti: Saben qué es lo peor que les pasa a los drogadictos? Que todos esos gestos que para vos son indicios de que es está drog…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1517343141531209747",
+        "conversation_id": "2124261244588757408",
+        "created_at": "2026-11-21T21:58:42.000Z",
+        "display_text_range": [
+          0,
+          259
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T22:58:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124261244588757408"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124261244588757408",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 219,
+          "impression_count": 120847,
+          "like_count": 4435,
+          "quote_count": 6,
+          "reply_count": 11,
+          "retweet_count": 143
+        },
+        "reply_settings": "everyone",
+        "text": "Saben qué es lo peor que les pasa a los drogadictos? Que todos esos gestos que para vos son indicios de que es está drogado, en realidad son señales, resultados o consecuencias de que el chabon está en abstinencia. Si estuviera drogado estaría hecho una seda."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2124846890760249499",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 194,
+          "like_count": 12469,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1174
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-22T03:23:00.000Z",
+        "description": "Vengo a ver qué aprendo de ustedes.  🇦🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sologusti?igsh…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sologusti?igsh=MWdoNjh4OXR2djBqcg==",
+                "start": 0,
+                "url": "https://t.co/hqHfoewNcr"
+              }
+            ]
+          }
+        },
+        "id": "1517343141531209747",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124261244588757408",
+        "name": "Gusti",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1517343141531209747/1651110535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1517343398981775366/twf9EiZ3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 202,
+          "like_count": 29179,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 2928
+        },
+        "url": "https://t.co/hqHfoewNcr",
+        "username": "VallejosGusti",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

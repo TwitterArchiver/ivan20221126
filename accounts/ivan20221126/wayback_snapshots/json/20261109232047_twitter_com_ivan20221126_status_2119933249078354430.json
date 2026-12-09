@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2119933249078354430",
+    "created_at": "2026-11-09T23:20:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T00:20:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119933249078354430"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1345333468213874688",
+          "start": 3,
+          "username": "SakunaiHinata"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119933249078354430",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2221
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119739164518502423",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SakunaiHinata: 君と同じ日中ハーフだが、小さい頃である原因で母の中国の実家で育ってられ、中国現地の中小学校も通って、同級生から「小日本」や「狗日本」などのひどい差別用語に晒されて、当時私も君と同じ中国人になりたくて、日本人に扱われたり中国人同級生に差別され…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2119933249078354430",
+        "created_at": "2026-11-09T23:20:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T00:20:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119933249078354430"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1345333468213874688",
+              "start": 3,
+              "username": "SakunaiHinata"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119933249078354430",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2221
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119739164518502423",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SakunaiHinata: 君と同じ日中ハーフだが、小さい頃である原因で母の中国の実家で育ってられ、中国現地の中小学校も通って、同級生から「小日本」や「狗日本」などのひどい差別用語に晒されて、当時私も君と同じ中国人になりたくて、日本人に扱われたり中国人同級生に差別され…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1345333468213874688",
+        "conversation_id": "2119739164518502423",
+        "created_at": "2026-11-09T10:29:34.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:29:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119739164518502423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/asn65535/statu…",
+              "end": 150,
+              "expanded_url": "https://x.com/asn65535/status/2118871306783666529",
+              "start": 127,
+              "url": "https://t.co/cDhsWr6H3B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119739164518502423",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/asn65535/statu…",
+                "end": 719,
+                "expanded_url": "https://x.com/asn65535/status/2118871306783666529",
+                "start": 696,
+                "url": "https://t.co/cDhsWr6H3B"
+              }
+            ]
+          },
+          "text": "君と同じ日中ハーフだが、小さい頃である原因で母の中国の実家で育ってられ、中国現地の中小学校も通って、同級生から「小日本」や「狗日本」などのひどい差別用語に晒されて、当時私も君と同じ中国人になりたくて、日本人に扱われたり中国人同級生に差別されたくなかった\n\n特に語文や歴史の授業で、「日本人を皆殺し」を叫んだ同級生は少なくなかった、更に歴史の先生に「日中国交樹立の時日本は北京国際空港の建設を援助したのになぜ中国のメディアを報道しなかったのか」を質問したところ、「それは日本は贖罪の為当然だ」と言う返答しか来なくて大変悲しまかった\n\n私が中学校時代でネットである白血病に患った中国人病人の記事を見つけて、当時のクラスメイトグループにリンクを貼っただけで「小日本退け！」と罵られた\n\n更に反日中国人は、日本人だけでなく、在日中国人邦人も恨んでいて、特に数年前の埼玉県が地震した時、中国網易APPのコメントを見るだけで苦しかった、一番印象残ったのは、私が中国の中学校に入った初の始業日当日の夜は、クラスメイト全員が高速バス運転手呉斌が自分の身を挺して乗客全員を守った動画を見て、私とある女の子が泣いた以外、他のクラスメイト40人余りが談笑した、これは私が見た「善良な中国人」である\n\nこれまで私が中国人に傷つきられたところも多く、ただただ違う意見を言ったのに中国人から一方的にケンカさせられたことも少なくはなかった、だから日中友好を断念して嫌中になった\n\n悪いけど、もしお前は日本国籍だったら申し訳ないけど、中国人がどれほど日本人を虐めたのかをちゃんと見てほしい、中国人は日本人よりも何百倍排外だ\nhttps://t.co/cDhsWr6H3B"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1933,
+          "impression_count": 1003616,
+          "like_count": 13361,
+          "quote_count": 105,
+          "reply_count": 475,
+          "retweet_count": 2224
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118871306783666529",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "君と同じ日中ハーフだが、小さい頃である原因で母の中国の実家で育ってられ、中国現地の中小学校も通って、同級生から「小日本」や「狗日本」などのひどい差別用語に晒されて、当時私も君と同じ中国人になりたくて、日本人に扱われたり中国人同級生に差別されたくなかった https://t.co/cDhsWr6H3B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2119933249078354430",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 187,
+          "like_count": 11924,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1125
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-02T11:38:04.000Z",
+        "description": "Japanese Railfan // デジタル模型鉄 // 川越市出身非ネイティブ日本人 // 中国漢語母語話者(台湾中文・日本語訛り) // 知中派&親台家 // 日台友好一中一台 //多趣味雑多 // 移民政策反対 // 台派・台湾建国派と連帯 // キャラは東津萌米穂姫 // 収益化一切やりません",
+        "id": "1345333468213874688",
+        "is_identity_verified": false,
+        "location": "武蔵共和国高麗郡飯能市",
+        "most_recent_tweet_id": "2119759159189192999",
+        "name": "咲内ひなた",
+        "pinned_tweet_id": "2019616168076812673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1345333468213874688/1787866653",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091664176276279296/UbTLbbdi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13089,
+          "following_count": 2374,
+          "like_count": 61362,
+          "listed_count": 42,
+          "media_count": 16457,
+          "tweet_count": 36954
+        },
+        "url": "",
+        "username": "SakunaiHinata",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

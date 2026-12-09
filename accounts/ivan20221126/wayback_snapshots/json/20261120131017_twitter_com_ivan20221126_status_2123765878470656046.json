@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2123765878470656046",
+    "created_at": "2026-11-20T13:10:17.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T14:10:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123765878470656046"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2048559458465333248",
+          "start": 3,
+          "username": "xmarsiss"
+        },
+        {
+          "end": 30,
+          "id": "1346115041834184704",
+          "start": 14,
+          "username": "estrellafugass7"
+        },
+        {
+          "end": 46,
+          "id": "363304605",
+          "start": 31,
+          "username": "Melodramanimal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123765878470656046",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123498830540964322",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xmarsiss: @estrellafugass7 @Melodramanimal Los medicos se creen dueños de la moral. A una conocida que tuvo un aborto espontáneo -de un…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2123765878470656046",
+        "created_at": "2026-11-20T13:10:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:10:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123765878470656046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048559458465333248",
+              "start": 3,
+              "username": "xmarsiss"
+            },
+            {
+              "end": 30,
+              "id": "1346115041834184704",
+              "start": 14,
+              "username": "estrellafugass7"
+            },
+            {
+              "end": 46,
+              "id": "363304605",
+              "start": 31,
+              "username": "Melodramanimal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123765878470656046",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123498830540964322",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xmarsiss: @estrellafugass7 @Melodramanimal Los medicos se creen dueños de la moral. A una conocida que tuvo un aborto espontáneo -de un…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048559458465333248",
+        "conversation_id": "2123227769647640938",
+        "created_at": "2026-11-19T19:29:08.000Z",
+        "display_text_range": [
+          33,
+          245
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T20:29:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123498830540964322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1346115041834184704",
+              "start": 0,
+              "username": "estrellafugass7"
+            },
+            {
+              "end": 32,
+              "id": "363304605",
+              "start": 17,
+              "username": "Melodramanimal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123498830540964322",
+        "in_reply_to_user_id": "1346115041834184704",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 7397,
+          "like_count": 629,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123449736745103412",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@estrellafugass7 @Melodramanimal Los medicos se creen dueños de la moral. A una conocida que tuvo un aborto espontáneo -de un bebé re esperado- la trataron re mal y no le quisieron hacer un legrado porque asumieron que había abortado a propósito"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2123765878470656046",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 193,
+          "like_count": 12377,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1164
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T00:26:56.000Z",
+        "description": "De la nación más Seokjinista y Yoonginista del mundo",
+        "id": "2048559458465333248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123754515077754882",
+        "name": "Mar 🌐 ESCUCHÓ DIONYSUS Y YOUNG FOREVER EN VIVO",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048559458465333248/1777249855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063775893089050624/pTMiq4AM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 73,
+          "like_count": 22989,
+          "listed_count": 2,
+          "media_count": 173,
+          "tweet_count": 2711
+        },
+        "url": "",
+        "username": "xmarsiss",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-04T15:23:39.000Z",
+        "description": "💜💚 se me secan hasta los cactus 🌵",
+        "id": "1346115041834184704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123764470681833845",
+        "name": "Tiare",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1346115041834184704/1609778486",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1421494517182697477/bVfPt7tV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 495,
+          "following_count": 603,
+          "like_count": 39094,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 7013
+        },
+        "url": "",
+        "username": "estrellafugass7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-27T21:41:28.000Z",
+        "description": "Tengo un hobbie, que me obligaron a que sea hobbie.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/melodramanimal…",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/melodramanimal?fbclid=PAb21jcANC4gJleHRuA2FlbQIxMQABp042HPB2FWoW5bVE11UwnugpWKUf1i",
+                "start": 0,
+                "url": "https://t.co/t9a1pJO1qR"
+              }
+            ]
+          }
+        },
+        "id": "363304605",
+        "is_identity_verified": false,
+        "location": "Santiago de Chile",
+        "most_recent_tweet_id": "2123270978742456826",
+        "name": "Ingreed",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/363304605/1361388375",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980802210872090625/TxL98-NL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1051,
+          "like_count": 1641,
+          "listed_count": 4,
+          "media_count": 1094,
+          "tweet_count": 17334
+        },
+        "url": "https://t.co/t9a1pJO1qR",
+        "username": "Melodramanimal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

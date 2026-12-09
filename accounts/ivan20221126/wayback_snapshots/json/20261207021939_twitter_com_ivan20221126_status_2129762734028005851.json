@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2129762734028005851",
+    "created_at": "2026-12-07T02:19:39.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T03:19:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129762734028005851"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1782645819965046784",
+          "start": 3,
+          "username": "MyBelovedOvO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129762734028005851",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129478458946498752",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MyBelovedOvO: 注意到有两个致癌且副作用极大，大于很多毒品的可滥用精神物质在中国并没有禁用"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2129762734028005851",
+        "created_at": "2026-12-07T02:19:39.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T03:19:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129762734028005851"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1782645819965046784",
+              "start": 3,
+              "username": "MyBelovedOvO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129762734028005851",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129478458946498752",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MyBelovedOvO: 注意到有两个致癌且副作用极大，大于很多毒品的可滥用精神物质在中国并没有禁用"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782645819965046784",
+        "conversation_id": "2129478458946498752",
+        "created_at": "2026-12-06T07:30:03.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:30:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129478458946498752"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aliesaine/stat…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/aliesaine/status/2128853081404420277",
+              "start": 38,
+              "url": "https://t.co/j7n5ub2iDv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129478458946498752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1898,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128853081404420277",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "注意到有两个致癌且副作用极大，大于很多毒品的可滥用精神物质在中国并没有禁用 https://t.co/j7n5ub2iDv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2129762734028005851",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 191,
+          "like_count": 13022,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1230
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-23T05:41:10.000Z",
+        "description": "请君自便｜身份&坐标HK🇭🇰｜出厂日期2008.10.18｜精神疾病确认｜💊\n没有也不会有门槛｜请和我交朋友！求求你了！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mybeloved20944…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mybeloved20944/pub",
+                "start": 0,
+                "url": "https://t.co/kz8liLRbNU"
+              }
+            ]
+          }
+        },
+        "id": "1782645819965046784",
+        "is_identity_verified": false,
+        "location": "Causeway Bay, Hong Kong",
+        "most_recent_tweet_id": "2129762726268514627",
+        "name": "如同流星飞越山海🌟全世界最可爱的星酱",
+        "pinned_tweet_id": "2095993511200039058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782645819965046784/1788555785",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832400418087038979/-PB1aydX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 452,
+          "following_count": 230,
+          "like_count": 2263,
+          "listed_count": 1,
+          "media_count": 260,
+          "tweet_count": 1484
+        },
+        "url": "https://t.co/kz8liLRbNU",
+        "username": "MyBelovedOvO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2122693077710385159",
+    "created_at": "2026-11-17T14:07:22.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:07:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122693077710385159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2113592456377958400",
+          "start": 3,
+          "username": "Amechan1alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122693077710385159",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122628142741463325",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Amechan1alter: 造成此结果的原因是无知、什么都不知道什么都不清楚，只是狼吞虎咽的吞下药物觉得自己很小众很牛逼，也有很大一部分原因是禁毒官媒的扩散与墙内oder的傻逼（？）\n悲哀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2122693077710385159",
+        "created_at": "2026-11-17T14:07:22.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:07:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122693077710385159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2113592456377958400",
+              "start": 3,
+              "username": "Amechan1alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122693077710385159",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122628142741463325",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Amechan1alter: 造成此结果的原因是无知、什么都不知道什么都不清楚，只是狼吞虎咽的吞下药物觉得自己很小众很牛逼，也有很大一部分原因是禁毒官媒的扩散与墙内oder的傻逼（？）\n悲哀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113592456377958400",
+        "conversation_id": "2122628142741463325",
+        "created_at": "2026-11-17T09:49:20.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:49:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122628142741463325"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ventrgg/status…",
+              "end": 104,
+              "expanded_url": "https://twitter.com/ventrgg/status/2122306681212428599",
+              "start": 81,
+              "url": "https://t.co/8ZlVwPkTJy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122628142741463325",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 570,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122306681212428599",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "造成此结果的原因是无知、什么都不知道什么都不清楚，只是狼吞虎咽的吞下药物觉得自己很小众很牛逼，也有很大一部分原因是禁毒官媒的扩散与墙内oder的傻逼（？）\n悲哀 https://t.co/8ZlVwPkTJy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2122693077710385159",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 191,
+          "like_count": 12233,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1152
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T11:28:06.000Z",
+        "description": "早以逝去之人，早已宽恕之罪\n互关寻回\n脑叶公司ba | 绫主 | 黑红紫绿巧莲",
+        "id": "2113592456377958400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122629837399720037",
+        "name": "雨鈴",
+        "pinned_tweet_id": "2120447468936868346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113592456377958400/1794389466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120449220042006528/KZuH2akJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 147,
+          "following_count": 141,
+          "like_count": 751,
+          "listed_count": 2,
+          "media_count": 19,
+          "tweet_count": 221
+        },
+        "url": "",
+        "username": "Amechan1alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

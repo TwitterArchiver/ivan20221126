@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2112146698197962800",
+    "created_at": "2026-10-19T11:39:49.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T12:39:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112146698197962800"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1040002596612780037",
+          "start": 3,
+          "username": "ENigripes"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112146698197962800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112027677515489735",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ENigripes: 我发现非洲是现实版的辐射。水井=净水芯片，抗生素=消辐宁，殖民时期城市=废土城镇，恐怖分子=废土掠夺者，博科圣地=凯撒军团，中国矿业公司=英克雷，战前动力甲=冷战T-72。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2112146698197962800",
+        "created_at": "2026-10-19T11:39:49.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:39:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112146698197962800"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1040002596612780037",
+              "start": 3,
+              "username": "ENigripes"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112146698197962800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112027677515489735",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ENigripes: 我发现非洲是现实版的辐射。水井=净水芯片，抗生素=消辐宁，殖民时期城市=废土城镇，恐怖分子=废土掠夺者，博科圣地=凯撒军团，中国矿业公司=英克雷，战前动力甲=冷战T-72。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1040002596612780037",
+        "conversation_id": "2112027677515489735",
+        "created_at": "2026-10-19T03:46:52.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:46:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112027677515489735"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DrewPavlou/sta…",
+              "end": 110,
+              "expanded_url": "https://twitter.com/DrewPavlou/status/2111968710412120171",
+              "start": 87,
+              "url": "https://t.co/vembeh7lQe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112027677515489735",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 7713,
+          "like_count": 177,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111968710412120171",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我发现非洲是现实版的辐射。水井=净水芯片，抗生素=消辐宁，殖民时期城市=废土城镇，恐怖分子=废土掠夺者，博科圣地=凯撒军团，中国矿业公司=英克雷，战前动力甲=冷战T-72。 https://t.co/vembeh7lQe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2112146698197962800",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 184,
+          "like_count": 10827,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1020
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-12T22:21:56.000Z",
+        "description": "Si mors adhuc omnia vincere non potest, apathia potest.",
+        "id": "1040002596612780037",
+        "is_identity_verified": false,
+        "location": "Europa, Jupiter",
+        "most_recent_tweet_id": "2112124461315235884",
+        "name": "地外反动势力🪐来自8964-Corax",
+        "pinned_tweet_id": "2062708345048555850",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1040002596612780037/1715786604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1790764926740668416/uQRYVxQ6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1419,
+          "following_count": 1199,
+          "like_count": 85491,
+          "listed_count": 16,
+          "media_count": 930,
+          "tweet_count": 18155
+        },
+        "url": "",
+        "username": "ENigripes",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

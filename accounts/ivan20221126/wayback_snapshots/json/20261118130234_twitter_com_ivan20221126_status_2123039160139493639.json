@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122698588492791808"
+      ],
+      "media_source_tweet_id": [
+        "2122698677936341450"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123039160139493639",
+    "created_at": "2026-11-18T13:02:34.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T14:02:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123039160139493639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1630603857960091659",
+          "start": 3,
+          "username": "Monchete02"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4c5q15W8jL",
+          "end": 110,
+          "expanded_url": "https://x.com/Monchete02/status/2122698677936341450/video/1",
+          "media_key": "13_2122698588492791808",
+          "start": 87,
+          "url": "https://t.co/4c5q15W8jL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123039160139493639",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2122698588492791808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 163
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122698677936341450",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Monchete02: Fascismo es cuando: Calamardo con un fascio girando y musica esoterica https://t.co/4c5q15W8jL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10600,
+        "height": 576,
+        "media_key": "13_2122698588492791808",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122698588492791808/img/YFc2iQYez3hQ5Agv.jpg",
+        "public_metrics": {
+          "view_count": 7363
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122698588492791808/vid/avc1/480x270/sNsFtE15L6lyfuUC.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122698588492791808/vid/avc1/640x360/YSQ1ixgxfB1m06Lz.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122698588492791808/vid/avc1/1024x576/NsoqG5CfIgYxA7m5.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122698588492791808/pl/k_kAZJIOlXXCW_wO.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122698588492791808"
+          ],
+          "media_source_tweet_id": [
+            "2122698677936341450"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123039160139493639",
+        "created_at": "2026-11-18T13:02:34.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:02:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123039160139493639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1630603857960091659",
+              "start": 3,
+              "username": "Monchete02"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4c5q15W8jL",
+              "end": 110,
+              "expanded_url": "https://x.com/Monchete02/status/2122698677936341450/video/1",
+              "media_key": "13_2122698588492791808",
+              "start": 87,
+              "url": "https://t.co/4c5q15W8jL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123039160139493639",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2122698588492791808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 163
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122698677936341450",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Monchete02: Fascismo es cuando: Calamardo con un fascio girando y musica esoterica https://t.co/4c5q15W8jL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122698588492791808"
+          ]
+        },
+        "author_id": "1630603857960091659",
+        "conversation_id": "2122698677936341450",
+        "created_at": "2026-11-17T14:29:37.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:29:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122698677936341450"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4c5q15W8jL",
+              "end": 94,
+              "expanded_url": "https://x.com/Monchete02/status/2122698677936341450/video/1",
+              "media_key": "13_2122698588492791808",
+              "start": 71,
+              "url": "https://t.co/4c5q15W8jL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122698677936341450",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2122698588492791808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 295,
+          "impression_count": 13285,
+          "like_count": 1597,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 163
+        },
+        "reply_settings": "everyone",
+        "text": "Fascismo es cuando: Calamardo con un fascio girando y musica esoterica https://t.co/4c5q15W8jL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2123039160139493639",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 192,
+          "like_count": 12261,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1153
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-28T16:20:39.000Z",
+        "description": "BitterKas enjoyer\n'Mors Nemini Parcit nec Peperci'\n  nacionalcatolico",
+        "id": "1630603857960091659",
+        "is_identity_verified": false,
+        "location": "Reino de Valencia, España🇪🇦",
+        "most_recent_tweet_id": "2123037101390467490",
+        "name": "Monchu✝️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1630603857960091659/1725971303",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117555972948246528/OpTidGH4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 567,
+          "following_count": 474,
+          "like_count": 67792,
+          "listed_count": 8,
+          "media_count": 2427,
+          "tweet_count": 17705
+        },
+        "url": "",
+        "username": "Monchete02",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

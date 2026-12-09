@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2116480798719111628",
+    "created_at": "2026-10-31T10:41:59.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:41:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116480798719111628"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "990585162722242560",
+          "start": 3,
+          "username": "YangDowond"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116480798719111628",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116343866152636720",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YangDowond: 因为GABA系统在大脑中的“干线”属性，大脑里到处都是这种A抑制B，B抑制C的环路，当你吞下一颗针对GABA系统的药片时，药物分子在血液里是瞎子，它分不清哪个受体长在“踩刹车的细胞”上，哪个受体长在“专门踩刹车的刹车的细胞”上：…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2116480798719111628",
+        "created_at": "2026-10-31T10:41:59.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:41:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116480798719111628"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "990585162722242560",
+              "start": 3,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116480798719111628",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116343866152636720",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YangDowond: 因为GABA系统在大脑中的“干线”属性，大脑里到处都是这种A抑制B，B抑制C的环路，当你吞下一颗针对GABA系统的药片时，药物分子在血液里是瞎子，它分不清哪个受体长在“踩刹车的细胞”上，哪个受体长在“专门踩刹车的刹车的细胞”上：…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2116343866152636720",
+        "created_at": "2026-10-31T01:37:52.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:37:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116343866152636720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/akenohotaru/st…",
+              "end": 138,
+              "expanded_url": "https://twitter.com/akenohotaru/status/2116128373512798405",
+              "start": 115,
+              "url": "https://t.co/qPAf1fXt9d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116343866152636720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "因为GABA系统在大脑中的“干线”属性，大脑里到处都是这种A抑制B，B抑制C的环路，当你吞下一颗针对GABA系统的药片时，药物分子在血液里是瞎子，它分不清哪个受体长在“踩刹车的细胞”上，哪个受体长在“专门踩刹车的刹车的细胞”上：\n于是，原本用来镇静的巴氯芬，因为先电晕了中脑VTA里的GABA警察细胞，反而点燃了多巴胺欣快风暴\n原本用来安眠的唑吡坦（思诺思），在部分人脑子里因为优先压制了前额叶的抑制性环路，反而让患者在半夜爬起来梦游、暴饮暴食、甚至打电话开汽车而第二天完全不记得\n原本用来提高全脑GABA浓度的噻加宾，因为溢出的GABA激活了丘脑的 GABA-B受体，反而解锁了T型钙通道，把一个健康人吃出了失神性癫痫\n所以对于动了GABA系统的药物，在系统整体性的第一条铁律就是：在一个充满了双重否定的网络里，牵动任何一个节点，最终输出的是正号还是负号，取决于整个网络的拓扑结构，而不是药物本身的说明书\n当然，比起谷氨酸那一套更复杂的拓扑结构，GABA问题还算是小一些呢（）\n不过，那就是后话了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1029,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116128373512798405",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "因为GABA系统在大脑中的“干线”属性，大脑里到处都是这种A抑制B，B抑制C的环路，当你吞下一颗针对GABA系统的药片时，药物分子在血液里是瞎子，它分不清哪个受体长在“踩刹车的细胞”上，哪个受体长在“专门踩刹车的刹车的细胞”上： https://t.co/qPAf1fXt9d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2116480798719111628",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 184,
+          "like_count": 11517,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1091
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2116476899186901473",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 383,
+          "like_count": 607,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 1112
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

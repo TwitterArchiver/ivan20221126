@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123732676154998784"
+      ],
+      "media_source_tweet_id": [
+        "2123732700444205373"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124036001534554457",
+    "created_at": "2026-11-21T07:03:40.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T08:03:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124036001534554457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1989638756706693120",
+          "start": 3,
+          "username": "hardmetalsilver"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PmeEAw9mkA",
+          "end": 44,
+          "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+          "media_key": "13_2123732676154998784",
+          "start": 21,
+          "url": "https://t.co/PmeEAw9mkA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124036001534554457",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2123732676154998784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5884
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123864945955922204",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hardmetalsilver: https://t.co/PmeEAw9mkA"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15061,
+        "height": 720,
+        "media_key": "13_2123732676154998784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123732676154998784/img/x3ilcnFKLrWB8Usg.jpg",
+        "public_metrics": {
+          "view_count": 1506604
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/354x270/nq5iuFFM7HK3PF1p.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/472x360/D2A_T4npiGVpM80n.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/944x720/DtUekmHIWgJWEsEj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/pl/LZcxmD3LVA2NBR1a.m3u8?v=837"
+          }
+        ],
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ],
+          "media_source_tweet_id": [
+            "2123732700444205373"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124036001534554457",
+        "created_at": "2026-11-21T07:03:40.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T08:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124036001534554457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1989638756706693120",
+              "start": 3,
+              "username": "hardmetalsilver"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PmeEAw9mkA",
+              "end": 44,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 21,
+              "url": "https://t.co/PmeEAw9mkA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124036001534554457",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5884
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123864945955922204",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hardmetalsilver: https://t.co/PmeEAw9mkA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ],
+          "media_source_tweet_id": [
+            "2123732700444205373"
+          ]
+        },
+        "author_id": "1989638756706693120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123864945955922204",
+        "created_at": "2026-11-20T19:43:57.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T20:43:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123864945955922204"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PmeEAw9mkA",
+              "end": 23,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 0,
+              "url": "https://t.co/PmeEAw9mkA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123864945955922204",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2787,
+          "impression_count": 545882,
+          "like_count": 35327,
+          "quote_count": 128,
+          "reply_count": 186,
+          "retweet_count": 5884
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/PmeEAw9mkA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ]
+        },
+        "author_id": "2013173895684333568",
+        "conversation_id": "2123732700444205373",
+        "created_at": "2026-11-20T10:58:27.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:58:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123732700444205373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b6xztcMQkb",
+              "end": 59,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 36,
+              "url": "https://t.co/b6xztcMQkb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123732700444205373",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16004,
+          "impression_count": 3010835,
+          "like_count": 158055,
+          "quote_count": 1396,
+          "reply_count": 779,
+          "retweet_count": 20037
+        },
+        "reply_settings": "everyone",
+        "text": "뭔가 트윗 반응이 없어서 서치밴일지도 모르겠으니 똥좀 싸겠습니다 https://t.co/b6xztcMQkb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2124036001534554457",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 193,
+          "like_count": 12413,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1171
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-15T10:18:14.000Z",
+        "description": "ending John Summit since I was born",
+        "id": "1989638756706693120",
+        "is_identity_verified": false,
+        "location": "dick n balls",
+        "most_recent_tweet_id": "2124013695328231823",
+        "name": "oklou shady facts and tea",
+        "pinned_tweet_id": "2123864945955922204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1989638756706693120/1795217240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123921161352548352/48kQAToJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 212,
+          "like_count": 15052,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 1305
+        },
+        "url": "",
+        "username": "hardmetalsilver",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2010777186932793344"
+      ],
+      "media_source_tweet_id": [
+        "2010777217706623465"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2114921493889171792",
+    "created_at": "2026-10-27T03:25:52.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T04:25:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114921493889171792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1394995461170335750",
+          "start": 3,
+          "username": "homosapiensego"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ICo4jTzn1y",
+          "end": 54,
+          "expanded_url": "https://x.com/santanacaudillo/status/2010777217706623465/video/1",
+          "media_key": "7_2010777186932793344",
+          "start": 31,
+          "url": "https://t.co/ICo4jTzn1y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114921493889171792",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "7_2010777186932793344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114857158332522861",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @homosapiensego: 我要广泛传播这种视频 https://t.co/ICo4jTzn1y"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 61811,
+        "height": 360,
+        "media_key": "7_2010777186932793344",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2010777186932793344/pu/img/znd_AtESQq-8os7Y.jpg",
+        "public_metrics": {
+          "view_count": 145189
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2010777186932793344/pu/vid/avc1/480x270/veBc3LE16oTItvS3.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2010777186932793344/pu/vid/avc1/640x360/bfn0Jid2kVeHsO87.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2010777186932793344/pu/pl/cfgCWkc2TmSu2uD0.m3u8?tag=12&v=043"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2010777186932793344"
+          ],
+          "media_source_tweet_id": [
+            "2010777217706623465"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2114921493889171792",
+        "created_at": "2026-10-27T03:25:52.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T04:25:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114921493889171792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1394995461170335750",
+              "start": 3,
+              "username": "homosapiensego"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ICo4jTzn1y",
+              "end": 54,
+              "expanded_url": "https://x.com/santanacaudillo/status/2010777217706623465/video/1",
+              "media_key": "7_2010777186932793344",
+              "start": 31,
+              "url": "https://t.co/ICo4jTzn1y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114921493889171792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_2010777186932793344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114857158332522861",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @homosapiensego: 我要广泛传播这种视频 https://t.co/ICo4jTzn1y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2010777186932793344"
+          ],
+          "media_source_tweet_id": [
+            "2010777217706623465"
+          ]
+        },
+        "author_id": "1394995461170335750",
+        "conversation_id": "2114857158332522861",
+        "created_at": "2026-10-26T23:10:13.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114857158332522861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ICo4jTzn1y",
+              "end": 34,
+              "expanded_url": "https://x.com/santanacaudillo/status/2010777217706623465/video/1",
+              "media_key": "7_2010777186932793344",
+              "start": 11,
+              "url": "https://t.co/ICo4jTzn1y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114857158332522861",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_2010777186932793344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2056,
+          "like_count": 84,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我要广泛传播这种视频 https://t.co/ICo4jTzn1y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2010777186932793344"
+          ]
+        },
+        "author_id": "747243678830202880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774173038739457",
+              "name": "Xabi Alonso"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A sports team organization, like Arsenal and the Boston Celtics",
+              "id": "12",
+              "name": "Sports Team"
+            },
+            "entity": {
+              "id": "731226239898259457",
+              "name": "Real Madrid CF"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774173038739457",
+              "name": "Xabi Alonso"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "731226239898259457",
+              "name": "Real Madrid CF"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733774173038739457",
+              "name": "Xabi Alonso"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1285942425861545984",
+              "name": "Sports figures"
+            }
+          }
+        ],
+        "conversation_id": "2010777217706623465",
+        "created_at": "2026-01-12T18:13:41.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-01-12T19:13:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2010777217706623465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ss4cAiLZ0p",
+              "end": 51,
+              "expanded_url": "https://x.com/SantAnaCaudillo/status/2010777217706623465/video/1",
+              "media_key": "7_2010777186932793344",
+              "start": 28,
+              "url": "https://t.co/ss4cAiLZ0p"
+            },
+            {
+              "display_url": "x.com/FabrizioRomano…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/FabrizioRomano/status/2010761846446489711",
+              "start": 52,
+              "url": "https://t.co/zzIeWDVssY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2010777217706623465",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "7_2010777186932793344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 169822,
+          "like_count": 26,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2010761846446489711",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Dictator Mbappé at it again https://t.co/ss4cAiLZ0p https://t.co/zzIeWDVssY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2114921493889171792",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 184,
+          "like_count": 11226,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1049
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-19T12:37:02.000Z",
+        "description": "He/Him｜20yo｜:3｜小瘤｜可以叫我波拿｜小号：@Leon0157",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 28,
+                "username": "Leon0157"
+              }
+            ]
+          }
+        },
+        "id": "1394995461170335750",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114857459676258387",
+        "name": "Bonaventure🏳️‍🌈🌹",
+        "pinned_tweet_id": "2114348831043203405",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1394995461170335750/1637840162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027797538536050688/ajA2U0Jb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1672,
+          "following_count": 4393,
+          "like_count": 208862,
+          "listed_count": 11,
+          "media_count": 446,
+          "tweet_count": 6760
+        },
+        "url": "",
+        "username": "homosapiensego",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

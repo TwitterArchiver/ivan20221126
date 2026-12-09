@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2129761429645648028",
+    "created_at": "2026-12-07T02:14:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T03:14:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129761429645648028"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "948929641103884288",
+          "start": 3,
+          "username": "ssnows123456780"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129761429645648028",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 423
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129593836540240101",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ssnows123456780: Лайфхаки, которые мы заслужили: профессор психиатрии показал, как выбраться из смирительной рубашки.\n\nСохраняйте, вдру…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26634,
+        "height": 926,
+        "media_key": "13_2129593801094103041",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129593801094103041/img/FqFYrvThZsWOOHZi.jpg",
+        "public_metrics": {
+          "view_count": 40847
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129593801094103041/vid/avc1/320x410/c8tzvPm7PB7bVuXh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129593801094103041/vid/avc1/480x616/GTYfuPsshmcXR8rv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129593801094103041/vid/avc1/720x926/inCLcu6kenMEq_Lb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129593801094103041/pl/x4rWyJpLODbrP1q0.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2129761429645648028",
+        "created_at": "2026-12-07T02:14:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T03:14:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129761429645648028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "948929641103884288",
+              "start": 3,
+              "username": "ssnows123456780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129761429645648028",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 423
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129593836540240101",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ssnows123456780: Лайфхаки, которые мы заслужили: профессор психиатрии показал, как выбраться из смирительной рубашки.\n\nСохраняйте, вдру…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129593801094103041"
+          ]
+        },
+        "author_id": "948929641103884288",
+        "conversation_id": "2129593836540240101",
+        "created_at": "2026-12-06T15:08:31.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:08:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129593836540240101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F9ZD750H5a",
+              "end": 155,
+              "expanded_url": "https://x.com/ssnows123456780/status/2129593836540240101/video/1",
+              "media_key": "13_2129593801094103041",
+              "start": 132,
+              "url": "https://t.co/F9ZD750H5a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129593836540240101",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "13_2129593801094103041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 713,
+          "impression_count": 78426,
+          "like_count": 2776,
+          "quote_count": 62,
+          "reply_count": 28,
+          "retweet_count": 423
+        },
+        "reply_settings": "everyone",
+        "text": "Лайфхаки, которые мы заслужили: профессор психиатрии показал, как выбраться из смирительной рубашки.\n\nСохраняйте, вдруг пригодится. https://t.co/F9ZD750H5a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2129761429645648028",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 191,
+          "like_count": 13017,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1229
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-04T14:50:31.000Z",
+        "description": "I will not fear.\nFear is the mind-killer.\nI will face my fear.\nI will let it pass through me.\nWhen the fear has gone,\nthere shall be nothing.\nOnly I will remain",
+        "id": "948929641103884288",
+        "is_identity_verified": false,
+        "location": "Russia",
+        "most_recent_tweet_id": "2129620399579090970",
+        "name": "Freken Snork",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/948929641103884288/1716653276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1965329393401638912/csdoDt1W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4911,
+          "following_count": 356,
+          "like_count": 98656,
+          "listed_count": 23,
+          "media_count": 16228,
+          "tweet_count": 64137
+        },
+        "url": "",
+        "username": "ssnows123456780",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

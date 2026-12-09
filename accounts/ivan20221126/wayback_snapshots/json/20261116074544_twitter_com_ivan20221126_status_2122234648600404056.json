@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121808752798277632"
+      ],
+      "media_source_tweet_id": [
+        "2121808760872247346"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2122234648600404056",
+    "created_at": "2026-11-16T07:45:44.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:45:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122234648600404056"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "710834337965420544",
+          "start": 3,
+          "username": "excited_naive"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dGV7EeCP4I",
+          "end": 86,
+          "expanded_url": "https://x.com/excited_naive/status/2121808760872247346/photo/1",
+          "media_key": "3_2121808752798277632",
+          "start": 63,
+          "url": "https://t.co/dGV7EeCP4I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122234648600404056",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121808752798277632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121808760872247346",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @excited_naive: 这周少女与战车的剧场版特典里没有少女只有战车了草（\n\n那不是正好可以来小平站拍合照了🤓 https://t.co/dGV7EeCP4I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1710,
+        "media_key": "3_2121808752798277632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIt0Z_bIAA8KSr.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121808752798277632"
+          ],
+          "media_source_tweet_id": [
+            "2121808760872247346"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2122234648600404056",
+        "created_at": "2026-11-16T07:45:44.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:45:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122234648600404056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "710834337965420544",
+              "start": 3,
+              "username": "excited_naive"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dGV7EeCP4I",
+              "end": 86,
+              "expanded_url": "https://x.com/excited_naive/status/2121808760872247346/photo/1",
+              "media_key": "3_2121808752798277632",
+              "start": 63,
+              "url": "https://t.co/dGV7EeCP4I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122234648600404056",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121808752798277632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121808760872247346",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @excited_naive: 这周少女与战车的剧场版特典里没有少女只有战车了草（\n\n那不是正好可以来小平站拍合照了🤓 https://t.co/dGV7EeCP4I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121808752798277632"
+          ]
+        },
+        "author_id": "710834337965420544",
+        "conversation_id": "2121808760872247346",
+        "created_at": "2026-11-15T03:33:24.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:33:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121808760872247346"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dGV7EeCP4I",
+              "end": 67,
+              "expanded_url": "https://x.com/excited_naive/status/2121808760872247346/photo/1",
+              "media_key": "3_2121808752798277632",
+              "start": 44,
+              "url": "https://t.co/dGV7EeCP4I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121808760872247346",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121808752798277632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 8174,
+          "like_count": 293,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "这周少女与战车的剧场版特典里没有少女只有战车了草（\n\n那不是正好可以来小平站拍合照了🤓 https://t.co/dGV7EeCP4I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2122234648600404056",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 191,
+          "like_count": 12158,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1148
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-18T14:24:47.000Z",
+        "description": "聖地、コラボイベント巡礼bot（迫真）/ 限界旅 / 萌豚/ B級グルメ / 登山（35/100）/ 乗り鉄(駅メモ8964駅達成） / 温泉むすめ / 🏫🐴",
+        "id": "710834337965420544",
+        "is_identity_verified": false,
+        "location": "星取県倉野川市/限界旅途中",
+        "most_recent_tweet_id": "2122206043208114363",
+        "name": "イのヒ英オ",
+        "pinned_tweet_id": "2070414774081597902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/710834337965420544/1616899047",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1966293410328776705/GhnV75r2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1878,
+          "following_count": 1335,
+          "like_count": 140792,
+          "listed_count": 12,
+          "media_count": 7730,
+          "tweet_count": 40533
+        },
+        "url": "",
+        "username": "excited_naive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

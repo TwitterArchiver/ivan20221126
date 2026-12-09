@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2120783858669097129",
+    "created_at": "2026-11-12T13:44:58.000Z",
+    "display_text_range": [
+      39,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T14:44:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120875502965760266"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2088863360477782016",
+          "start": 0,
+          "username": "LMSTARLIGHT06"
+        },
+        {
+          "end": 28,
+          "id": "1802704441961017344",
+          "start": 15,
+          "username": "misumikaede3"
+        },
+        {
+          "end": 38,
+          "id": "2054196065172344832",
+          "start": 29,
+          "username": "GptRainy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120875502965760266",
+    "in_reply_to_user_id": "2088863360477782016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120801169371189473",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LMSTARLIGHT06 @misumikaede3 @GptRainy 殉道者情结百分百"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2120783858669097129",
+        "created_at": "2026-11-12T13:44:58.000Z",
+        "display_text_range": [
+          39,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:44:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120875502965760266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2088863360477782016",
+              "start": 0,
+              "username": "LMSTARLIGHT06"
+            },
+            {
+              "end": 28,
+              "id": "1802704441961017344",
+              "start": 15,
+              "username": "misumikaede3"
+            },
+            {
+              "end": 38,
+              "id": "2054196065172344832",
+              "start": 29,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120875502965760266",
+        "in_reply_to_user_id": "2088863360477782016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120801169371189473",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LMSTARLIGHT06 @misumikaede3 @GptRainy 殉道者情结百分百"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088863360477782016",
+        "conversation_id": "2120783858669097129",
+        "created_at": "2026-11-12T08:49:36.000Z",
+        "display_text_range": [
+          24,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:49:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120801169371189473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1802704441961017344",
+              "start": 0,
+              "username": "misumikaede3"
+            },
+            {
+              "end": 23,
+              "id": "2054196065172344832",
+              "start": 14,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120801169371189473",
+        "in_reply_to_user_id": "1802704441961017344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120795052385677447",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@misumikaede3 @GptRainy 所以我真想cos一下春风（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2120875502965760266",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 312,
+          "following_count": 189,
+          "like_count": 12092,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1136
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T05:42:30.000Z",
+        "description": "持证MTF｜hrt：2025/12/5｜oder💊｜人生进度：60%｜产自2006/9｜初中学历｜177cm/69kg｜同类互fo｜tg:https://t.co/P12rQp8DTz｜独立音乐人｜Vibe Coder\n永远的姐姐@17nuun\n永远的重要之人：@jxmo1141\nあるじ：@FFMMapple",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 115,
+                "username": "17nuun"
+              },
+              {
+                "end": 140,
+                "start": 131,
+                "username": "jxmo1141"
+              },
+              {
+                "end": 155,
+                "start": 145,
+                "username": "FFMMapple"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/NewLightAsia",
+                "end": 92,
+                "expanded_url": "http://t.me/NewLightAsia",
+                "start": 69,
+                "url": "https://t.co/P12rQp8DTz"
+              }
+            ]
+          }
+        },
+        "id": "2088863360477782016",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2120834227973570749",
+        "name": "LonelyMoon·暗适应",
+        "pinned_tweet_id": "2117031822458757153",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088863360477782016/1786859070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116843914556833792/AtTs4j6f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 343,
+          "like_count": 5157,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 1163
+        },
+        "url": "",
+        "username": "LMSTARLIGHT06",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T14:06:56.000Z",
+        "description": "20+ AuDHD BPD🌪️ enby 🍥 2025.11.14 oder💊\n精神状态奇异 政治倾向奇特 想成为不走极端的人\n🐱：@bolckAshley @RenChanXoX @kurokisama_TvT @whw8964001",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 66,
+                "username": "bolckAshley"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "RenChanXoX"
+              },
+              {
+                "end": 106,
+                "start": 91,
+                "username": "kurokisama_TvT"
+              },
+              {
+                "end": 118,
+                "start": 107,
+                "username": "whw8964001"
+              }
+            ]
+          }
+        },
+        "id": "1802704441961017344",
+        "is_identity_verified": false,
+        "location": "燃素与以太之地",
+        "most_recent_tweet_id": "2120844316247806440",
+        "name": "三角枫🏳️‍⚧️#井宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802704441961017344/1780659040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108582584288739329/LEnTQNtC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1836,
+          "following_count": 1414,
+          "like_count": 46089,
+          "listed_count": 4,
+          "media_count": 475,
+          "tweet_count": 15649
+        },
+        "url": "",
+        "username": "misumikaede3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120873545714876700",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2483,
+          "following_count": 1100,
+          "like_count": 4299,
+          "listed_count": 1,
+          "media_count": 511,
+          "tweet_count": 2341
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

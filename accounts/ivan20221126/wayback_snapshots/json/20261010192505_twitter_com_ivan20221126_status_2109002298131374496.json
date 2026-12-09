@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109002292456546304"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109002298131374496",
+    "created_at": "2026-10-10T19:25:05.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T20:25:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109002298131374496"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/u7AjiDOIcv",
+          "end": 144,
+          "expanded_url": "https://x.com/ivan20221126/status/2109002298131374496/photo/1",
+          "media_key": "3_2109002292456546304",
+          "start": 121,
+          "url": "https://t.co/u7AjiDOIcv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109002298131374496",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109002292456546304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哦对了，这么说来，想必我们的后藤先生/右蓝染小姐应该熟读马克思主义著作吧。嘛，该不会连哥达纲领批判1844手稿反杜林论这些都没读过吧？批人的时候倒是知道拿后藤最爱的毛选，马克思来压人了。对国内除了宁广猴的422联指，不会其他啥也不知道吧🥺🥺 https://t.co/u7AjiDOIcv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1675,
+        "media_key": "3_2109002292456546304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSuaThbYAASldT.jpg",
+        "width": 1263
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109002292456546304"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109002298131374496",
+        "created_at": "2026-10-10T19:25:05.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T20:25:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109002298131374496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u7AjiDOIcv",
+              "end": 144,
+              "expanded_url": "https://x.com/ivan20221126/status/2109002298131374496/photo/1",
+              "media_key": "3_2109002292456546304",
+              "start": 121,
+              "url": "https://t.co/u7AjiDOIcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109002298131374496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109002292456546304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哦对了，这么说来，想必我们的后藤先生/右蓝染小姐应该熟读马克思主义著作吧。嘛，该不会连哥达纲领批判1844手稿反杜林论这些都没读过吧？批人的时候倒是知道拿后藤最爱的毛选，马克思来压人了。对国内除了宁广猴的422联指，不会其他啥也不知道吧🥺🥺 https://t.co/u7AjiDOIcv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109002298131374496",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285,
+          "following_count": 186,
+          "like_count": 10301,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 969
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

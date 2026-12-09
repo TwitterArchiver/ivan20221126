@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2119534046795747614",
+    "created_at": "2026-11-09T03:30:59.000Z",
+    "display_text_range": [
+      9,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T04:30:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119633826276413873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119633826276413873",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119534046795747614",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 想象一下我是你的tcc男友，网上搜到学校建筑图，拿几个红笔随便画了一下路线，拿上弹弓跟自己朋友中午中秋节吃完饭骑着雅迪电瓶车来到学校开直播准备开杀，结果铁门锁了进不去，还被保安大爷骂了，灰溜溜骑电瓶车跑路下播回家继续吃月饼，沦为直播间几千人的笑柄"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2119534041343123457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWoY-xea4AEIE1i.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2119534046795747614",
+        "created_at": "2026-11-09T03:30:59.000Z",
+        "display_text_range": [
+          9,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:30:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119633826276413873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119633826276413873",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119534046795747614",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 想象一下我是你的tcc男友，网上搜到学校建筑图，拿几个红笔随便画了一下路线，拿上弹弓跟自己朋友中午中秋节吃完饭骑着雅迪电瓶车来到学校开直播准备开杀，结果铁门锁了进不去，还被保安大爷骂了，灰溜溜骑电瓶车跑路下播回家继续吃月饼，沦为直播间几千人的笑柄"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119534041343123457"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2119534046795747614",
+        "created_at": "2026-11-08T20:54:30.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T21:54:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119534046795747614"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mmk8JI0b33",
+              "end": 74,
+              "expanded_url": "https://x.com/gscdrd3/status/2119534046795747614/photo/1",
+              "media_key": "3_2119534041343123457",
+              "start": 51,
+              "url": "https://t.co/mmk8JI0b33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119534046795747614",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119534041343123457"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 717,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "直男痞子tcc野爹随意搞耍爆虐毁你脑阳痿早泄贱屌狗奴滚来伺候你雄臭骚汗毛叔321操你妈死全家泄精废物 https://t.co/mmk8JI0b33"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2119633826276413873",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 187,
+          "like_count": 11903,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1123
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "来自河南驻马店，喜欢bbc戴锁和做题，幻想找个黑爹牛走自己对象，雷：跨性别同性恋支黑反贼目田腊左粉红蜘蛛黑人皇汉回民，几乎是处男  不是mtf  门槛50",
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119633535103627692",
+        "name": "网调且骚爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 652,
+          "following_count": 646,
+          "like_count": 629,
+          "listed_count": 1,
+          "media_count": 90,
+          "tweet_count": 709
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

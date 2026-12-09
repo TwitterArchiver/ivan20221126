@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2113316248297869783",
+    "created_at": "2026-10-22T17:07:11.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T18:07:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113316248297869783"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2085986483417251840",
+          "start": 3,
+          "username": "babenhua3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113316248297869783",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113304434302406698",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @babenhua3: 本圈一切炒作纯度问题的 只是在找一个溢价切入点来蒙骗多金者凭什么自己卖的贵 是一种“心理按摩”  绝无他况  食品卖的贵就要说“有机” 服饰卖的贵就要说“设计” 服务卖的贵就要说“大师” 试剂卖的贵就要说“纯度” 但是转头发现不论贵贱来自批发市场…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2113316248297869783",
+        "created_at": "2026-10-22T17:07:11.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:07:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113316248297869783"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2085986483417251840",
+              "start": 3,
+              "username": "babenhua3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113316248297869783",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113304434302406698",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @babenhua3: 本圈一切炒作纯度问题的 只是在找一个溢价切入点来蒙骗多金者凭什么自己卖的贵 是一种“心理按摩”  绝无他况  食品卖的贵就要说“有机” 服饰卖的贵就要说“设计” 服务卖的贵就要说“大师” 试剂卖的贵就要说“纯度” 但是转头发现不论贵贱来自批发市场…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085986483417251840",
+        "conversation_id": "2113304434302406698",
+        "created_at": "2026-10-22T16:20:15.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:20:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113304434302406698"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113304434302406698",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "本圈一切炒作纯度问题的 只是在找一个溢价切入点来蒙骗多金者凭什么自己卖的贵 是一种“心理按摩”  绝无他况  食品卖的贵就要说“有机” 服饰卖的贵就要说“设计” 服务卖的贵就要说“大师” 试剂卖的贵就要说“纯度” 但是转头发现不论贵贱来自批发市场 但八本华最爱讲市场经济自由意志 望广大消费者理性思考！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2113316248297869783",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 183,
+          "like_count": 10968,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1027
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T07:08:49.000Z",
+        "description": "",
+        "id": "2085986483417251840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113304434302406698",
+        "name": "八本华",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085986483417251840/1786173292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085988095149867008/Rsvh5Y-R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 95,
+          "like_count": 1117,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 87
+        },
+        "url": "",
+        "username": "babenhua3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

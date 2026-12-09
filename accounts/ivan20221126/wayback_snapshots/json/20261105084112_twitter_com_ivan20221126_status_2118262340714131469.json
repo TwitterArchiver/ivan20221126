@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117980096048906240"
+      ],
+      "media_source_tweet_id": [
+        "2117980108224921913"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2118262340714131469",
+    "created_at": "2026-11-05T08:41:12.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118262340714131469"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1929550215666614273",
+          "start": 3,
+          "username": "MagoUltraSecret"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RUB4H3JY29",
+          "end": 44,
+          "expanded_url": "https://x.com/MagoUltraSecret/status/2117980108224921913/video/1",
+          "media_key": "13_2117980096048906240",
+          "start": 21,
+          "url": "https://t.co/RUB4H3JY29"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118262340714131469",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2117980096048906240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117980108224921913",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MagoUltraSecret: https://t.co/RUB4H3JY29"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10866,
+        "height": 360,
+        "media_key": "13_2117980096048906240",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117980096048906240/img/uN1H-EwMReHVcQoq.jpg",
+        "public_metrics": {
+          "view_count": 375038
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117980096048906240/vid/avc1/480x270/zyn2RqApKIi8x8bR.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117980096048906240/vid/avc1/640x360/a7bTui471wMstO96.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117980096048906240/pl/ME5RSiRYvyccUbrX.m3u8?v=cfc"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117980096048906240"
+          ],
+          "media_source_tweet_id": [
+            "2117980108224921913"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2118262340714131469",
+        "created_at": "2026-11-05T08:41:12.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118262340714131469"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1929550215666614273",
+              "start": 3,
+              "username": "MagoUltraSecret"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RUB4H3JY29",
+              "end": 44,
+              "expanded_url": "https://x.com/MagoUltraSecret/status/2117980108224921913/video/1",
+              "media_key": "13_2117980096048906240",
+              "start": 21,
+              "url": "https://t.co/RUB4H3JY29"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118262340714131469",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117980096048906240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117980108224921913",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MagoUltraSecret: https://t.co/RUB4H3JY29"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117980096048906240"
+          ]
+        },
+        "author_id": "1929550215666614273",
+        "conversation_id": "2117980108224921913",
+        "created_at": "2026-11-04T13:59:42.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:59:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117980108224921913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RUB4H3JY29",
+              "end": 23,
+              "expanded_url": "https://x.com/MagoUltraSecret/status/2117980108224921913/video/1",
+              "media_key": "13_2117980096048906240",
+              "start": 0,
+              "url": "https://t.co/RUB4H3JY29"
+            },
+            {
+              "display_url": "x.com/RijekaUna/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/RijekaUna/status/2117944496696480078",
+              "start": 24,
+              "url": "https://t.co/6uXk90Urq8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117980108224921913",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117980096048906240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2229,
+          "impression_count": 529947,
+          "like_count": 5005,
+          "quote_count": 6,
+          "reply_count": 37,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117944496696480078",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/RUB4H3JY29 https://t.co/6uXk90Urq8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2118262340714131469",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 308,
+          "following_count": 186,
+          "like_count": 11730,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1107
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-02T14:46:53.000Z",
+        "description": "18 year old MAN. Lover of 🇫🇷🇺🇦. I make unhinged comments. Very ill of mind but still a moralfag.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "forrestfire.straw.page",
+                "end": 23,
+                "expanded_url": "https://forrestfire.straw.page/",
+                "start": 0,
+                "url": "https://t.co/45FmWmMraE"
+              }
+            ]
+          }
+        },
+        "id": "1929550215666614273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118137508106248289",
+        "name": "Forrest 🇧🇷",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929550215666614273/1755635315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116535600404631552/6EXW7mly_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1359,
+          "following_count": 1182,
+          "like_count": 39454,
+          "listed_count": 11,
+          "media_count": 1436,
+          "tweet_count": 7845
+        },
+        "url": "https://t.co/45FmWmMraE",
+        "username": "MagoUltraSecret",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2128006981315444915",
+    "created_at": "2026-12-02T06:02:55.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T07:02:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128006981315444915"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ny_Roselialab/…",
+          "end": 64,
+          "expanded_url": "https://twitter.com/ny_Roselialab/status/2127583038548971782",
+          "start": 41,
+          "url": "https://t.co/ys4bGx5mCI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128006981315444915",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127583038548971782",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哈哈哈，源革几块钱一蚝壳的卖，赚钱赚的飞起，某三字药商200块钱卖rc纯公益🤣🤣 https://t.co/ys4bGx5mCI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127583022342131712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYaxfITa0AAguq_.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2128006981315444915",
+        "created_at": "2026-12-02T06:02:55.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T07:02:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128006981315444915"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ny_Roselialab/…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/ny_Roselialab/status/2127583038548971782",
+              "start": 41,
+              "url": "https://t.co/ys4bGx5mCI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128006981315444915",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127583038548971782",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哈哈哈，源革几块钱一蚝壳的卖，赚钱赚的飞起，某三字药商200块钱卖rc纯公益🤣🤣 https://t.co/ys4bGx5mCI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127583022342131712"
+          ]
+        },
+        "author_id": "1052806035147083778",
+        "conversation_id": "2127583038548971782",
+        "created_at": "2026-12-01T01:58:19.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T02:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127583038548971782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IsRhs8xiVd",
+              "end": 42,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2127583038548971782/photo/1",
+              "media_key": "3_2127583022342131712",
+              "start": 19,
+              "url": "https://t.co/IsRhs8xiVd"
+            },
+            {
+              "display_url": "x.com/ny_roselialab/…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/ny_roselialab/status/2127397211214688274",
+              "start": 43,
+              "url": "https://t.co/4y2TUYtBVq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127583038548971782",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127583022342131712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1750,
+          "like_count": 4,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127397211214688274",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "合着找的销售和运营是龙头呗这么护短😃 https://t.co/IsRhs8xiVd https://t.co/4y2TUYtBVq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2128006981315444915",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 193,
+          "like_count": 12867,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1215
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-18T06:18:13.000Z",
+        "description": "主人@yujie258🚪50，喜欢吃凤梨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "yujie258"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+elO9Ap7ad5Y5N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+elO9Ap7ad5Y5NzQx",
+                "start": 0,
+                "url": "https://t.co/k9yizovn31"
+              }
+            ]
+          }
+        },
+        "id": "1052806035147083778",
+        "is_identity_verified": false,
+        "location": "不老山",
+        "most_recent_tweet_id": "2127981710604378581",
+        "name": "宁宇（半颗凤梨）",
+        "pinned_tweet_id": "2119086074127630603",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125482842146902016/d4nk9Vf3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 121,
+          "like_count": 250,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 159
+        },
+        "url": "https://t.co/k9yizovn31",
+        "username": "ny_Roselialab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

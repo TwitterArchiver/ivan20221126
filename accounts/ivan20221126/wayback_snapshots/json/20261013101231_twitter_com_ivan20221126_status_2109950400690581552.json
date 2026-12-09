@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109826168669229056"
+      ],
+      "media_source_tweet_id": [
+        "2109826191725387845"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109950400690581552",
+    "created_at": "2026-10-13T10:12:31.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:12:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109950400690581552"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1836385795453915140",
+          "start": 3,
+          "username": "cnrg0728"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/f8Vbt8uiaC",
+          "end": 37,
+          "expanded_url": "https://x.com/cnrg0728/status/2109826191725387845/video/1",
+          "media_key": "13_2109826168669229056",
+          "start": 14,
+          "url": "https://t.co/f8Vbt8uiaC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109950400690581552",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2109826168669229056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1461
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109826191725387845",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @cnrg0728: https://t.co/f8Vbt8uiaC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19504,
+        "height": 720,
+        "media_key": "13_2109826168669229056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109826168669229056/img/l3l0wjJaw6CHHDtF.jpg",
+        "public_metrics": {
+          "view_count": 34485
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109826168669229056/vid/avc1/320x320/ccf4U0Sm11L12-ZI.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109826168669229056/vid/avc1/540x540/4S0n6_UXDmBzuDBW.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109826168669229056/vid/avc1/720x720/bp28dIYWqePaUQwR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109826168669229056/pl/3Es04tJSZgFkfFrZ.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109826168669229056"
+          ],
+          "media_source_tweet_id": [
+            "2109826191725387845"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109950400690581552",
+        "created_at": "2026-10-13T10:12:31.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:12:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109950400690581552"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1836385795453915140",
+              "start": 3,
+              "username": "cnrg0728"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/f8Vbt8uiaC",
+              "end": 37,
+              "expanded_url": "https://x.com/cnrg0728/status/2109826191725387845/video/1",
+              "media_key": "13_2109826168669229056",
+              "start": 14,
+              "url": "https://t.co/f8Vbt8uiaC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109950400690581552",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2109826168669229056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1461
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109826191725387845",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @cnrg0728: https://t.co/f8Vbt8uiaC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109826168669229056"
+          ]
+        },
+        "author_id": "1836385795453915140",
+        "conversation_id": "2109826191725387845",
+        "created_at": "2026-10-13T01:58:57.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T02:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109826191725387845"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f8Vbt8uiaC",
+              "end": 23,
+              "expanded_url": "https://x.com/cnrg0728/status/2109826191725387845/video/1",
+              "media_key": "13_2109826168669229056",
+              "start": 0,
+              "url": "https://t.co/f8Vbt8uiaC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109826191725387845",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2109826168669229056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1144,
+          "impression_count": 78955,
+          "like_count": 5955,
+          "quote_count": 123,
+          "reply_count": 0,
+          "retweet_count": 1461
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "https://t.co/f8Vbt8uiaC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109950400690581552",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 294,
+          "following_count": 187,
+          "like_count": 10568,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 996
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-18T12:44:38.000Z",
+        "description": "1차 | 연공계 | 구독 블언블",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "posty.pe/fac073",
+                "end": 23,
+                "expanded_url": "https://posty.pe/fac073",
+                "start": 0,
+                "url": "https://t.co/CGnJVWoCQK"
+              }
+            ]
+          }
+        },
+        "id": "1836385795453915140",
+        "is_identity_verified": false,
+        "location": "I ⓒ호로롭 H ⓒ히히",
+        "most_recent_tweet_id": "2109915475895357703",
+        "name": "청령",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1836385795453915140/1791126165",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105476405719072768/2Ep9p0Zn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 351,
+          "like_count": 25067,
+          "listed_count": 7,
+          "media_count": 3929,
+          "tweet_count": 37619
+        },
+        "url": "https://t.co/CGnJVWoCQK",
+        "username": "cnrg0728",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

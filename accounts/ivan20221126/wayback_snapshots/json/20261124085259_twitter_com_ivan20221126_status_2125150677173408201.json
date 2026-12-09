@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2125150677173408201",
+    "created_at": "2026-11-24T08:52:59.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T09:52:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125150677173408201"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ee_opioids/sta…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/ee_opioids/status/2124848595979354294",
+          "start": 20,
+          "url": "https://t.co/dSNjMI1yEV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125150677173408201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124848595979354294",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哈哈，2425年ympr时代不也是这样 https://t.co/dSNjMI1yEV"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2125150677173408201",
+        "created_at": "2026-11-24T08:52:59.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:52:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125150677173408201"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ee_opioids/sta…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/ee_opioids/status/2124848595979354294",
+              "start": 20,
+              "url": "https://t.co/dSNjMI1yEV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125150677173408201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124848595979354294",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哈哈，2425年ympr时代不也是这样 https://t.co/dSNjMI1yEV"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1980612830824132609",
+        "conversation_id": "2124848595979354294",
+        "created_at": "2026-11-23T12:52:37.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:52:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124848595979354294"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124848595979354294",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3388,
+          "like_count": 87,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我告诉你们药圈已经烂死了 我不想针对任何人我只想现在药圈有没有一个不害怕晶哥的有没有一个能抗审的有没有一个能知道点安全的 能不能有一个不比谁吃的药多的 你们以为阿片很好吗 你们以为吃阿片的人最酷吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2125150677173408201",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 193,
+          "like_count": 12537,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 1176
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-21T12:31:20.000Z",
+        "description": "你想成為我生命中的一部分麼？/尊守 X 及国家行为规范/无违规请误模仿/EN 学习中/國語 OK/药理 OK/eSIM/dgspost/USDT/USD/BGP/EUR/🇬🇧🇺🇸🇪🇺/不见证/不吸毒/Stop Discrimination❌/哲学/",
+        "id": "1980612830824132609",
+        "is_identity_verified": true,
+        "location": "London, England",
+        "most_recent_tweet_id": "2124848996707701133",
+        "name": "ee",
+        "pinned_tweet_id": "2064581069702050184",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1980612830824132609/1785674871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101699422585561088/zg5X_jfN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1169,
+          "following_count": 974,
+          "like_count": 14144,
+          "listed_count": 2,
+          "media_count": 361,
+          "tweet_count": 2867
+        },
+        "url": "",
+        "username": "ee_opioids",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

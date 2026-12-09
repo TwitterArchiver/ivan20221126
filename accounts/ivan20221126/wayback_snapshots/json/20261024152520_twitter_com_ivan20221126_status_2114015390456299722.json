@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2114015390456299722",
+    "created_at": "2026-10-24T15:25:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T16:25:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114015390456299722"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1262022551850463233",
+          "start": 3,
+          "username": "cvJWIAVvcEOrz1C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114015390456299722",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1914
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113769048723071059",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cvJWIAVvcEOrz1C: 歯磨き中に催した為、そのままトイレへ\n貯まったつばを吐き出した結果ち〇ぽに直撃\nその瞬間凄まじい激痛が走りとっさにペーパーで拭くも\nさらに歯磨き粉をち〇ぽに擦り込むことになり命の危険を感じでち○ぽ丸出しで風呂場へ\nお湯で洗い流そうと試み…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2114015390456299722",
+        "created_at": "2026-10-24T15:25:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T16:25:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114015390456299722"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1262022551850463233",
+              "start": 3,
+              "username": "cvJWIAVvcEOrz1C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114015390456299722",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1914
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113769048723071059",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cvJWIAVvcEOrz1C: 歯磨き中に催した為、そのままトイレへ\n貯まったつばを吐き出した結果ち〇ぽに直撃\nその瞬間凄まじい激痛が走りとっさにペーパーで拭くも\nさらに歯磨き粉をち〇ぽに擦り込むことになり命の危険を感じでち○ぽ丸出しで風呂場へ\nお湯で洗い流そうと試み…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1262022551850463233",
+        "conversation_id": "2113769048723071059",
+        "created_at": "2026-10-23T23:06:27.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T00:06:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113769048723071059"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113769048723071059",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1616,
+          "impression_count": 1149268,
+          "like_count": 25329,
+          "quote_count": 118,
+          "reply_count": 87,
+          "retweet_count": 1914
+        },
+        "reply_settings": "everyone",
+        "text": "歯磨き中に催した為、そのままトイレへ\n貯まったつばを吐き出した結果ち〇ぽに直撃\nその瞬間凄まじい激痛が走りとっさにペーパーで拭くも\nさらに歯磨き粉をち〇ぽに擦り込むことになり命の危険を感じでち○ぽ丸出しで風呂場へ\nお湯で洗い流そうと試みるもお湯の前に水が出て\n凄まじい爽快感と清涼感"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2114015390456299722",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 294,
+          "following_count": 182,
+          "like_count": 11104,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1036
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-17T14:11:13.000Z",
+        "description": "16年2月に柱島に着任\n二期移行時に帆筵に異動\n\nイベは基本甲攻略\n時々ランカー\n\nアイコンのイラストはアヒルちゃんさんに書いていただきました！\nサムネの方もアヒルちゃんニキに許可頂いたのでお休みもっちーに\n最近イイネして下さった方は無言でフォローさせて頂いてます",
+        "id": "1262022551850463233",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114003769549828508",
+        "name": "75号",
+        "pinned_tweet_id": "1781305488585748754",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1262022551850463233/1721397275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1722253693599514624/JfzscUP9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3044,
+          "following_count": 3996,
+          "like_count": 98391,
+          "listed_count": 23,
+          "media_count": 1129,
+          "tweet_count": 12393
+        },
+        "url": "",
+        "username": "cvJWIAVvcEOrz1C",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

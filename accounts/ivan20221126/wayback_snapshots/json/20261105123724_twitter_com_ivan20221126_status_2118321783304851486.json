@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118145786932236288"
+      ],
+      "media_source_tweet_id": [
+        "2118145806112850038"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118321783304851486",
+    "created_at": "2026-11-05T12:37:24.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:37:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118321783304851486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1812296611776663552",
+          "start": 3,
+          "username": "Lord_carmie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hq2TtjQLa6",
+          "end": 52,
+          "expanded_url": "https://x.com/Lord_carmie/status/2118145806112850038/video/1",
+          "media_key": "13_2118145786932236288",
+          "start": 29,
+          "url": "https://t.co/hq2TtjQLa6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118321783304851486",
+    "lang": "de",
+    "media_metadata": [
+      {
+        "media_key": "13_2118145786932236288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 451
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118145806112850038",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lord_carmie: Cyberburger https://t.co/hq2TtjQLa6"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15509,
+        "height": 806,
+        "media_key": "13_2118145786932236288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118145786932236288/img/q8TdGRRNQKSDWEW3.jpg",
+        "public_metrics": {
+          "view_count": 110973
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118145786932236288/vid/avc1/320x446/rCEmE4Zb1iVgyRc9.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118145786932236288/vid/avc1/480x670/hrY5DC6JL5lowagw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118145786932236288/vid/avc1/576x806/PKtsco0cv426Fe6S.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118145786932236288/pl/5400QbVM24_DJvHX.m3u8?v=437"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118145786932236288"
+          ],
+          "media_source_tweet_id": [
+            "2118145806112850038"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118321783304851486",
+        "created_at": "2026-11-05T12:37:24.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:37:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118321783304851486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1812296611776663552",
+              "start": 3,
+              "username": "Lord_carmie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hq2TtjQLa6",
+              "end": 52,
+              "expanded_url": "https://x.com/Lord_carmie/status/2118145806112850038/video/1",
+              "media_key": "13_2118145786932236288",
+              "start": 29,
+              "url": "https://t.co/hq2TtjQLa6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118321783304851486",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "13_2118145786932236288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 451
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118145806112850038",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lord_carmie: Cyberburger https://t.co/hq2TtjQLa6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118145786932236288"
+          ]
+        },
+        "author_id": "1812296611776663552",
+        "conversation_id": "2118145806112850038",
+        "created_at": "2026-11-05T00:58:08.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T01:58:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118145806112850038"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hq2TtjQLa6",
+              "end": 35,
+              "expanded_url": "https://x.com/Lord_carmie/status/2118145806112850038/video/1",
+              "media_key": "13_2118145786932236288",
+              "start": 12,
+              "url": "https://t.co/hq2TtjQLa6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118145806112850038",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "13_2118145786932236288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1415,
+          "impression_count": 213860,
+          "like_count": 6121,
+          "quote_count": 37,
+          "reply_count": 69,
+          "retweet_count": 451
+        },
+        "reply_settings": "everyone",
+        "text": "Cyberburger https://t.co/hq2TtjQLa6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2118321783304851486",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 308,
+          "following_count": 186,
+          "like_count": 11738,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1107
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T01:24:53.000Z",
+        "description": "otaku gamer nerd  fã de soulslike fantasia mechas e outras coisas de Virgem #HS⛩️",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 79,
+                "start": 76,
+                "tag": "HS"
+              }
+            ]
+          }
+        },
+        "id": "1812296611776663552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118318284315521396",
+        "name": "Lord carmesim 🩸",
+        "pinned_tweet_id": "2090432169596309658",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812296611776663552/1788018724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093728395653730304/7Npm3My8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 805,
+          "following_count": 435,
+          "like_count": 1735,
+          "listed_count": 3,
+          "media_count": 3176,
+          "tweet_count": 4533
+        },
+        "url": "",
+        "username": "Lord_carmie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

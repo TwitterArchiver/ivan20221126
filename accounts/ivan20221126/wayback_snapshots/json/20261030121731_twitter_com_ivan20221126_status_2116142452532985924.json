@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2116142452532985924",
+    "created_at": "2026-10-30T12:17:31.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T13:17:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116142452532985924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1468158904186068999",
+          "start": 3,
+          "username": "dan03093622"
+        },
+        {
+          "end": 25,
+          "id": "2074503505721819136",
+          "start": 17,
+          "username": "ma05636"
+        },
+        {
+          "end": 40,
+          "id": "1380559563972345862",
+          "start": 26,
+          "username": "AmundsonElena"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116142452532985924",
+    "lang": "de",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115931706041794616",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dan03093622: @ma05636 @AmundsonElena „Man setze den aufrechtesten Revolutionär auf einen Thron, und er wird zum schlimmsten Diktator.“…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2116142452532985924",
+        "created_at": "2026-10-30T12:17:31.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:17:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116142452532985924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1468158904186068999",
+              "start": 3,
+              "username": "dan03093622"
+            },
+            {
+              "end": 25,
+              "id": "2074503505721819136",
+              "start": 17,
+              "username": "ma05636"
+            },
+            {
+              "end": 40,
+              "id": "1380559563972345862",
+              "start": 26,
+              "username": "AmundsonElena"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116142452532985924",
+        "lang": "de",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115931706041794616",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dan03093622: @ma05636 @AmundsonElena „Man setze den aufrechtesten Revolutionär auf einen Thron, und er wird zum schlimmsten Diktator.“…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468158904186068999",
+        "conversation_id": "2115725728377360423",
+        "created_at": "2026-10-29T22:20:05.000Z",
+        "display_text_range": [
+          24,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T23:20:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115931706041794616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2074503505721819136",
+              "start": 0,
+              "username": "ma05636"
+            },
+            {
+              "end": 23,
+              "id": "1380559563972345862",
+              "start": 9,
+              "username": "AmundsonElena"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "9f659d51e5c5deae"
+        },
+        "id": "2115931706041794616",
+        "in_reply_to_user_id": "2074503505721819136",
+        "lang": "de",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 396,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115807337801982005",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ma05636 @AmundsonElena „Man setze den aufrechtesten Revolutionär auf einen Thron, und er wird zum schlimmsten Diktator.“\n\nMichail Bakunin"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2116142452532985924",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 184,
+          "like_count": 11456,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1083
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-07T10:02:34.000Z",
+        "description": "für:  🇺🇦, Solidarität, mehr weibliche und migrantische Stimmen in Politik und Gesellschaft.\ngegen: oasch | ❤️:  Gemeindebau -und WienGeschichte, Ex-YU, 🎸",
+        "id": "1468158904186068999",
+        "is_identity_verified": false,
+        "location": "Wien",
+        "most_recent_tweet_id": "2116142058943504855",
+        "name": "Rat ї mir",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468158904186068999/1707613767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761867209696010240/3aGq5_Td_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 707,
+          "following_count": 1011,
+          "like_count": 44962,
+          "listed_count": 10,
+          "media_count": 335,
+          "tweet_count": 12251
+        },
+        "url": "",
+        "username": "dan03093622",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-07T14:40:34.000Z",
+        "description": "",
+        "id": "2074503505721819136",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2116134314576667083",
+        "name": "史诗美味拌饭酱",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074504493438541824/oQvfU3on_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 47,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 189
+        },
+        "url": "",
+        "username": "ma05636",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-09T16:33:48.000Z",
+        "description": "Who's looking for me?🇺🇦🇺🇦🇺🇦🇺🇦🇺🇦",
+        "id": "1380559563972345862",
+        "is_identity_verified": false,
+        "location": "Switzerland",
+        "most_recent_tweet_id": "2116140255527203157",
+        "name": "威尔逊 · 爱德华兹NAFO Fella 🇺🇦🇺🇦🇺🇦",
+        "pinned_tweet_id": "1810492714808713451",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1380559563972345862/1688921012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1409787693790228481/LlJlasWm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3359,
+          "following_count": 5935,
+          "like_count": 81801,
+          "listed_count": 22,
+          "media_count": 3786,
+          "tweet_count": 20437
+        },
+        "url": "",
+        "username": "AmundsonElena",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

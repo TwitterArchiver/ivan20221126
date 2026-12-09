@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123228393206620160"
+      ],
+      "media_source_tweet_id": [
+        "2123228395861619013"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123760828604362921",
+    "created_at": "2026-11-20T12:50:13.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:50:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123760828604362921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1657175394267848704",
+          "start": 3,
+          "username": "Zh40Le1ZOOB"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UUKOjIu0yt",
+          "end": 105,
+          "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/1",
+          "media_key": "3_2123228393206620160",
+          "start": 82,
+          "url": "https://t.co/UUKOjIu0yt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123760828604362921",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123228393206620160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123228395861619013",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Zh40Le1ZOOB: 小逼崽子自己在我这买了多少低价日雌自己心里没点逼数？还跟我俩咋咋呼呼装上精英了，连个海关申报都不会搞得有多废物？\n以下为基础信息 https://t.co/UUKOjIu0yt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123228393206620160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXc4-WoaoAArDmn.jpg",
+        "width": 878
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123228392682311680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXc4-UraUAAguaZ.jpg",
+        "width": 878
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123228392548147200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXc4-ULbIAAolQy.jpg",
+        "width": 878
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123228393206620160"
+          ],
+          "media_source_tweet_id": [
+            "2123228395861619013"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123760828604362921",
+        "created_at": "2026-11-20T12:50:13.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123760828604362921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1657175394267848704",
+              "start": 3,
+              "username": "Zh40Le1ZOOB"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 105,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/1",
+              "media_key": "3_2123228393206620160",
+              "start": 82,
+              "url": "https://t.co/UUKOjIu0yt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123760828604362921",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123228393206620160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123228395861619013",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Zh40Le1ZOOB: 小逼崽子自己在我这买了多少低价日雌自己心里没点逼数？还跟我俩咋咋呼呼装上精英了，连个海关申报都不会搞得有多废物？\n以下为基础信息 https://t.co/UUKOjIu0yt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123228393206620160",
+            "3_2123228392682311680",
+            "3_2123228392548147200"
+          ]
+        },
+        "author_id": "1657175394267848704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123228395861619013",
+        "created_at": "2026-11-19T01:34:31.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:34:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123228395861619013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 88,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/1",
+              "media_key": "3_2123228393206620160",
+              "start": 65,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 88,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/2",
+              "media_key": "3_2123228392682311680",
+              "start": 65,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 88,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/3",
+              "media_key": "3_2123228392548147200",
+              "start": 65,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 112,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2123091011069215056",
+              "start": 89,
+              "url": "https://t.co/SitVbg9EUf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123228395861619013",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123228393206620160"
+          },
+          {
+            "media_key": "3_2123228392682311680"
+          },
+          {
+            "media_key": "3_2123228392548147200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 16111,
+          "like_count": 213,
+          "quote_count": 13,
+          "reply_count": 13,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123091011069215056",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小逼崽子自己在我这买了多少低价日雌自己心里没点逼数？还跟我俩咋咋呼呼装上精英了，连个海关申报都不会搞得有多废物？\n以下为基础信息 https://t.co/UUKOjIu0yt https://t.co/SitVbg9EUf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2123760828604362921",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 193,
+          "like_count": 12368,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1162
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T00:10:35.000Z",
+        "description": "Do not go gentle into that good night.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "Zh40Le1ZOOB.t.me",
+                "end": 23,
+                "expanded_url": "https://Zh40Le1ZOOB.t.me",
+                "start": 0,
+                "url": "https://t.co/pbaTs1VNGb"
+              }
+            ]
+          }
+        },
+        "id": "1657175394267848704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123669813516276223",
+        "name": "nixpkgs#command_block",
+        "pinned_tweet_id": "2041170735167848697",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832140593918570497/E8NOkWid_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1069,
+          "following_count": 885,
+          "like_count": 9673,
+          "listed_count": 2,
+          "media_count": 104,
+          "tweet_count": 8284
+        },
+        "url": "https://t.co/pbaTs1VNGb",
+        "username": "Zh40Le1ZOOB",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

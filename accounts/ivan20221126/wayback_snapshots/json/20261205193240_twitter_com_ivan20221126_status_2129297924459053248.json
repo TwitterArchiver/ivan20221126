@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2129297924459053248",
+    "created_at": "2026-12-05T19:32:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T20:32:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129297924459053248"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "913241652600467456",
+          "start": 3,
+          "username": "ognreal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129297924459053248",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1513
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127585740695445959",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ognreal: É rapaziada, já decidi que vou renunciar ao amor para me dedicar 100% à minha verdadeira paixão: o abuso em excesso substância…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2129297924459053248",
+        "created_at": "2026-12-05T19:32:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T20:32:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129297924459053248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "913241652600467456",
+              "start": 3,
+              "username": "ognreal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129297924459053248",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1513
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127585740695445959",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ognreal: É rapaziada, já decidi que vou renunciar ao amor para me dedicar 100% à minha verdadeira paixão: o abuso em excesso substância…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "913241652600467456",
+        "conversation_id": "2127585740695445959",
+        "created_at": "2026-12-01T02:09:03.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:09:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127585740695445959"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127585740695445959",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 159,
+          "impression_count": 72858,
+          "like_count": 5215,
+          "quote_count": 109,
+          "reply_count": 21,
+          "retweet_count": 1513
+        },
+        "reply_settings": "everyone",
+        "text": "É rapaziada, já decidi que vou renunciar ao amor para me dedicar 100% à minha verdadeira paixão: o abuso em excesso substâncias ilícitas"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2129297924459053248",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 191,
+          "like_count": 12984,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1227
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-28T03:19:11.000Z",
+        "description": "Parente do Jorge Ben, amigo do @yungLeall e primo do @Kanyewest @SCinternacional",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 31,
+                "username": "yungLeall"
+              },
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Kanyewest"
+              },
+              {
+                "end": 80,
+                "start": 64,
+                "username": "SCinternacional"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/pdn.guilherme",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/pdn.guilherme",
+                "start": 0,
+                "url": "https://t.co/k4SDbIW9zq"
+              }
+            ]
+          }
+        },
+        "id": "913241652600467456",
+        "is_identity_verified": false,
+        "location": "051 / 021",
+        "most_recent_tweet_id": "2129256088335995214",
+        "name": "Gn Ben Jor",
+        "pinned_tweet_id": "2106772918869143876",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/913241652600467456/1788181060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128309668854317056/TYmuGEt__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2984,
+          "following_count": 1459,
+          "like_count": 135984,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 25233
+        },
+        "url": "https://t.co/k4SDbIW9zq",
+        "username": "ognreal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

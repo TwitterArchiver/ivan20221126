@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2112859732671434765",
+    "created_at": "2026-10-21T10:53:09.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T11:53:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112859732671434765"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/MutsumiDisappe…",
+          "end": 97,
+          "expanded_url": "https://twitter.com/MutsumiDisappea/status/2112779065220550867",
+          "start": 74,
+          "url": "https://t.co/smbWI8ftF4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112859732671434765",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112779065220550867",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那不叫雄性特征，那叫小孩子闹脾气。那些油腻的中年男人之所以这样就是还保留着孩童的思维，没有情绪控制，没有边界感，完全意识不到自己与他人是独立的个体 https://t.co/smbWI8ftF4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2112859732671434765",
+        "created_at": "2026-10-21T10:53:09.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:53:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112859732671434765"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MutsumiDisappe…",
+              "end": 97,
+              "expanded_url": "https://twitter.com/MutsumiDisappea/status/2112779065220550867",
+              "start": 74,
+              "url": "https://t.co/smbWI8ftF4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112859732671434765",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112779065220550867",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那不叫雄性特征，那叫小孩子闹脾气。那些油腻的中年男人之所以这样就是还保留着孩童的思维，没有情绪控制，没有边界感，完全意识不到自己与他人是独立的个体 https://t.co/smbWI8ftF4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103402426812489728",
+        "conversation_id": "2112779065220550867",
+        "created_at": "2026-10-21T05:32:37.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T06:32:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112779065220550867"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112779065220550867",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2647,
+          "like_count": 70,
+          "quote_count": 5,
+          "reply_count": 13,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "我感觉中国真的缺乏去雄化\n我见过太多的中国人行为和思维过于粗鲁、说话大声大气、非常自以为是、非常偏执且非常信任自己的观点、共情能力基本为0 甚至还喜欢欺负别人......\n这些都是缺乏雌性思维教育导致的，雌性思维倡导爱、和平、尊重、温柔，并极为看重人与人之间的关系\n\n因此我建议中国推行去雄化"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2112859732671434765",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 184,
+          "like_count": 10904,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1025
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T08:52:34.000Z",
+        "description": "小睦的5代目转生号~\n好久不见呀，米娜桑 ヾ(^▽^*)))\n这次又会活多久呢？以及我这个人还会活多久呢？？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "http://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/fpos7uKWBl"
+              }
+            ]
+          }
+        },
+        "id": "2103402426812489728",
+        "is_identity_verified": false,
+        "location": "Mercy所在之处",
+        "most_recent_tweet_id": "2112834892811886673",
+        "name": "MutsumiDisappeared",
+        "pinned_tweet_id": "2112779065220550867",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103402426812489728/1790326892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108996349526257664/FVFHEZIe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 248,
+          "following_count": 300,
+          "like_count": 794,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 307
+        },
+        "url": "https://t.co/fpos7uKWBl",
+        "username": "MutsumiDisappea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

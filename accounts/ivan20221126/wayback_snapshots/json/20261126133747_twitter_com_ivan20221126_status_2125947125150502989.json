@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2125947125150502989",
+    "created_at": "2026-11-26T13:37:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T14:37:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125947125150502989"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2085095685183934465",
+          "start": 3,
+          "username": "Onnie367"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125947125150502989",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3672
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125431898365210860",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Onnie367: Yo cuando me di cuenta que puedo decir libremente que me quiero suicidar,bebo, me cortó y me quiero drogar en Twitter y a nad…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 114,
+        "media_key": "16_2125431858619957248",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HX8NA69XQAAcYIa.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HX8NA69XQAAcYIa.mp4"
+          }
+        ],
+        "width": 166
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2125947125150502989",
+        "created_at": "2026-11-26T13:37:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:37:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125947125150502989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2085095685183934465",
+              "start": 3,
+              "username": "Onnie367"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125947125150502989",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3672
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125431898365210860",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Onnie367: Yo cuando me di cuenta que puedo decir libremente que me quiero suicidar,bebo, me cortó y me quiero drogar en Twitter y a nad…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2125431858619957248"
+          ]
+        },
+        "author_id": "2085095685183934465",
+        "conversation_id": "2125431898365210860",
+        "created_at": "2026-11-25T03:30:27.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:30:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125431898365210860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/a5aJjopOMM",
+              "end": 172,
+              "expanded_url": "https://x.com/Onnie367/status/2125431898365210860/photo/1",
+              "media_key": "16_2125431858619957248",
+              "start": 149,
+              "url": "https://t.co/a5aJjopOMM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125431898365210860",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2125431858619957248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 354,
+          "impression_count": 94170,
+          "like_count": 15465,
+          "quote_count": 72,
+          "reply_count": 52,
+          "retweet_count": 3672
+        },
+        "reply_settings": "everyone",
+        "text": "Yo cuando me di cuenta que puedo decir libremente que me quiero suicidar,bebo, me cortó y me quiero drogar en Twitter y a nadie realmente le importa https://t.co/a5aJjopOMM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2125947125150502989",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 194,
+          "like_count": 12648,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1184
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T20:10:31.000Z",
+        "description": "˗𝐅𝐥𝐨𝐩𝐞𝐚𝐧𝐝𝐨 𝐞𝐧 𝐥𝐚 𝐯𝐢𝐝𝐚 𝐜ó𝐦𝐨 𝐬𝐢𝐞𝐦𝐩𝐫𝐞\n˖ ֹ𝄞 𝐂𝐨𝐫𝐭𝐢𝐬.⋆💿//⚡︎𝐋𝓷𝐆𝒔𝐇𝒐𝐓⊹⋆.˚//☆ 𝖘𝖙𝖗𝖆𝖞 𝖐𝖎𝖉𝖘 ☆\n𓏲๋࣭࣪˖🪼˖˖ ֹ𝓚𝓮𝓸𝓷𝓱𝓸 𝓫𝓲𝓪𝓼𝓮𝓭 𓏲๋࣭࣪˖🪼˖\n𐦂𖨆𐀪𖠋𐀪",
+        "id": "2085095685183934465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125826321104163053",
+        "name": "Onnie",
+        "pinned_tweet_id": "2125431898365210860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085095685183934465/1785960850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085096359980408833/YfHOc3KY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 116,
+          "like_count": 8903,
+          "listed_count": 1,
+          "media_count": 93,
+          "tweet_count": 6111
+        },
+        "url": "",
+        "username": "Onnie367",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2110539779289108972",
+    "created_at": "2026-10-15T01:25:43.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T02:25:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110542605675274316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1481172876589821952",
+          "start": 0,
+          "username": "Easter_buny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110542605675274316",
+    "in_reply_to_user_id": "1481172876589821952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110539779289108972",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Easter_buny 狠狠捞米"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110539767922524160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUokvJ9bgAACwGF.jpg",
+        "width": 943
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2110539767926636544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUokvJ-aQAAMmLL.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2110539779289108972",
+        "created_at": "2026-10-15T01:25:43.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T02:25:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110542605675274316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1481172876589821952",
+              "start": 0,
+              "username": "Easter_buny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110542605675274316",
+        "in_reply_to_user_id": "1481172876589821952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110539779289108972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Easter_buny 狠狠捞米"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110539767922524160",
+            "3_2110539767926636544"
+          ]
+        },
+        "author_id": "1481172876589821952",
+        "conversation_id": "2110539779289108972",
+        "created_at": "2026-10-15T01:14:29.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T02:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110539779289108972"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxrEhae6ri",
+              "end": 54,
+              "expanded_url": "https://x.com/Easter_buny/status/2110539779289108972/photo/1",
+              "media_key": "3_2110539767922524160",
+              "start": 31,
+              "url": "https://t.co/cxrEhae6ri"
+            },
+            {
+              "display_url": "pic.x.com/cxrEhae6ri",
+              "end": 54,
+              "expanded_url": "https://x.com/Easter_buny/status/2110539779289108972/photo/1",
+              "media_key": "3_2110539767926636544",
+              "start": 31,
+              "url": "https://t.co/cxrEhae6ri"
+            },
+            {
+              "display_url": "x.com/beatrice3mint5…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/beatrice3mint5/status/2110377724703539365",
+              "start": 55,
+              "url": "https://t.co/2MRX74LaUx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110539779289108972",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110539767922524160"
+          },
+          {
+            "media_key": "3_2110539767926636544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110377724703539365",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "拖出来鞭尸一下，后来买到璐璐的1161 20/t/20mg… https://t.co/cxrEhae6ri https://t.co/2MRX74LaUx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2110542605675274316",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 184,
+          "like_count": 10680,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1010
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-12T07:55:43.000Z",
+        "description": "If I love you less, will you love me more?",
+        "id": "1481172876589821952",
+        "is_identity_verified": false,
+        "location": "地狱 ",
+        "most_recent_tweet_id": "2110539779289108972",
+        "name": "buny",
+        "pinned_tweet_id": "2053423562250465515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481172876589821952/1785943172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065339877789724672/EArQgT61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8858,
+          "following_count": 1364,
+          "like_count": 72253,
+          "listed_count": 9,
+          "media_count": 3213,
+          "tweet_count": 20298
+        },
+        "url": "",
+        "username": "Easter_buny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

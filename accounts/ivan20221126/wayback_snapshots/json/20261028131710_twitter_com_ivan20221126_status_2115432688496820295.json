@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2115432688496820295",
+    "created_at": "2026-10-28T13:17:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T14:17:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115432688496820295"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2065979323291762688",
+          "start": 3,
+          "username": "DontGenjimain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115432688496820295",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1223
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115254991657320510",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DontGenjimain: 外国人你们一辈子也不会懂，当中国人最痛苦的一点是：每当这个傻逼中国政府又带着它的僵尸军团打着中国的旗号在世界面前发疯时，我明明什么都没做，却不得不跟着承受这份难堪。\n在一个不正常的国家里坚持做正常人就是一种罪，清醒者举着烛火跋涉在狂热者的海…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2115432688496820295",
+        "created_at": "2026-10-28T13:17:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:17:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115432688496820295"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2065979323291762688",
+              "start": 3,
+              "username": "DontGenjimain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115432688496820295",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1223
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115254991657320510",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DontGenjimain: 外国人你们一辈子也不会懂，当中国人最痛苦的一点是：每当这个傻逼中国政府又带着它的僵尸军团打着中国的旗号在世界面前发疯时，我明明什么都没做，却不得不跟着承受这份难堪。\n在一个不正常的国家里坚持做正常人就是一种罪，清醒者举着烛火跋涉在狂热者的海…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065979323291762688",
+        "conversation_id": "2115254991657320510",
+        "created_at": "2026-10-28T01:31:04.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:16:04.000Z",
+          "edits_remaining": 0,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115251219698712663",
+          "2115251509097312586",
+          "2115253132343259552",
+          "2115254072534323352",
+          "2115254622013239563",
+          "2115254991657320510"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115254991657320510",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "外国人你们一辈子也不会懂，当中国人最痛苦的一点是：每当这个傻逼中国政府又带着它的僵尸军团打着中国的旗号在世界面前发疯时，我明明什么都没做，却不得不跟着承受这份难堪。\n在一个不正常的国家里坚持做正常人就是一种罪，清醒者举着烛火跋涉在狂热者的海啸里只有溺亡的份儿。\n我举个例子，现在是1938年，地点是纳粹德国，希特勒已经开始对内压制言论并迫害犹太人，你是一个正常德国人，你叫Schneider，你说左派的报纸不应该被纳粹查封，一个正常的民族不应该迫害另一个民族，希特勒就是一个该死的纳粹独裁者，你说完周围所有德国人都说你是德国的叛徒，德国政府马上要派Gestapo那样的秘密警察把你抓走。\nSchneider的处境就是现在正常中国人的处境。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1609,
+          "impression_count": 364667,
+          "like_count": 12989,
+          "quote_count": 150,
+          "reply_count": 609,
+          "retweet_count": 1223
+        },
+        "reply_settings": "everyone",
+        "text": "外国人你们一辈子也不会懂，当中国人最痛苦的一点是：每当这个傻逼中国政府又带着它的僵尸军团打着中国的旗号在世界面前发疯时，我明明什么都没做，却不得不跟着承受这份难堪。\n在一个不正常的国家里坚持做正常人就是一种罪，清醒者举着烛火跋涉在狂热者的海啸里只有溺亡的份儿。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2115432688496820295",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 187,
+          "like_count": 11316,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 1058
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-14T02:08:51.000Z",
+        "description": "只想看看这个世界最后会烧成什么样 🚬",
+        "id": "2065979323291762688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115298849581592943",
+        "name": "DontGenjimain",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065979323291762688/1781479720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104630093280927744/AR4Wk2X3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 817,
+          "following_count": 103,
+          "like_count": 855,
+          "listed_count": 6,
+          "media_count": 3,
+          "tweet_count": 105
+        },
+        "url": "",
+        "username": "DontGenjimain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

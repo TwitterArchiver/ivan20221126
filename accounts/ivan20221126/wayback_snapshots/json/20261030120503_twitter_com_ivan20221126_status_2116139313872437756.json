@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116139241667526656"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2116139313872437756",
+    "created_at": "2026-10-30T12:05:03.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T13:05:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116139313872437756"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/q0pf4R5aWV",
+          "end": 132,
+          "expanded_url": "https://x.com/ivan20221126/status/2116139313872437756/photo/1",
+          "media_key": "3_2116139241667526656",
+          "start": 109,
+          "url": "https://t.co/q0pf4R5aWV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116139313872437756",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116139241667526656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "一击脱离这一块，精神胜利这一块，说白了去他那接受采访的人就没有责任吗？我只是说明这一点就被你们认为我支持徐师傅🤣🤣，原来oder都是单纯天真纯真的人啊。顺带一提，接受采访的人就不知道对社群的影响吗？都是些自私自利的人 https://t.co/q0pf4R5aWV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1227,
+        "media_key": "3_2116139241667526656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4JbbLbgAAN2g5.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116139241667526656"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2116139313872437756",
+        "created_at": "2026-10-30T12:05:03.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116139313872437756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q0pf4R5aWV",
+              "end": 132,
+              "expanded_url": "https://x.com/ivan20221126/status/2116139313872437756/photo/1",
+              "media_key": "3_2116139241667526656",
+              "start": 109,
+              "url": "https://t.co/q0pf4R5aWV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116139313872437756",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116139241667526656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一击脱离这一块，精神胜利这一块，说白了去他那接受采访的人就没有责任吗？我只是说明这一点就被你们认为我支持徐师傅🤣🤣，原来oder都是单纯天真纯真的人啊。顺带一提，接受采访的人就不知道对社群的影响吗？都是些自私自利的人 https://t.co/q0pf4R5aWV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2116139313872437756",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 184,
+          "like_count": 11440,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1080
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

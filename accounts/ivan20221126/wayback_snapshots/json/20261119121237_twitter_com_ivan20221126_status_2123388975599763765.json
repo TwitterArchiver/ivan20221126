@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123255137733058560"
+      ],
+      "media_source_tweet_id": [
+        "2123255274509377924"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2123388975599763765",
+    "created_at": "2026-11-19T12:12:37.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:12:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123388975599763765"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2079276192671350784",
+          "start": 3,
+          "username": "Redvolutionary8"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/elmsJ3a9x2",
+          "end": 60,
+          "expanded_url": "https://x.com/Redvolutionary8/status/2123255274509377924/video/1",
+          "media_key": "13_2123255137733058560",
+          "start": 37,
+          "url": "https://t.co/elmsJ3a9x2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123388975599763765",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2123255137733058560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123255274509377924",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Redvolutionary8: One struggle ☝️ https://t.co/elmsJ3a9x2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12756,
+        "height": 492,
+        "media_key": "13_2123255137733058560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123255137733058560/img/ZYx_9oWxuRWVgbF2.jpg",
+        "public_metrics": {
+          "view_count": 6684
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123255137733058560/vid/avc1/486x270/pvopyf6xZR0KsG3G.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123255137733058560/vid/avc1/648x360/y5_c15CW75lS0PuZ.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123255137733058560/vid/avc1/888x492/1uDq2unEJZJAZpMJ.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123255137733058560/pl/gQmGYHmO6L__KnUK.m3u8?tag=14&v=f8e"
+          }
+        ],
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123255137733058560"
+          ],
+          "media_source_tweet_id": [
+            "2123255274509377924"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2123388975599763765",
+        "created_at": "2026-11-19T12:12:37.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:12:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123388975599763765"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2079276192671350784",
+              "start": 3,
+              "username": "Redvolutionary8"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/elmsJ3a9x2",
+              "end": 60,
+              "expanded_url": "https://x.com/Redvolutionary8/status/2123255274509377924/video/1",
+              "media_key": "13_2123255137733058560",
+              "start": 37,
+              "url": "https://t.co/elmsJ3a9x2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123388975599763765",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123255137733058560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123255274509377924",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Redvolutionary8: One struggle ☝️ https://t.co/elmsJ3a9x2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123255137733058560"
+          ]
+        },
+        "author_id": "2079276192671350784",
+        "conversation_id": "2123255274509377924",
+        "created_at": "2026-11-19T03:21:20.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:21:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123255274509377924"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/elmsJ3a9x2",
+              "end": 39,
+              "expanded_url": "https://x.com/Redvolutionary8/status/2123255274509377924/video/1",
+              "media_key": "13_2123255137733058560",
+              "start": 16,
+              "url": "https://t.co/elmsJ3a9x2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123255274509377924",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123255137733058560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 192,
+          "impression_count": 9756,
+          "like_count": 806,
+          "quote_count": 3,
+          "reply_count": 15,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "One struggle ☝️ https://t.co/elmsJ3a9x2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2123388975599763765",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 193,
+          "like_count": 12320,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1160
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-20T18:44:10.000Z",
+        "description": "🇲🇽 Sensitive Young Latinx | RKDFOER\nMongoloid Durán-Third Worldist Ledesmite\n*Insert quote from a philosopher here*",
+        "id": "2079276192671350784",
+        "is_identity_verified": false,
+        "location": "KKKalifornian Republik",
+        "most_recent_tweet_id": "2123295119243948105",
+        "name": "🔻 ꑭ MaCathovelli 🇰🇵 ☕️",
+        "pinned_tweet_id": "2091749600730521715",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079276192671350784/1788147853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109779588599685120/X83mDwJx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1028,
+          "following_count": 196,
+          "like_count": 16218,
+          "listed_count": 1,
+          "media_count": 425,
+          "tweet_count": 2703
+        },
+        "url": "",
+        "username": "Redvolutionary8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

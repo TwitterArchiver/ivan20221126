@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2109901032537153581",
+    "created_at": "2026-10-13T06:56:20.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T07:56:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109901032537153581"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/espasovazio/st…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/espasovazio/status/2109881390775030141",
+          "start": 18,
+          "url": "https://t.co/MzHLSawV22"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109901032537153581",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109881390775030141",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我们的月尘没有副作用，切勿以谣传谣 https://t.co/MzHLSawV22"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2109901032537153581",
+        "created_at": "2026-10-13T06:56:20.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:56:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109901032537153581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/espasovazio/st…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/espasovazio/status/2109881390775030141",
+              "start": 18,
+              "url": "https://t.co/MzHLSawV22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109901032537153581",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109881390775030141",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我们的月尘没有副作用，切勿以谣传谣 https://t.co/MzHLSawV22"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085569219400486912",
+        "conversation_id": "2109881390775030141",
+        "created_at": "2026-10-13T05:38:17.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109881390775030141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yelanzi666992/…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/yelanzi666992/status/2109440247394132377",
+              "start": 142,
+              "url": "https://t.co/oYahvHeMGJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109881390775030141",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 181,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109440247394132377",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的看法是棉花糖飘飘糖也不成瘾，既然买家选择在推特或tg买就要承担自己健康的责任，除非商家宣传和实际不一致导致损害健康。都在药圈混了装什么无知小朋友？\n“像邪教一样洗脑”、“痛苦的戒断反应”政府也是这么说我们的\n作为精神物质使用者我们有权利自决身体和精神状态的同时，也得自己承担责任 https://t.co/oYahvHeMGJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109901032537153581",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 187,
+          "like_count": 10542,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 991
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T03:31:50.000Z",
+        "description": "",
+        "id": "2085569219400486912",
+        "is_identity_verified": false,
+        "location": "空空间",
+        "most_recent_tweet_id": "2109901008080159185",
+        "name": "Espaço Vazio",
+        "pinned_tweet_id": "2107656595299815722",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085569219400486912/1786980855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089375202795048960/PDWV2Mo2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 42,
+          "like_count": 2316,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 668
+        },
+        "url": "",
+        "username": "espasovazio",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

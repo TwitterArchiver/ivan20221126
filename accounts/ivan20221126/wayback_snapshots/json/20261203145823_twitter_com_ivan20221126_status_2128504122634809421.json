@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2128504122634809421",
+    "created_at": "2026-12-03T14:58:23.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T15:58:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128504122634809421"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ny_Roselialab/…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/ny_Roselialab/status/2128209084352713087",
+          "start": 8,
+          "url": "https://t.co/tLBziQ7LVw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128504122634809421",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128209084352713087",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这是厂商的问题 https://t.co/tLBziQ7LVw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128209059916738560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjq3UAa8AAVs1d.jpg",
+        "width": 1086
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128209059929366528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjq3UDboAA5Ow_.jpg",
+        "width": 1100
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2128504122634809421",
+        "created_at": "2026-12-03T14:58:23.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:58:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128504122634809421"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ny_Roselialab/…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/ny_Roselialab/status/2128209084352713087",
+              "start": 8,
+              "url": "https://t.co/tLBziQ7LVw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128504122634809421",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128209084352713087",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这是厂商的问题 https://t.co/tLBziQ7LVw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128209059916738560",
+            "3_2128209059929366528"
+          ]
+        },
+        "author_id": "1052806035147083778",
+        "conversation_id": "2128209084352713087",
+        "created_at": "2026-12-02T19:26:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T20:26:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128209084352713087"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Dr0YXKIsB",
+              "end": 34,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2128209084352713087/photo/1",
+              "media_key": "3_2128209059916738560",
+              "start": 11,
+              "url": "https://t.co/3Dr0YXKIsB"
+            },
+            {
+              "display_url": "pic.x.com/3Dr0YXKIsB",
+              "end": 34,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2128209084352713087/photo/2",
+              "media_key": "3_2128209059929366528",
+              "start": 11,
+              "url": "https://t.co/3Dr0YXKIsB"
+            },
+            {
+              "display_url": "x.com/ylgmxcb/status…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/ylgmxcb/status/2127390884367147261",
+              "start": 35,
+              "url": "https://t.co/IBHzmuXQyo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128209084352713087",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128209059916738560"
+          },
+          {
+            "media_key": "3_2128209059929366528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2499,
+          "like_count": 11,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127390884367147261",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "人类不可以乱吃煤炭( https://t.co/3Dr0YXKIsB https://t.co/IBHzmuXQyo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2128504122634809421",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 190,
+          "like_count": 12898,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1221
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-18T06:18:13.000Z",
+        "description": "主人@yujie258🚪50，喜欢吃凤梨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "yujie258"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+elO9Ap7ad5Y5N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+elO9Ap7ad5Y5NzQx",
+                "start": 0,
+                "url": "https://t.co/k9yizovn31"
+              }
+            ]
+          }
+        },
+        "id": "1052806035147083778",
+        "is_identity_verified": false,
+        "location": "不老山",
+        "most_recent_tweet_id": "2128209084352713087",
+        "name": "宁宇（半颗凤梨）",
+        "pinned_tweet_id": "2119086074127630603",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125482842146902016/d4nk9Vf3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 121,
+          "like_count": 249,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 162
+        },
+        "url": "https://t.co/k9yizovn31",
+        "username": "ny_Roselialab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

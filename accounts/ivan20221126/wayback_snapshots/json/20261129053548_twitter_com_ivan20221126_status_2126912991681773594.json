@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2126912991681773594",
+    "created_at": "2026-11-29T05:35:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:35:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126912991681773594"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2016833584943026187",
+          "start": 3,
+          "username": "zong_ren15413"
+        },
+        {
+          "end": 30,
+          "id": "1013526829",
+          "start": 19,
+          "username": "TGbabycost"
+        },
+        {
+          "end": 44,
+          "id": "164224930",
+          "start": 31,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126912991681773594",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126688094195978749",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zong_ren15413: @TGbabycost @MinakoOikawa 30老几了叫一群十几岁的跨小将们姐姐我真没绷住，她自己是爬到顶层了，享受着常人无法拥有的待遇又要在网上说自己很痛苦   更神的是她对外唯唯诺诺冷处理舆论，对圈内跨友重拳出击，我已经无法理解…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2126912991681773594",
+        "created_at": "2026-11-29T05:35:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:35:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126912991681773594"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2016833584943026187",
+              "start": 3,
+              "username": "zong_ren15413"
+            },
+            {
+              "end": 30,
+              "id": "1013526829",
+              "start": 19,
+              "username": "TGbabycost"
+            },
+            {
+              "end": 44,
+              "id": "164224930",
+              "start": 31,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126912991681773594",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126688094195978749",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zong_ren15413: @TGbabycost @MinakoOikawa 30老几了叫一群十几岁的跨小将们姐姐我真没绷住，她自己是爬到顶层了，享受着常人无法拥有的待遇又要在网上说自己很痛苦   更神的是她对外唯唯诺诺冷处理舆论，对圈内跨友重拳出击，我已经无法理解…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016833584943026187",
+        "conversation_id": "2126607186545844722",
+        "created_at": "2026-11-28T14:42:08.000Z",
+        "display_text_range": [
+          26,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T15:42:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126688094195978749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1013526829",
+              "start": 0,
+              "username": "TGbabycost"
+            },
+            {
+              "end": 25,
+              "id": "164224930",
+              "start": 12,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126688094195978749",
+        "in_reply_to_user_id": "1013526829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 6357,
+          "like_count": 127,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126607186545844722",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TGbabycost @MinakoOikawa 30老几了叫一群十几岁的跨小将们姐姐我真没绷住，她自己是爬到顶层了，享受着常人无法拥有的待遇又要在网上说自己很痛苦   更神的是她对外唯唯诺诺冷处理舆论，对圈内跨友重拳出击，我已经无法理解这是个什么样的生物了（什么叫她是疑似支黑➕跨➕鸡➕港独）我觉得正常的跨们应该要合理产出这个毒瘤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2126912991681773594",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 191,
+          "like_count": 12755,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1196
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-29T11:20:06.000Z",
+        "description": "一个曾经高强度鉴证导致现在对键盘政治无感的神人。不准备看任何有关政治的话题了，不管什么群体只要不逆天我都会尊重😇非政治帖发言都是娱乐，请不要对我上纲上线谢谢🙏🏻\n是斯拉夫大牢重度依赖，目前在玩端/手雷；MW国际服/国服；其他许多游戏一般也都有涉猎\n其实我也是跨😋目前性别是长白山071型两栖登陆舰😎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gaijinggames.com",
+                "end": 23,
+                "expanded_url": "http://www.gaijinggames.com",
+                "start": 0,
+                "url": "https://t.co/17DPnllN7I"
+              }
+            ]
+          }
+        },
+        "id": "2016833584943026187",
+        "is_identity_verified": false,
+        "location": "安东星",
+        "most_recent_tweet_id": "2126908321311453523",
+        "name": "简中鉴证神人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016833584943026187/1769685949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016835163070894080/O0_dGdbb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 67,
+          "like_count": 1861,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 1351
+        },
+        "url": "https://t.co/17DPnllN7I",
+        "username": "zong_ren15413",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "選錯了就選錯了，別總欺負以前的自己。他當時一個人，他站在霧裏也很迷茫。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/babycost",
+                "end": 23,
+                "expanded_url": "http://t.me/babycost",
+                "start": 0,
+                "url": "https://t.co/7SzUBiJ5EI"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "菜鸟驿站",
+        "most_recent_tweet_id": "2126886378734834095",
+        "name": "Valence",
+        "pinned_tweet_id": "2125069803215884775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1795537426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125264125982801921/-_WB6OWU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4159,
+          "following_count": 166,
+          "like_count": 230,
+          "listed_count": 3,
+          "media_count": 557,
+          "tweet_count": 43188
+        },
+        "url": "https://t.co/7SzUBiJ5EI",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 10,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2126910268919972263",
+        "name": "小島みなこ",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34508,
+          "following_count": 6590,
+          "like_count": 101531,
+          "listed_count": 162,
+          "media_count": 2937,
+          "tweet_count": 71373
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

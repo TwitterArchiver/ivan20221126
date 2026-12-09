@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2111035373556297968",
+    "created_at": "2026-10-16T18:19:53.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T19:19:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111160214095540255"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2082437931290267648",
+          "start": 0,
+          "username": "Kinzyful"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111160214095540255",
+    "in_reply_to_user_id": "2082437931290267648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111035373556297968",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Kinzyful 科罗买的吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111035355461984256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvneJaaIAA_IjC.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111035355462062080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvneJabUAA-lFE.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2111035373556297968",
+        "created_at": "2026-10-16T18:19:53.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:19:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111160214095540255"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2082437931290267648",
+              "start": 0,
+              "username": "Kinzyful"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111160214095540255",
+        "in_reply_to_user_id": "2082437931290267648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111035373556297968",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Kinzyful 科罗买的吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111035355461984256",
+            "3_2111035355462062080"
+          ]
+        },
+        "author_id": "2082437931290267648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111035373556297968",
+        "created_at": "2026-10-16T10:03:48.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:03:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111035373556297968"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LOiSt8KKLp",
+              "end": 105,
+              "expanded_url": "https://x.com/Kinzyful/status/2111035373556297968/photo/1",
+              "media_key": "3_2111035355461984256",
+              "start": 82,
+              "url": "https://t.co/LOiSt8KKLp"
+            },
+            {
+              "display_url": "pic.x.com/LOiSt8KKLp",
+              "end": 105,
+              "expanded_url": "https://x.com/Kinzyful/status/2111035373556297968/photo/1",
+              "media_key": "3_2111035355462062080",
+              "start": 82,
+              "url": "https://t.co/LOiSt8KKLp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111035373556297968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111035355461984256"
+          },
+          {
+            "media_key": "3_2111035355462062080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1136,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "我彻底不中了 买了 3t30mg 的 pcpy 最后分装出来 15t，原来的 1t 在撒了的情况下还有 230mg 左右🫪我现在好纠结卖家是发错货了还是记错规格了 https://t.co/LOiSt8KKLp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2111160214095540255",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 186,
+          "like_count": 10752,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1015
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-29T12:09:04.000Z",
+        "description": "三的十次方分之一概率的相信和爱\n重抑重焦|asd|cptsd|aspd|ed|shed|od|",
+        "id": "2082437931290267648",
+        "is_identity_verified": false,
+        "location": "此处",
+        "most_recent_tweet_id": "2111066821902446742",
+        "name": "mistletoe",
+        "pinned_tweet_id": "2110173069235118331",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082437931290267648/1789759124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097645023793926144/vA6HGbc__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 160,
+          "like_count": 1617,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 796
+        },
+        "url": "",
+        "username": "Kinzyful",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

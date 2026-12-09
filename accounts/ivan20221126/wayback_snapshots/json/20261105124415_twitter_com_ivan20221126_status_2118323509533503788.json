@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2118284032148676862",
+    "created_at": "2026-11-05T12:44:15.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118323509533503788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2095574092263067648",
+          "start": 0,
+          "username": "xuxianggsd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118323509533503788",
+    "in_reply_to_user_id": "2095574092263067648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118284032148676862",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xuxianggsd 没有管制吧目前，已经移出精二名单了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2118284032148676862",
+        "created_at": "2026-11-05T12:44:15.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118323509533503788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2095574092263067648",
+              "start": 0,
+              "username": "xuxianggsd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118323509533503788",
+        "in_reply_to_user_id": "2095574092263067648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118284032148676862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xuxianggsd 没有管制吧目前，已经移出精二名单了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2095574092263067648",
+        "conversation_id": "2118284032148676862",
+        "created_at": "2026-11-05T10:07:23.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:07:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118284032148676862"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118284032148676862",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 93,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "拼多多上居然有卖苏沃雷生的了。\n\n这个不想碰。\n\n首先这个是管制的。\n\n其次后来者莱博雷生达利雷生沃诺雷生应该是效果好于它。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2118323509533503788",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 308,
+          "following_count": 186,
+          "like_count": 11742,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1108
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T18:08:18.000Z",
+        "description": "",
+        "id": "2095574092263067648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118320057759789283",
+        "name": "徐翔",
+        "pinned_tweet_id": "2095576278657384843",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 41,
+          "like_count": 90,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 541
+        },
+        "url": "",
+        "username": "xuxianggsd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2127777510150840628",
+    "created_at": "2026-12-01T14:51:05.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T15:51:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127777510150840628"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ny_Roselialab/…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/ny_Roselialab/status/2127361037200670858",
+          "start": 10,
+          "url": "https://t.co/ks1o5QFQLl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127777510150840628",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127361037200670858",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "仅供科研，严禁服用 https://t.co/ks1o5QFQLl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127361024487718912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXnlJ2aAAA_knf.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127361024060002304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXnlIQbkAA6Ixo.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127361024039038976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXnlILbsAAlhqa.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127361024512966657",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXnlJ8bQAEMWYH.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127361024554893313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXnlKGbAAEpwt3.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2127777510150840628",
+        "created_at": "2026-12-01T14:51:05.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:51:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127777510150840628"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ny_Roselialab/…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/ny_Roselialab/status/2127361037200670858",
+              "start": 10,
+              "url": "https://t.co/ks1o5QFQLl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127777510150840628",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127361037200670858",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "仅供科研，严禁服用 https://t.co/ks1o5QFQLl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127361024487718912",
+            "3_2127361024060002304",
+            "3_2127361024039038976",
+            "3_2127361024512966657",
+            "3_2127361024554893313"
+          ]
+        },
+        "author_id": "1052806035147083778",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127361037200670858",
+        "created_at": "2026-11-30T11:16:10.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:16:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127361037200670858"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fJrB4VhtsJ",
+              "end": 171,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2127361037200670858/photo/1",
+              "media_key": "3_2127361024487718912",
+              "start": 148,
+              "url": "https://t.co/fJrB4VhtsJ"
+            },
+            {
+              "display_url": "pic.x.com/fJrB4VhtsJ",
+              "end": 171,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2127361037200670858/photo/2",
+              "media_key": "3_2127361024060002304",
+              "start": 148,
+              "url": "https://t.co/fJrB4VhtsJ"
+            },
+            {
+              "display_url": "pic.x.com/fJrB4VhtsJ",
+              "end": 171,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2127361037200670858/photo/3",
+              "media_key": "3_2127361024039038976",
+              "start": 148,
+              "url": "https://t.co/fJrB4VhtsJ"
+            },
+            {
+              "display_url": "pic.x.com/fJrB4VhtsJ",
+              "end": 171,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2127361037200670858/photo/4",
+              "media_key": "3_2127361024512966657",
+              "start": 148,
+              "url": "https://t.co/fJrB4VhtsJ"
+            },
+            {
+              "display_url": "pic.x.com/fJrB4VhtsJ",
+              "end": 171,
+              "expanded_url": "https://x.com/ny_Roselialab/status/2127361037200670858/photo/5",
+              "media_key": "3_2127361024554893313",
+              "start": 148,
+              "url": "https://t.co/fJrB4VhtsJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127361037200670858",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127361024487718912"
+          },
+          {
+            "media_key": "3_2127361024060002304"
+          },
+          {
+            "media_key": "3_2127361024039038976"
+          },
+          {
+            "media_key": "3_2127361024512966657"
+          },
+          {
+            "media_key": "3_2127361024554893313"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 12356,
+          "like_count": 35,
+          "quote_count": 8,
+          "reply_count": 20,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "傻逼运营，傻逼销售，还有傻逼说设计就是给我口服的，司马东西，怎么叫你设计就给我口服的，我snpt，1161，pcp类衍生物，还有氯硝都他妈碾碎了鼻吸，pgb一群傻逼，说也不说清楚，不能鼻吸就他妈给我标清楚了，标注都没有傻逼销售话都看不明白了，脑子是有坑吗？运营更是傻逼他妈不解释，反倒还让我出去 https://t.co/fJrB4VhtsJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2127777510150840628",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 192,
+          "like_count": 12857,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1213
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-18T06:18:13.000Z",
+        "description": "主人@yujie258🚪50，喜欢吃凤梨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "yujie258"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+elO9Ap7ad5Y5N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+elO9Ap7ad5Y5NzQx",
+                "start": 0,
+                "url": "https://t.co/k9yizovn31"
+              }
+            ]
+          }
+        },
+        "id": "1052806035147083778",
+        "is_identity_verified": false,
+        "location": "不老山",
+        "most_recent_tweet_id": "2127760881874595867",
+        "name": "宁宇（半颗凤梨）",
+        "pinned_tweet_id": "2119086074127630603",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125482842146902016/d4nk9Vf3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 303,
+          "following_count": 120,
+          "like_count": 251,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 159
+        },
+        "url": "https://t.co/k9yizovn31",
+        "username": "ny_Roselialab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109901283817894394",
+    "created_at": "2026-10-13T06:57:20.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T07:57:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109901283817894394"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/espasovazio/st…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/espasovazio/status/2109885257663332559",
+          "start": 42,
+          "url": "https://t.co/vTwVKWxIwa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109901283817894394",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109885257663332559",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "中国政府太坏了…我一直在哭，要是放开禁毒政策我们就能吃上20块钱一颗的飘飘糖了😭😭 https://t.co/vTwVKWxIwa"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109901283817894394",
+        "created_at": "2026-10-13T06:57:20.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109901283817894394"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/espasovazio/st…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/espasovazio/status/2109885257663332559",
+              "start": 42,
+              "url": "https://t.co/vTwVKWxIwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109901283817894394",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109885257663332559",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国政府太坏了…我一直在哭，要是放开禁毒政策我们就能吃上20块钱一颗的飘飘糖了😭😭 https://t.co/vTwVKWxIwa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085569219400486912",
+        "conversation_id": "2109881390775030141",
+        "created_at": "2026-10-13T05:53:39.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:53:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109885257663332559"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109885257663332559",
+        "in_reply_to_user_id": "2085569219400486912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109882303627612307",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "拿价格说事不太合适吧，首先国内就这情况不要和国外比，其次导致毒品卖这么贵的是政府，以及没有逼着别人买，买不买自己决定\n\n我比较关心“霸凌”这件事"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109901283817894394",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 187,
+          "like_count": 10542,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 992
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T03:31:50.000Z",
+        "description": "",
+        "id": "2085569219400486912",
+        "is_identity_verified": false,
+        "location": "空空间",
+        "most_recent_tweet_id": "2109901140553080923",
+        "name": "Espaço Vazio",
+        "pinned_tweet_id": "2107656595299815722",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085569219400486912/1786980855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089375202795048960/PDWV2Mo2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 42,
+          "like_count": 2316,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 669
+        },
+        "url": "",
+        "username": "espasovazio",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

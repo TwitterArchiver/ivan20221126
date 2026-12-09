@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2128732037280678316",
+    "created_at": "2026-12-04T06:04:02.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T07:04:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128732037280678316"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Strf_9040C/sta…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/Strf_9040C/status/2128669137765580801",
+          "start": 22,
+          "url": "https://t.co/WrL7cXKB4l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128732037280678316",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128669137765580801",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这就是我们的禁毒大国啊，你们有这样的大国吗 https://t.co/WrL7cXKB4l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1765,
+        "media_key": "3_2128669126143119360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqNSsQaEAAMBz6.jpg",
+        "width": 1257
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2128732037280678316",
+        "created_at": "2026-12-04T06:04:02.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T07:04:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128732037280678316"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Strf_9040C/sta…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/Strf_9040C/status/2128669137765580801",
+              "start": 22,
+              "url": "https://t.co/WrL7cXKB4l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128732037280678316",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128669137765580801",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就是我们的禁毒大国啊，你们有这样的大国吗 https://t.co/WrL7cXKB4l"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128669126143119360"
+          ]
+        },
+        "author_id": "1721895937357004800",
+        "conversation_id": "2128669137765580801",
+        "created_at": "2026-12-04T01:54:05.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T02:54:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128669137765580801"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rXNscjoFxz",
+              "end": 135,
+              "expanded_url": "https://x.com/Strf_9040C/status/2128669137765580801/photo/1",
+              "media_key": "3_2128669126143119360",
+              "start": 112,
+              "url": "https://t.co/rXNscjoFxz"
+            },
+            {
+              "display_url": "x.com/tan90_258/stat…",
+              "end": 159,
+              "expanded_url": "https://twitter.com/tan90_258/status/2127804884246532552",
+              "start": 136,
+              "url": "https://t.co/0FRVQzarYC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128669137765580801",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128669126143119360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3720,
+          "like_count": 56,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127804884246532552",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我只觉得很遗憾…\n她的丈夫去世之后\n她一定很贫困…\n或许只是想靠卖掉这些药去维持生活\n去填一下丈夫离世之后生活财经的窟窿…\n但是仅仅“ 1050 元”的牟利就让她陷入牢狱之祸\n她只是一个丧夫的妻子\n对不起\n\n我会为她祈祷的 https://t.co/rXNscjoFxz https://t.co/0FRVQzarYC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2128732037280678316",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 190,
+          "like_count": 12911,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1222
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-11-07T14:23:44.000Z",
+        "description": "Strf 9040C：于理想中的深度现代化\nMed：于急诊临床的理性与精神医学的感性之间\nStatus：MtX HRT：2023.08.26（Paused for Calibration）\nBirth：2009.09.04 23:15 (UTC+8) \nBackup：@SPYDER_AIO",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 134,
+                "username": "SPYDER_AIO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "example.com",
+                "end": 23,
+                "expanded_url": "https://example.com/",
+                "start": 0,
+                "url": "https://t.co/Nc0UPvuPcD"
+              }
+            ]
+          }
+        },
+        "id": "1721895937357004800",
+        "is_identity_verified": false,
+        "location": "全真模拟 战区控制 瑞典",
+        "most_recent_tweet_id": "2128669137765580801",
+        "name": "STRIDSFORDON 9040C\"№545\"",
+        "pinned_tweet_id": "2125457788688326664",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721895937357004800/1796203590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054961637405458435/USJRjPW1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1904,
+          "following_count": 2736,
+          "like_count": 19599,
+          "listed_count": 1,
+          "media_count": 820,
+          "tweet_count": 1353
+        },
+        "url": "https://t.co/Nc0UPvuPcD",
+        "username": "Strf_9040C",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

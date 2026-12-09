@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109664541357523323",
+    "created_at": "2026-10-12T23:49:03.000Z",
+    "display_text_range": [
+      30,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T00:49:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109793499659067801"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1762716462748155905",
+          "start": 0,
+          "username": "cindy9708198212"
+        },
+        {
+          "end": 29,
+          "id": "103104199",
+          "start": 17,
+          "username": "RealArturoH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109793499659067801",
+    "in_reply_to_user_id": "1762716462748155905",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109726494972907570",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cindy9708198212 @RealArturoH 罪有应得"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109664541357523323",
+        "created_at": "2026-10-12T23:49:03.000Z",
+        "display_text_range": [
+          30,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T00:49:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109793499659067801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1762716462748155905",
+              "start": 0,
+              "username": "cindy9708198212"
+            },
+            {
+              "end": 29,
+              "id": "103104199",
+              "start": 17,
+              "username": "RealArturoH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109793499659067801",
+        "in_reply_to_user_id": "1762716462748155905",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109726494972907570",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cindy9708198212 @RealArturoH 罪有应得"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1762716462748155905",
+        "conversation_id": "2109664541357523323",
+        "created_at": "2026-10-12T19:22:47.000Z",
+        "display_text_range": [
+          13,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:22:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109726494972907570"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "103104199",
+              "start": 0,
+              "username": "RealArturoH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109726494972907570",
+        "in_reply_to_user_id": "103104199",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 640,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109664541357523323",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RealArturoH Por supuesto, hemos visto de primera mano como envenenan pozos  o los sellan con cemento para que los palestinos mueran envenenados o de inanición"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109793499659067801",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 186,
+          "like_count": 10510,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 990
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-28T05:49:16.000Z",
+        "description": "",
+        "id": "1762716462748155905",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109793409917497821",
+        "name": "cindy",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 57,
+          "like_count": 13057,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1487
+        },
+        "url": "",
+        "username": "cindy9708198212",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-01-08T22:30:27.000Z",
+        "description": "Economista por la UdeG, data scientist y libertario. Orgulloso creador del Índice Gansito. \n\nMe gusta hacer que las cosas pasen.",
+        "id": "103104199",
+        "is_identity_verified": false,
+        "location": "Guadalajara, Jalisco",
+        "most_recent_tweet_id": "2109768114657427774",
+        "name": "Luis Arturo Herrera",
+        "pinned_tweet_id": "2038732205787115772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/103104199/1717426471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081544764898357248/it85k7lN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82749,
+          "following_count": 3383,
+          "like_count": 285359,
+          "listed_count": 242,
+          "media_count": 3547,
+          "tweet_count": 58028
+        },
+        "url": "",
+        "username": "RealArturoH",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

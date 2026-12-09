@@ -1,0 +1,179 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2118024385277694153",
+    "created_at": "2026-11-05T23:36:40.000Z",
+    "display_text_range": [
+      17,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T00:36:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118487694053626217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2084999171816243200",
+          "start": 0,
+          "username": "wheneyesturnred"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118487694053626217",
+    "in_reply_to_user_id": "2084999171816243200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118024385277694153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wheneyesturnred 我的天，原来头像是你自己的眼睛啊"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2118024385277694153].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2118024385277694153",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2118024385277694153"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2118024385277694153",
+        "created_at": "2026-11-05T23:36:40.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T00:36:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118487694053626217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2084999171816243200",
+              "start": 0,
+              "username": "wheneyesturnred"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118487694053626217",
+        "in_reply_to_user_id": "2084999171816243200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118024385277694153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wheneyesturnred 我的天，原来头像是你自己的眼睛啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2118487694053626217",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 187,
+          "like_count": 11739,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1109
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T13:47:04.000Z",
+        "description": "在死亡到来之前吃光所有的药",
+        "id": "2084999171816243200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107713607706259713",
+        "name": "结膜充血",
+        "pinned_tweet_id": "2118024385277694153",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084999171816243200/1793810329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118020098908667904/N7MriUJ__normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 26,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "wheneyesturnred",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

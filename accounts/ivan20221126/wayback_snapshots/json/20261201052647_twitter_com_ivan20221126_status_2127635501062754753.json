@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2127318481708474546",
+    "created_at": "2026-12-01T05:26:47.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T06:26:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127635501062754753"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2034260095916535808",
+          "start": 0,
+          "username": "dual_runplex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127635501062754753",
+    "in_reply_to_user_id": "2034260095916535808",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127318481708474546",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dual_runplex 教我炒作吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1744,
+        "media_key": "3_2127318471553990656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXA4P0aQAACMY-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2127318481708474546",
+        "created_at": "2026-12-01T05:26:47.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:26:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127635501062754753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2034260095916535808",
+              "start": 0,
+              "username": "dual_runplex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127635501062754753",
+        "in_reply_to_user_id": "2034260095916535808",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127318481708474546",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dual_runplex 教我炒作吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127318471553990656"
+          ]
+        },
+        "author_id": "2034260095916535808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127318481708474546",
+        "created_at": "2026-11-30T08:27:04.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T09:27:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127318481708474546"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgyOOaHm0M",
+              "end": 29,
+              "expanded_url": "https://x.com/dual_runplex/status/2127318481708474546/photo/1",
+              "media_key": "3_2127318471553990656",
+              "start": 6,
+              "url": "https://t.co/rgyOOaHm0M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127318481708474546",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127318471553990656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5372,
+          "like_count": 82,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "神格？？？ https://t.co/rgyOOaHm0M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2127635501062754753",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1795980435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 191,
+          "like_count": 12847,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1212
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T13:26:32.000Z",
+        "description": "海滨邹鲁\n毛豆是本体\n🦫：@gscdrd3",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "gscdrd3"
+              }
+            ]
+          }
+        },
+        "id": "2034260095916535808",
+        "is_identity_verified": false,
+        "location": "大湾区",
+        "most_recent_tweet_id": "2127442583748276225",
+        "name": "邪福",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034260095916535808/1785581061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127272441588436992/BzWT_sIH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 226,
+          "like_count": 17766,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 243
+        },
+        "url": "",
+        "username": "dual_runplex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

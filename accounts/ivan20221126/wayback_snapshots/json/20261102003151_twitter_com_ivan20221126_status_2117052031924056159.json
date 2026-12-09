@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2116952947326361610",
+    "created_at": "2026-11-02T00:31:51.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T01:31:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117052031924056159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1484072544009347072",
+          "start": 0,
+          "username": "BelovedUren8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117052031924056159",
+    "in_reply_to_user_id": "1484072544009347072",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116952947326361610",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BelovedUren8964 什么酒"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2116952940170915840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDte6UbMAAiItS.jpg",
+        "width": 1470
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2116952940175044608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDte6VaMAA15kv.jpg",
+        "width": 1519
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2116952940204486658",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDte6cbcAIE-kC.jpg",
+        "width": 1675
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2116952947326361610",
+        "created_at": "2026-11-02T00:31:51.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T01:31:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117052031924056159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1484072544009347072",
+              "start": 0,
+              "username": "BelovedUren8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117052031924056159",
+        "in_reply_to_user_id": "1484072544009347072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116952947326361610",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BelovedUren8964 什么酒"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116952940170915840",
+            "3_2116952940175044608",
+            "3_2116952940204486658"
+          ]
+        },
+        "author_id": "1484072544009347072",
+        "conversation_id": "2116952947326361610",
+        "created_at": "2026-11-01T17:58:08.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T18:58:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116952947326361610"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uQUHyDqpAe",
+              "end": 37,
+              "expanded_url": "https://x.com/BelovedUren8964/status/2116952947326361610/photo/1",
+              "media_key": "3_2116952940170915840",
+              "start": 14,
+              "url": "https://t.co/uQUHyDqpAe"
+            },
+            {
+              "display_url": "pic.x.com/uQUHyDqpAe",
+              "end": 37,
+              "expanded_url": "https://x.com/BelovedUren8964/status/2116952947326361610/photo/1",
+              "media_key": "3_2116952940175044608",
+              "start": 14,
+              "url": "https://t.co/uQUHyDqpAe"
+            },
+            {
+              "display_url": "pic.x.com/uQUHyDqpAe",
+              "end": 37,
+              "expanded_url": "https://x.com/BelovedUren8964/status/2116952947326361610/photo/1",
+              "media_key": "3_2116952940204486658",
+              "start": 14,
+              "url": "https://t.co/uQUHyDqpAe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116952947326361610",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116952940170915840"
+          },
+          {
+            "media_key": "3_2116952940175044608"
+          },
+          {
+            "media_key": "3_2116952940204486658"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "全世界倒数第一讨厌自嬷的人 https://t.co/uQUHyDqpAe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2117052031924056159",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 308,
+          "following_count": 184,
+          "like_count": 11553,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1098
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-20T07:57:36.000Z",
+        "description": "号主在2026/10/05去世了 卡力老虎、周乘羽、李家鑫萌追 顺男 猫砂帮荣誉成员 老学校客座教授 主讲谈论 全世界最不爱自嬷的人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/uren68329",
+                "end": 23,
+                "expanded_url": "https://ngl.link/uren68329",
+                "start": 0,
+                "url": "https://t.co/DgJHLTsiwH"
+              }
+            ]
+          }
+        },
+        "id": "1484072544009347072",
+        "is_identity_verified": false,
+        "location": "滨寿司",
+        "most_recent_tweet_id": "2116952947326361610",
+        "name": "浜辺雨怜生前推特号",
+        "pinned_tweet_id": "2107405888160239648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1484072544009347072/1790407623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108086992982650880/9NWhtDMO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 561,
+          "following_count": 504,
+          "like_count": 6717,
+          "listed_count": 1,
+          "media_count": 686,
+          "tweet_count": 5259
+        },
+        "url": "https://t.co/DgJHLTsiwH",
+        "username": "BelovedUren8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

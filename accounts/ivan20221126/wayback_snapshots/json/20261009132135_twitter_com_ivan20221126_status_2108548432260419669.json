@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2108548432260419669",
+    "created_at": "2026-10-09T13:21:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T14:21:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108548432260419669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1930803870680436736",
+          "start": 3,
+          "username": "Pirata1716601"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108548432260419669",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 429
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108229076032827830",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Pirata1716601: \"empezó cuando un tipo puso en el prompt \"gigachad fly\" para hacer que levitara y volara, pero la IA interpretó fly como…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5400,
+        "height": 348,
+        "media_key": "13_2108229063974293504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108229063974293504/img/vaUzlVGC7tDdeFxK.jpg",
+        "public_metrics": {
+          "view_count": 60421
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108229063974293504/vid/avc1/372x270/f8gU5iHX9WsLoQDG.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108229063974293504/vid/avc1/480x348/y7dazsOLy8bOJcG3.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108229063974293504/pl/rtAcHAU4H2uPuhYT.m3u8?tag=14"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2108548432260419669",
+        "created_at": "2026-10-09T13:21:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108548432260419669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1930803870680436736",
+              "start": 3,
+              "username": "Pirata1716601"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108548432260419669",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 429
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108229076032827830",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Pirata1716601: \"empezó cuando un tipo puso en el prompt \"gigachad fly\" para hacer que levitara y volara, pero la IA interpretó fly como…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108229063974293504"
+          ]
+        },
+        "author_id": "1930803870680436736",
+        "conversation_id": "2108229076032827830",
+        "created_at": "2026-10-08T16:12:35.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108229076032827830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7U9jZ14pdB",
+              "end": 176,
+              "expanded_url": "https://x.com/Pirata1716601/status/2108229076032827830/video/1",
+              "media_key": "13_2108229063974293504",
+              "start": 153,
+              "url": "https://t.co/7U9jZ14pdB"
+            },
+            {
+              "display_url": "x.com/_Kalashin/stat…",
+              "end": 200,
+              "expanded_url": "https://twitter.com/_Kalashin/status/2108002648376885614",
+              "start": 177,
+              "url": "https://t.co/sMUZj9dHiZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108229076032827830",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2108229063974293504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1001,
+          "impression_count": 91280,
+          "like_count": 8348,
+          "quote_count": 3,
+          "reply_count": 14,
+          "retweet_count": 429
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108002648376885614",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "\"empezó cuando un tipo puso en el prompt \"gigachad fly\" para hacer que levitara y volara, pero la IA interpretó fly como mosca y no como el verbo volar\" https://t.co/7U9jZ14pdB https://t.co/sMUZj9dHiZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2108548432260419669",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 186,
+          "like_count": 10224,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 951
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-06T01:48:22.000Z",
+        "description": "Cipayo.",
+        "id": "1930803870680436736",
+        "is_identity_verified": false,
+        "location": "Córdoba ",
+        "most_recent_tweet_id": "2108447350377296143",
+        "name": "PETER THIEL ANIQUILANDO EL BARRIO PADRE MUGICA",
+        "pinned_tweet_id": "2105382004237975893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1930803870680436736/1790228823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935018195879915520/h9V9i7yN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 563,
+          "following_count": 1128,
+          "like_count": 64298,
+          "listed_count": 1,
+          "media_count": 1025,
+          "tweet_count": 7452
+        },
+        "url": "",
+        "username": "Pirata1716601",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

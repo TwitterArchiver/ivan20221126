@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109004293890277376",
+        "3_2109004301368786944",
+        "3_2109004307681124352",
+        "3_2109004313859420160"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109004320884814102",
+    "created_at": "2026-10-10T19:33:08.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T20:33:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109004320884814102"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mp8vT2SFjg",
+          "end": 93,
+          "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+          "media_key": "3_2109004293890277376",
+          "start": 70,
+          "url": "https://t.co/mp8vT2SFjg"
+        },
+        {
+          "display_url": "pic.x.com/mp8vT2SFjg",
+          "end": 93,
+          "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+          "media_key": "3_2109004301368786944",
+          "start": 70,
+          "url": "https://t.co/mp8vT2SFjg"
+        },
+        {
+          "display_url": "pic.x.com/mp8vT2SFjg",
+          "end": 93,
+          "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+          "media_key": "3_2109004307681124352",
+          "start": 70,
+          "url": "https://t.co/mp8vT2SFjg"
+        },
+        {
+          "display_url": "pic.x.com/mp8vT2SFjg",
+          "end": 93,
+          "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+          "media_key": "3_2109004313859420160",
+          "start": 70,
+          "url": "https://t.co/mp8vT2SFjg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109004320884814102",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109004293890277376"
+      },
+      {
+        "media_key": "3_2109004301368786944"
+      },
+      {
+        "media_key": "3_2109004307681124352"
+      },
+      {
+        "media_key": "3_2109004313859420160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "守护我们最纯良，最不恶俗，最萌萌人，最自力更生，最体魄强健，最退出药圈，最不好为人师，最不啥也不懂瞎指导的 药圈唯一科学唯一民主的后藤药师 https://t.co/mp8vT2SFjg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2164,
+        "media_key": "3_2109004293890277376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSwOzcagAAU30l.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2063,
+        "media_key": "3_2109004301368786944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSwPPTbgAAtHE9.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1164,
+        "media_key": "3_2109004307681124352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSwPm0aIAAqJEG.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2194,
+        "media_key": "3_2109004313859420160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSwP91bcAA1Z6t.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109004293890277376",
+            "3_2109004301368786944",
+            "3_2109004307681124352",
+            "3_2109004313859420160"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109004320884814102",
+        "created_at": "2026-10-10T19:33:08.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T20:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109004320884814102"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mp8vT2SFjg",
+              "end": 93,
+              "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+              "media_key": "3_2109004293890277376",
+              "start": 70,
+              "url": "https://t.co/mp8vT2SFjg"
+            },
+            {
+              "display_url": "pic.x.com/mp8vT2SFjg",
+              "end": 93,
+              "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+              "media_key": "3_2109004301368786944",
+              "start": 70,
+              "url": "https://t.co/mp8vT2SFjg"
+            },
+            {
+              "display_url": "pic.x.com/mp8vT2SFjg",
+              "end": 93,
+              "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+              "media_key": "3_2109004307681124352",
+              "start": 70,
+              "url": "https://t.co/mp8vT2SFjg"
+            },
+            {
+              "display_url": "pic.x.com/mp8vT2SFjg",
+              "end": 93,
+              "expanded_url": "https://x.com/ivan20221126/status/2109004320884814102/photo/1",
+              "media_key": "3_2109004313859420160",
+              "start": 70,
+              "url": "https://t.co/mp8vT2SFjg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109004320884814102",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109004293890277376"
+          },
+          {
+            "media_key": "3_2109004301368786944"
+          },
+          {
+            "media_key": "3_2109004307681124352"
+          },
+          {
+            "media_key": "3_2109004313859420160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "守护我们最纯良，最不恶俗，最萌萌人，最自力更生，最体魄强健，最退出药圈，最不好为人师，最不啥也不懂瞎指导的 药圈唯一科学唯一民主的后藤药师 https://t.co/mp8vT2SFjg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109004320884814102",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285,
+          "following_count": 186,
+          "like_count": 10305,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 970
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

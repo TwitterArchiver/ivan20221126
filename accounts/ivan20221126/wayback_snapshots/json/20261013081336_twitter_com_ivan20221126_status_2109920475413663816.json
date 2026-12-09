@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109920438537383936",
+        "3_2109920459525636096",
+        "3_2109920468434354176"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109920475413663816",
+    "created_at": "2026-10-13T08:13:36.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T09:13:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109920475413663816"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Tzb6sJWVTC",
+          "end": 29,
+          "expanded_url": "https://x.com/ivan20221126/status/2109920475413663816/photo/1",
+          "media_key": "3_2109920438537383936",
+          "start": 6,
+          "url": "https://t.co/Tzb6sJWVTC"
+        },
+        {
+          "display_url": "pic.x.com/Tzb6sJWVTC",
+          "end": 29,
+          "expanded_url": "https://x.com/ivan20221126/status/2109920475413663816/photo/1",
+          "media_key": "3_2109920459525636096",
+          "start": 6,
+          "url": "https://t.co/Tzb6sJWVTC"
+        },
+        {
+          "display_url": "pic.x.com/Tzb6sJWVTC",
+          "end": 29,
+          "expanded_url": "https://x.com/ivan20221126/status/2109920475413663816/photo/1",
+          "media_key": "3_2109920468434354176",
+          "start": 6,
+          "url": "https://t.co/Tzb6sJWVTC"
+        },
+        {
+          "display_url": "x.com/zzzzuimu/statu…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/zzzzuimu/status/2109896084898091220",
+          "start": 30,
+          "url": "https://t.co/xYpMINMBEu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109920475413663816",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2109920438537383936"
+      },
+      {
+        "media_key": "3_2109920459525636096"
+      },
+      {
+        "media_key": "3_2109920468434354176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109896084898091220",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "emmmm https://t.co/Tzb6sJWVTC https://t.co/xYpMINMBEu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2604,
+        "media_key": "3_2109920438537383936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfxdcNbcAAklXi.jpg",
+        "width": 1263
+      },
+      {
+        "height": 1465,
+        "media_key": "3_2109920459525636096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfxeqZawAA8uBI.jpg",
+        "width": 1263
+      },
+      {
+        "height": 339,
+        "media_key": "3_2109920468434354176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfxfLlbAAA_ws3.jpg",
+        "width": 1263
+      },
+      {
+        "height": 970,
+        "media_key": "3_2109896071799271424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfbTHCWcAAcbkP.jpg",
+        "width": 989
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109920438537383936",
+            "3_2109920459525636096",
+            "3_2109920468434354176"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109920475413663816",
+        "created_at": "2026-10-13T08:13:36.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T09:13:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109920475413663816"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Tzb6sJWVTC",
+              "end": 29,
+              "expanded_url": "https://x.com/ivan20221126/status/2109920475413663816/photo/1",
+              "media_key": "3_2109920438537383936",
+              "start": 6,
+              "url": "https://t.co/Tzb6sJWVTC"
+            },
+            {
+              "display_url": "pic.x.com/Tzb6sJWVTC",
+              "end": 29,
+              "expanded_url": "https://x.com/ivan20221126/status/2109920475413663816/photo/1",
+              "media_key": "3_2109920459525636096",
+              "start": 6,
+              "url": "https://t.co/Tzb6sJWVTC"
+            },
+            {
+              "display_url": "pic.x.com/Tzb6sJWVTC",
+              "end": 29,
+              "expanded_url": "https://x.com/ivan20221126/status/2109920475413663816/photo/1",
+              "media_key": "3_2109920468434354176",
+              "start": 6,
+              "url": "https://t.co/Tzb6sJWVTC"
+            },
+            {
+              "display_url": "x.com/zzzzuimu/statu…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/zzzzuimu/status/2109896084898091220",
+              "start": 30,
+              "url": "https://t.co/xYpMINMBEu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109920475413663816",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2109920438537383936"
+          },
+          {
+            "media_key": "3_2109920459525636096"
+          },
+          {
+            "media_key": "3_2109920468434354176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109896084898091220",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "emmmm https://t.co/Tzb6sJWVTC https://t.co/xYpMINMBEu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109896071799271424"
+          ]
+        },
+        "author_id": "1918928852929093632",
+        "conversation_id": "2109896084898091220",
+        "created_at": "2026-10-13T06:36:41.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:36:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109896084898091220"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XoESM4gXiy",
+              "end": 77,
+              "expanded_url": "https://x.com/zzzzuimu/status/2109896084898091220/photo/1",
+              "media_key": "3_2109896071799271424",
+              "start": 54,
+              "url": "https://t.co/XoESM4gXiy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109896084898091220",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109896071799271424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 559,
+          "like_count": 4,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "二甲卡因，可卡因衍生物效力为可卡因50%-60%，可鼻吸或注射产生麻醉效果。该物质为合法物质，未入列管名单 https://t.co/XoESM4gXiy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109920475413663816",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 294,
+          "following_count": 187,
+          "like_count": 10556,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 993
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-04T07:21:18.000Z",
+        "description": "药物与合法物质都会在这里发，大号：@99905230523aol",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 17,
+                "username": "99905230523aol"
+              }
+            ]
+          }
+        },
+        "id": "1918928852929093632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109896084898091220",
+        "name": "无政府主义药物实验室",
+        "pinned_tweet_id": "2109644692497346700",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918928852929093632/1791813100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109643956313059328/0Y10k6qu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 62,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "",
+        "username": "zzzzuimu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

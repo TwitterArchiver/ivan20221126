@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A section of a government, like The Supreme Court",
+          "id": "88",
+          "name": "Political Body"
+        },
+        "entity": {
+          "id": "1377318190846382081",
+          "name": "Japan Ministry of Defense"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1377318190846382081",
+          "name": "Japan Ministry of Defense"
+        }
+      }
+    ],
+    "conversation_id": "2108779148365983896",
+    "created_at": "2026-10-10T04:38:22.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T05:38:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108779148365983896"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1898957328726347776",
+          "start": 3,
+          "username": "JCC_Creative"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108779148365983896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 146
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108439643763175731",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @JCC_Creative: 中共が台湾に侵攻した時、私は声をあげなかった。私は台湾人ではなかったから。\n\n中共が沖縄を占領した時、私は声をあげなかった。沖縄県民ではなかったから。\n\n中共が自衛隊員らを連れさった時、私は声をあげなかった。自衛隊員ではなかったから。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "id": "1377318190846382081",
+              "name": "Japan Ministry of Defense"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1377318190846382081",
+              "name": "Japan Ministry of Defense"
+            }
+          }
+        ],
+        "conversation_id": "2108779148365983896",
+        "created_at": "2026-10-10T04:38:22.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:38:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108779148365983896"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1898957328726347776",
+              "start": 3,
+              "username": "JCC_Creative"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108779148365983896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 146
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108439643763175731",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @JCC_Creative: 中共が台湾に侵攻した時、私は声をあげなかった。私は台湾人ではなかったから。\n\n中共が沖縄を占領した時、私は声をあげなかった。沖縄県民ではなかったから。\n\n中共が自衛隊員らを連れさった時、私は声をあげなかった。自衛隊員ではなかったから。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898957328726347776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "id": "1377318190846382081",
+              "name": "Japan Ministry of Defense"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1377318190846382081",
+              "name": "Japan Ministry of Defense"
+            }
+          }
+        ],
+        "conversation_id": "2108439643763175731",
+        "created_at": "2026-10-09T06:09:18.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T07:09:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108439643763175731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/matu000002/sta…",
+              "end": 141,
+              "expanded_url": "https://twitter.com/matu000002/status/2108151432377680177",
+              "start": 118,
+              "url": "https://t.co/Tpsq0MS5t7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108439643763175731",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "中共が台湾に侵攻した時、私は声をあげなかった。私は台湾人ではなかったから。\n\n中共が沖縄を占領した時、私は声をあげなかった。沖縄県民ではなかったから。\n\n中共が自衛隊員らを連れさった時、私は声をあげなかった。自衛隊員ではなかったから。\n\n中共が私を連れさった時、私のために声をあげる者は誰一人残っていなかった。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 76,
+          "impression_count": 52190,
+          "like_count": 1127,
+          "quote_count": 14,
+          "reply_count": 25,
+          "retweet_count": 146
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108151432377680177",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "中共が台湾に侵攻した時、私は声をあげなかった。私は台湾人ではなかったから。\n\n中共が沖縄を占領した時、私は声をあげなかった。沖縄県民ではなかったから。\n\n中共が自衛隊員らを連れさった時、私は声をあげなかった。自衛隊員ではなかったから。 https://t.co/Tpsq0MS5t7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2108779148365983896",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 187,
+          "like_count": 10261,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 958
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-10T04:42:06.000Z",
+        "description": "このアカウントは複数人で運用されています。\n反差別/政治/雑多/ネタツイあり/RP・フォローお願いします！\n支部@JCC_CreativeSUB\n\n※意見を尊重するため返信しない場合があります。\n\n#ツイ廃 #雑多垢 #病み垢 #ヒカマー #世界史界隈 #フォロバ100怪垢以外 #ブルバ100\n※鍵垢はフォロバしません",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 103,
+                "start": 99,
+                "tag": "ツイ廃"
+              },
+              {
+                "end": 108,
+                "start": 104,
+                "tag": "雑多垢"
+              },
+              {
+                "end": 113,
+                "start": 109,
+                "tag": "病み垢"
+              },
+              {
+                "end": 119,
+                "start": 114,
+                "tag": "ヒカマー"
+              },
+              {
+                "end": 126,
+                "start": 120,
+                "tag": "世界史界隈"
+              },
+              {
+                "end": 139,
+                "start": 127,
+                "tag": "フォロバ100怪垢以外"
+              },
+              {
+                "end": 147,
+                "start": 140,
+                "tag": "ブルバ100"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 72,
+                "start": 56,
+                "username": "JCC_CreativeSUB"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vamp15.github.io/JCC/index.html",
+                "end": 23,
+                "expanded_url": "https://vamp15.github.io/JCC/index.html",
+                "start": 0,
+                "url": "https://t.co/QzXqCMXsGQ"
+              }
+            ]
+          }
+        },
+        "id": "1898957328726347776",
+        "is_identity_verified": false,
+        "location": "フォロバ漏れあったらリプください",
+        "most_recent_tweet_id": "2108747800016212044",
+        "name": "JCC@日本クリエイティブコミュニティ",
+        "pinned_tweet_id": "2103825966464450905",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898957328726347776/1778654156",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103825137980284928/hOnRVRTw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2885,
+          "following_count": 2807,
+          "like_count": 24483,
+          "listed_count": 7,
+          "media_count": 72,
+          "tweet_count": 1430
+        },
+        "url": "https://t.co/QzXqCMXsGQ",
+        "username": "JCC_Creative",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

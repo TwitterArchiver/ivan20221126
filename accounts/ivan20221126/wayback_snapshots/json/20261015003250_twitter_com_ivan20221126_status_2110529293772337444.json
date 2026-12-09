@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110247873686142977"
+      ],
+      "media_source_tweet_id": [
+        "2110247891759431989"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2110529293772337444",
+    "created_at": "2026-10-15T00:32:50.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T01:32:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110529293772337444"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1482817809449164803",
+          "start": 3,
+          "username": "ktwagie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OlyeclFBos",
+          "end": 36,
+          "expanded_url": "https://x.com/ktwagie/status/2110247891759431989/video/1",
+          "media_key": "13_2110247873686142977",
+          "start": 13,
+          "url": "https://t.co/OlyeclFBos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110529293772337444",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2110247873686142977"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 909
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110247891759431989",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ktwagie: https://t.co/OlyeclFBos"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20294,
+        "height": 854,
+        "media_key": "13_2110247873686142977",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110247873686142977/img/veBPl5xmKrsK3G5Y.jpg",
+        "public_metrics": {
+          "view_count": 72989
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110247873686142977/vid/avc1/320x568/OKG-VqHOhip-YNAI.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110247873686142977/vid/avc1/480x854/u5pkZ8biPBfuWOYg.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110247873686142977/pl/-FAS7Np5PZQ0Ieus.m3u8?v=cfc"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110247873686142977"
+          ],
+          "media_source_tweet_id": [
+            "2110247891759431989"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2110529293772337444",
+        "created_at": "2026-10-15T00:32:50.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T01:32:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110529293772337444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1482817809449164803",
+              "start": 3,
+              "username": "ktwagie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OlyeclFBos",
+              "end": 36,
+              "expanded_url": "https://x.com/ktwagie/status/2110247891759431989/video/1",
+              "media_key": "13_2110247873686142977",
+              "start": 13,
+              "url": "https://t.co/OlyeclFBos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110529293772337444",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110247873686142977"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 909
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110247891759431989",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ktwagie: https://t.co/OlyeclFBos"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110247873686142977"
+          ]
+        },
+        "author_id": "1482817809449164803",
+        "conversation_id": "2110247891759431989",
+        "created_at": "2026-10-14T05:54:38.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:54:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110247891759431989"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OlyeclFBos",
+              "end": 23,
+              "expanded_url": "https://x.com/ktwagie/status/2110247891759431989/video/1",
+              "media_key": "13_2110247873686142977",
+              "start": 0,
+              "url": "https://t.co/OlyeclFBos"
+            },
+            {
+              "display_url": "x.com/heyshipz/statu…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/heyshipz/status/1989997534702624944",
+              "start": 24,
+              "url": "https://t.co/39Nau5RH1X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110247891759431989",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110247873686142977"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1086,
+          "impression_count": 149286,
+          "like_count": 7317,
+          "quote_count": 64,
+          "reply_count": 102,
+          "retweet_count": 909
+        },
+        "referenced_tweets": [
+          {
+            "id": "1989997534702624944",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/OlyeclFBos https://t.co/39Nau5RH1X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2110529293772337444",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 183,
+          "like_count": 10675,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1009
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-16T20:54:17.000Z",
+        "description": "🌻 Your Big Sister ♀ あなたのお姉さん ☁️ Anime 🍻 Cosplayer 🪡 Figurine Collector 🎎 Lawn Mowing Ambiance 💚",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shorturl.at/YBmpX",
+                "end": 23,
+                "expanded_url": "http://shorturl.at/YBmpX",
+                "start": 0,
+                "url": "https://t.co/Y8uq02UfxJ"
+              }
+            ]
+          }
+        },
+        "id": "1482817809449164803",
+        "is_identity_verified": true,
+        "location": "United States",
+        "most_recent_tweet_id": "2110526786912104799",
+        "name": "Ｋａｔｉｅ🌱🚜",
+        "pinned_tweet_id": "2049994448440832410",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1482817809449164803/1642367486",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1586022034961743872/-4SilY4w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25505,
+          "following_count": 289,
+          "like_count": 52376,
+          "listed_count": 5,
+          "media_count": 1876,
+          "tweet_count": 10004
+        },
+        "url": "https://t.co/Y8uq02UfxJ",
+        "username": "ktwagie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

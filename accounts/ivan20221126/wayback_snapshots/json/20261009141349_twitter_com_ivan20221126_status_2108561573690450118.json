@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2108561573690450118",
+    "created_at": "2026-10-09T14:13:49.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:13:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108561573690450118"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 121,
+          "id": "1720665183188922368",
+          "start": 116,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/_mucha_000/sta…",
+          "end": 145,
+          "expanded_url": "https://twitter.com/_mucha_000/status/2108485030054101338",
+          "start": 122,
+          "url": "https://t.co/x8qo7ejI6t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108561573690450118",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108485030054101338",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容\n性别:\n实际年龄:\n心理年龄:\n兴趣爱好:\n性格:\n优点:\n缺点:\n智商 (可估算, 请给出各群指数) :\n描述我的合适形容词:\n疯癫度 (1~100) :\n@grok https://t.co/x8qo7ejI6t"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2108561573690450118",
+        "created_at": "2026-10-09T14:13:49.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:13:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108561573690450118"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 121,
+              "id": "1720665183188922368",
+              "start": 116,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/_mucha_000/sta…",
+              "end": 145,
+              "expanded_url": "https://twitter.com/_mucha_000/status/2108485030054101338",
+              "start": 122,
+              "url": "https://t.co/x8qo7ejI6t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108561573690450118",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108485030054101338",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容\n性别:\n实际年龄:\n心理年龄:\n兴趣爱好:\n性格:\n优点:\n缺点:\n智商 (可估算, 请给出各群指数) :\n描述我的合适形容词:\n疯癫度 (1~100) :\n@grok https://t.co/x8qo7ejI6t"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2009802986600767489",
+        "conversation_id": "2108485030054101338",
+        "created_at": "2026-10-09T09:09:39.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:09:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108485030054101338"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 121,
+              "id": "1720665183188922368",
+              "start": 116,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/nine_and_9/sta…",
+              "end": 145,
+              "expanded_url": "https://twitter.com/nine_and_9/status/2108198789068853568",
+              "start": 122,
+              "url": "https://t.co/mcrHQqlZvG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108485030054101338",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108198789068853568",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容\n性别:\n实际年龄:\n心理年龄:\n兴趣爱好:\n性格:\n优点:\n缺点:\n智商 (可估算, 请给出各群指数) :\n描述我的合适形容词:\n疯癫度 (1~100) :\n@grok https://t.co/mcrHQqlZvG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2108561573690450118",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 186,
+          "like_count": 10227,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 952
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-10T01:42:27.000Z",
+        "description": "牧雨二代目。今天有没有想我！前世互关寻回中… | 拖家带口→@Draft_000319 | @elsa_yrt | @Hakuyou___ | @Dominant_E | 写歌的 | 戒药一年了也不打算再吃了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 30,
+                "username": "Draft_000319"
+              },
+              {
+                "end": 55,
+                "start": 46,
+                "username": "elsa_yrt"
+              },
+              {
+                "end": 69,
+                "start": 58,
+                "username": "Hakuyou___"
+              },
+              {
+                "end": 83,
+                "start": 72,
+                "username": "Dominant_E"
+              }
+            ]
+          }
+        },
+        "id": "2009802986600767489",
+        "is_identity_verified": false,
+        "location": "疯人院里猫咪多",
+        "most_recent_tweet_id": "2108485674479555063",
+        "name": "旋宫牧雨2.0",
+        "pinned_tweet_id": "2069474428682182690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2009802986600767489/1782065387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068756861625704448/aoZSfs8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 153,
+          "like_count": 427,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 104
+        },
+        "url": "",
+        "username": "_mucha_000",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_bigger.jpg",
+          "description": "SpaceXAI",
+          "url": "https://twitter.com/SpaceXAI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108561588839997950",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9153002,
+          "following_count": 4,
+          "like_count": 143,
+          "listed_count": 7781,
+          "media_count": 3995281,
+          "tweet_count": 139870663
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2108071534837563486",
+    "created_at": "2026-10-08T13:25:40.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T14:25:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108187070426661137"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1624480657929043968",
+          "start": 0,
+          "username": "shirokanearashi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108187070426661137",
+    "in_reply_to_user_id": "1624480657929043968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108071534837563486",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shirokanearashi 宝宝我能跟你面吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2905,
+        "media_key": "3_2108071523366146048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFf4adbEAACIr9.jpg",
+        "width": 3137
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2108071534837563486",
+        "created_at": "2026-10-08T13:25:40.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T14:25:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108187070426661137"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1624480657929043968",
+              "start": 0,
+              "username": "shirokanearashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108187070426661137",
+        "in_reply_to_user_id": "1624480657929043968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108071534837563486",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shirokanearashi 宝宝我能跟你面吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108071523366146048"
+          ]
+        },
+        "author_id": "1624480657929043968",
+        "conversation_id": "2108071534837563486",
+        "created_at": "2026-10-08T05:46:34.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T06:46:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108071534837563486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CKS9cHY1SE",
+              "end": 66,
+              "expanded_url": "https://x.com/shirokanearashi/status/2108071534837563486/photo/1",
+              "media_key": "3_2108071523366146048",
+              "start": 43,
+              "url": "https://t.co/CKS9cHY1SE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108071534837563486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108071523366146048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 111,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这是骑的太快想回头看看朋友跟到哪了于是没注意看路撞上护栏翻车摔在地上痛得站立不能的我 https://t.co/CKS9cHY1SE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2108187070426661137",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 186,
+          "like_count": 10171,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 942
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-11T18:49:21.000Z",
+        "description": "LUCA的附庸\n我是疯了的人类，人类是疯了的动物",
+        "id": "1624480657929043968",
+        "is_identity_verified": false,
+        "location": "桶子与盒子之间",
+        "most_recent_tweet_id": "2108185261813449110",
+        "name": "白金岚🏴‍☠️#箕宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1624480657929043968/1772989045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107423836832722944/QVoKcPoj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 282,
+          "like_count": 671,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 165
+        },
+        "url": "",
+        "username": "shirokanearashi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

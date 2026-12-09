@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121577643997044736"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2121413188331896874",
+    "created_at": "2026-11-14T12:15:15.000Z",
+    "display_text_range": [
+      32,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:15:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121577699437375854"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113592456377958400",
+          "start": 0,
+          "username": "Amechan1alter"
+        },
+        {
+          "end": 31,
+          "id": "738122091145400322",
+          "start": 15,
+          "username": "StephenZhou0258"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CMt5XN9vmd",
+          "end": 62,
+          "expanded_url": "https://x.com/ivan20221126/status/2121577699437375854/photo/1",
+          "media_key": "3_2121577643997044736",
+          "start": 39,
+          "url": "https://t.co/CMt5XN9vmd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121577699437375854",
+    "in_reply_to_user_id": "2113592456377958400",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121577643997044736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121526513497784738",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amechan1alter @StephenZhou0258 恋童癖真恶心 https://t.co/CMt5XN9vmd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1639,
+        "media_key": "3_2121577643997044736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFboGnaoAAMEWi.jpg",
+        "width": 1262
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121577643997044736"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2121413188331896874",
+        "created_at": "2026-11-14T12:15:15.000Z",
+        "display_text_range": [
+          32,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:15:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121577699437375854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113592456377958400",
+              "start": 0,
+              "username": "Amechan1alter"
+            },
+            {
+              "end": 31,
+              "id": "738122091145400322",
+              "start": 15,
+              "username": "StephenZhou0258"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CMt5XN9vmd",
+              "end": 62,
+              "expanded_url": "https://x.com/ivan20221126/status/2121577699437375854/photo/1",
+              "media_key": "3_2121577643997044736",
+              "start": 39,
+              "url": "https://t.co/CMt5XN9vmd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121577699437375854",
+        "in_reply_to_user_id": "2113592456377958400",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121577643997044736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121526513497784738",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amechan1alter @StephenZhou0258 恋童癖真恶心 https://t.co/CMt5XN9vmd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113592456377958400",
+        "conversation_id": "2121413188331896874",
+        "created_at": "2026-11-14T08:51:51.000Z",
+        "display_text_range": [
+          17,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121526513497784738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "738122091145400322",
+              "start": 0,
+              "username": "StephenZhou0258"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121526513497784738",
+        "in_reply_to_user_id": "738122091145400322",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 158,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121520766403666165",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StephenZhou0258 ？骂谁呢？沐雨就是药圈的啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2121577699437375854",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 191,
+          "like_count": 12111,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1141
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T11:28:06.000Z",
+        "description": "早以逝去之人，早已宽恕之罪\n互关寻回\n脑叶公司ba赛高",
+        "id": "2113592456377958400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121526513497784738",
+        "name": "雨鈴",
+        "pinned_tweet_id": "2120447468936868346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113592456377958400/1794389466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120449220042006528/KZuH2akJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 100,
+          "like_count": 553,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 180
+        },
+        "url": "",
+        "username": "Amechan1alter",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-01T21:36:34.000Z",
+        "description": "",
+        "id": "738122091145400322",
+        "is_identity_verified": false,
+        "location": "Brooklyn, NY",
+        "most_recent_tweet_id": "2121541996015923513",
+        "name": "Angus",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596951327178833920/nLhHz1YH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 181,
+          "like_count": 795,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 549
+        },
+        "url": "",
+        "username": "StephenZhou0258",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

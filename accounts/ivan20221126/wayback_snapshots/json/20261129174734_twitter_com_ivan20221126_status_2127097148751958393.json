@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2126641328998261226",
+    "created_at": "2026-11-29T17:47:34.000Z",
+    "display_text_range": [
+      31,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T18:47:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127097148751958393"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "949885601444020224",
+          "start": 0,
+          "username": "AnarchyUnity3"
+        },
+        {
+          "end": 30,
+          "id": "2059590895360458753",
+          "start": 15,
+          "username": "sldmoyydfibvyj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127097148751958393",
+    "in_reply_to_user_id": "949885601444020224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126917037490688470",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AnarchyUnity3 @sldmoyydfibvyj 戒断太恐怖了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2126641328998261226",
+        "created_at": "2026-11-29T17:47:34.000Z",
+        "display_text_range": [
+          31,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T18:47:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127097148751958393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "949885601444020224",
+              "start": 0,
+              "username": "AnarchyUnity3"
+            },
+            {
+              "end": 30,
+              "id": "2059590895360458753",
+              "start": 15,
+              "username": "sldmoyydfibvyj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127097148751958393",
+        "in_reply_to_user_id": "949885601444020224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126917037490688470",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnarchyUnity3 @sldmoyydfibvyj 戒断太恐怖了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "949885601444020224",
+        "conversation_id": "2126641328998261226",
+        "created_at": "2026-11-29T05:51:52.000Z",
+        "display_text_range": [
+          16,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:51:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126917037490688470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2059590895360458753",
+              "start": 0,
+              "username": "sldmoyydfibvyj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126917037490688470",
+        "in_reply_to_user_id": "2059590895360458753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126676182003491303",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sldmoyydfibvyj 普瑞巴林嘛，总感觉会让脑子更乱。还是bzds好，什么都不用管了。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2127097148751958393",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 194,
+          "like_count": 12800,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1203
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-07T06:09:10.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️恋人@8yellowmika8/正在期盼大麻与致幻剂合法化/提问https://t.co/Q0NvoZO8xm\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 59,
+                "username": "8yellowmika8"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 112,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 89,
+                "url": "https://t.co/Q0NvoZO8xm"
+              },
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 142,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 119,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/rdnIyxYAJs"
+              }
+            ]
+          }
+        },
+        "id": "949885601444020224",
+        "is_identity_verified": false,
+        "location": "tg找我",
+        "most_recent_tweet_id": "2127084600853979295",
+        "name": "安那其联盟的三次方👁️感官过载版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/949885601444020224/1793590483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 799,
+          "following_count": 275,
+          "like_count": 421,
+          "listed_count": 3,
+          "media_count": 39,
+          "tweet_count": 370
+        },
+        "url": "https://t.co/rdnIyxYAJs",
+        "username": "AnarchyUnity3",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T11:03:01.000Z",
+        "description": "生命科学和精神活性物质爱好者/欧陆哲学及控制论文化研究单位/μ受体女孩重度依赖/GAHT.2026.5.31/Autism×ADHD×BD/‌ProjectMoon/欲肉教徒与大术士亚恩的追随者",
+        "id": "2059590895360458753",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2126920441151606941",
+        "name": "モルヒナン",
+        "pinned_tweet_id": "2108958959101170000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059590895360458753/1791650824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100011999988187136/YHQ6lT6b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 56,
+          "like_count": 2582,
+          "listed_count": 4,
+          "media_count": 20,
+          "tweet_count": 856
+        },
+        "url": "",
+        "username": "sldmoyydfibvyj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109555602355900532",
+    "created_at": "2026-10-12T08:57:13.000Z",
+    "display_text_range": [
+      17,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:57:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109569063475417468"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1624480657929043968",
+          "start": 0,
+          "username": "shirokanearashi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109569063475417468",
+    "in_reply_to_user_id": "1624480657929043968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109555602355900532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shirokanearashi 审美不同罢了，我就挺喜欢我这种平下巴的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109555602355900532",
+        "created_at": "2026-10-12T08:57:13.000Z",
+        "display_text_range": [
+          17,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:57:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109569063475417468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1624480657929043968",
+              "start": 0,
+              "username": "shirokanearashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109569063475417468",
+        "in_reply_to_user_id": "1624480657929043968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109555602355900532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shirokanearashi 审美不同罢了，我就挺喜欢我这种平下巴的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1624480657929043968",
+        "conversation_id": "2109555602355900532",
+        "created_at": "2026-10-12T08:03:43.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:03:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109555602355900532"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109555602355900532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我下巴好方啊，你们的下巴怎么都是圆的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109569063475417468",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 185,
+          "like_count": 10443,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 980
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-11T18:49:21.000Z",
+        "description": "LUCA的附庸\n非二元\n我是疯了的人类，人类是疯了的动物",
+        "id": "1624480657929043968",
+        "is_identity_verified": false,
+        "location": "桶子与盒子之间",
+        "most_recent_tweet_id": "2109567911992144273",
+        "name": "白金岚🏴‍☠️#箕宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1624480657929043968/1772989045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107423836832722944/QVoKcPoj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 432,
+          "like_count": 1051,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 341
+        },
+        "url": "",
+        "username": "shirokanearashi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

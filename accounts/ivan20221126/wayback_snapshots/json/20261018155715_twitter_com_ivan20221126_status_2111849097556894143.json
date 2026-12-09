@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2111693210271822106",
+    "created_at": "2026-10-18T15:57:15.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T16:57:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111849097556894143"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1431992822",
+          "start": 0,
+          "username": "lianyu_official"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111849097556894143",
+    "in_reply_to_user_id": "1431992822",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111693210271822106",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lianyu_official 村村通高铁啊嗯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2111693210271822106",
+        "created_at": "2026-10-18T15:57:15.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:57:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111849097556894143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1431992822",
+              "start": 0,
+              "username": "lianyu_official"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111849097556894143",
+        "in_reply_to_user_id": "1431992822",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111693210271822106",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lianyu_official 村村通高铁啊嗯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1431992822",
+        "conversation_id": "2111693210271822106",
+        "created_at": "2026-10-18T05:37:49.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:37:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111693210271822106"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Finding8964/st…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/Finding8964/status/2111429843288293602",
+              "start": 95,
+              "url": "https://t.co/ZrM58oBVzY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111693210271822106",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 84,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111429843288293602",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "按中国的税收比率来说，其实想实现全民福利是不难做到的，只不过因为庞大的＊＊队伍和基建开支，城头债等等。这些都是发展路上需要克服的问题。相信只要坚持党的领导，发展的问题总会在发展中得到解决。 https://t.co/ZrM58oBVzY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2111849097556894143",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 184,
+          "like_count": 10807,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1019
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-16T02:37:16.000Z",
+        "description": "是来自B站的vtuber怜雨_official，希望能在这里带大家找到每一个人的幸福喵|CityU BME本科在读|English/中文 is ok|green hand with 日本语 but I'm trying to learn it!",
+        "id": "1431992822",
+        "is_identity_verified": false,
+        "location": "HONG KONG China",
+        "most_recent_tweet_id": "2111826125970362570",
+        "name": "怜雨_official",
+        "pinned_tweet_id": "2084098359850303693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431992822/1785678820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083914069132886016/h7rLDcBc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 386,
+          "following_count": 658,
+          "like_count": 16950,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 2064
+        },
+        "url": "",
+        "username": "lianyu_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

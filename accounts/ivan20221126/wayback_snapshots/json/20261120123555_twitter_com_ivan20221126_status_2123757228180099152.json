@@ -1,0 +1,212 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2123757228180099152",
+    "created_at": "2026-11-20T12:35:55.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:35:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123757228180099152"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TvTovoi/status…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/TvTovoi/status/2123678552642265163",
+          "start": 5,
+          "url": "https://t.co/H85aSNaiQH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123757228180099152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123678552642265163",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "何意味， https://t.co/H85aSNaiQH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2123757228180099152",
+        "created_at": "2026-11-20T12:35:55.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:35:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123757228180099152"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TvTovoi/status…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/TvTovoi/status/2123678552642265163",
+              "start": 5,
+              "url": "https://t.co/H85aSNaiQH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123757228180099152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123678552642265163",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "何意味， https://t.co/H85aSNaiQH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111629635176030208",
+        "conversation_id": "2123219891528642827",
+        "created_at": "2026-11-20T07:23:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:23:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123678552642265163"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123678552642265163",
+        "in_reply_to_user_id": "2111629635176030208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4326,
+          "like_count": 28,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123219891528642827",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我知道孕检查不出来这些情况，有些是后天的神经发育障碍。我昨天太生气口不择言了，我是希望家长既然把他们带到世界上了就用心去培养管教，不要因为他们特殊就不管教纯溺爱。正因为他们特殊所以需要老师和家长更多的关注，行为习惯需要慢慢养成，规则意识也需要从小树立。孩子总是要长大融入社会的吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2123757228180099152",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 193,
+          "like_count": 12362,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1161
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-18T01:29:20.000Z",
+        "description": "容易掉眼泪 也是你的可爱之处",
+        "id": "2111629635176030208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123712852611793000",
+        "name": "蒸汽雨",
+        "pinned_tweet_id": "2112203425777848592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111629635176030208/1792287378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111632380876435456/mDsFwYl-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357,
+          "following_count": 50,
+          "like_count": 1457,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 688
+        },
+        "url": "",
+        "username": "TvTovoi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

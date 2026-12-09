@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110015763474165760"
+      ]
+    },
+    "author_id": "2043745937298792448",
+    "conversation_id": "2110015818985877542",
+    "created_at": "2026-10-13T14:32:28.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T15:32:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110015818985877542"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ASHcvRGIvR",
+          "end": 33,
+          "expanded_url": "https://x.com/ivan20221126/status/2110015818985877542/photo/1",
+          "media_key": "3_2110015763474165760",
+          "start": 10,
+          "url": "https://t.co/ASHcvRGIvR"
+        },
+        {
+          "display_url": "x.com/lin_dialog/sta…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/lin_dialog/status/2110003267745038515",
+          "start": 34,
+          "url": "https://t.co/0a4W3uTx7b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110015818985877542",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110015763474165760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110003267745038515",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不言而喻，一目了然 https://t.co/ASHcvRGIvR https://t.co/0a4W3uTx7b"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1813,
+        "media_key": "3_2110015763474165760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhIKFRaMAAS5_k.jpg",
+        "width": 1263
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110015763474165760"
+          ]
+        },
+        "author_id": "2043745937298792448",
+        "conversation_id": "2110015818985877542",
+        "created_at": "2026-10-13T14:32:28.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110015818985877542"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ASHcvRGIvR",
+              "end": 33,
+              "expanded_url": "https://x.com/ivan20221126/status/2110015818985877542/photo/1",
+              "media_key": "3_2110015763474165760",
+              "start": 10,
+              "url": "https://t.co/ASHcvRGIvR"
+            },
+            {
+              "display_url": "x.com/lin_dialog/sta…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/lin_dialog/status/2110003267745038515",
+              "start": 34,
+              "url": "https://t.co/0a4W3uTx7b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110015818985877542",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110015763474165760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110003267745038515",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不言而喻，一目了然 https://t.co/ASHcvRGIvR https://t.co/0a4W3uTx7b"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1974688655513096192",
+        "conversation_id": "2110003267745038515",
+        "created_at": "2026-10-13T13:42:35.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:42:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110003267745038515"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110003267745038515",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 189,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我越来越觉得x无聊了，又什么“药圈”，又什么纷争的，我现在心情就像：小孩过家家谁当爸爸谁当妈妈而吵架一样无奈。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2110015818985877542",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 187,
+          "like_count": 10595,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 1000
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-05T04:10:53.000Z",
+        "description": ":可以叫我竹霖/霖，\nenby(含男性代词，hrt) 无性恋/aegosexual\n孩子停止吸毒，上帝在救你\n哲学&推理小说 个人安那其\n#GNR#cybpk#postal偶尔 随缘产出 同人",
+        "id": "1974688655513096192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110013653466669387",
+        "name": "竹霖",
+        "pinned_tweet_id": "2108888867407577268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974688655513096192/1791554744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033542781080408065/SwlGhoGI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1248,
+          "following_count": 150,
+          "like_count": 1860,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 3544
+        },
+        "url": "",
+        "username": "lin_dialog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2125996984125501558",
+    "created_at": "2026-11-29T05:42:03.000Z",
+    "display_text_range": [
+      32,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:42:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126914567255347490"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1999356193421361152",
+          "start": 0,
+          "username": "Dolllar1159462"
+        },
+        {
+          "end": 31,
+          "id": "2068390546192879617",
+          "start": 16,
+          "username": "TranquilityQAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126914567255347490",
+    "in_reply_to_user_id": "1999356193421361152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126149963080216942",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dolllar1159462 @TranquilityQAQ 失业率高根本不是因为ai而起，是中国千禧年时候埋的雷，没有经验技术积累只靠“人口红利”去做外贸根本不可持续，还会形成恶性循环，愈是想在国际市场竞争愈要压低工人工资，愈是压低工资国内消费水平就会越低。中国经济内循环就是个笑话"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2125996984125501558",
+        "created_at": "2026-11-29T05:42:03.000Z",
+        "display_text_range": [
+          32,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:42:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126914567255347490"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1999356193421361152",
+              "start": 0,
+              "username": "Dolllar1159462"
+            },
+            {
+              "end": 31,
+              "id": "2068390546192879617",
+              "start": 16,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126914567255347490",
+        "in_reply_to_user_id": "1999356193421361152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126149963080216942",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dolllar1159462 @TranquilityQAQ 失业率高根本不是因为ai而起，是中国千禧年时候埋的雷，没有经验技术积累只靠“人口红利”去做外贸根本不可持续，还会形成恶性循环，愈是想在国际市场竞争愈要压低工人工资，愈是压低工资国内消费水平就会越低。中国经济内循环就是个笑话"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1999356193421361152",
+        "conversation_id": "2125996984125501558",
+        "created_at": "2026-11-27T03:03:47.000Z",
+        "display_text_range": [
+          16,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:03:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126149963080216942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2068390546192879617",
+              "start": 0,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126149963080216942",
+        "in_reply_to_user_id": "2068390546192879617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 17606,
+          "like_count": 46,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125996984125501558",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TranquilityQAQ 社会性问题你起义了也没用啊，失业率高是因为第一个 ai 冲击普通产业导致很多老板为了降本裁员 但是 ai 本质不会消费所以企业收入水平反而降低了，降低了就只能更降本，裁的人越来越多，陷入恶性循环，再一个就是前面发展的快，供给端产量太大，需求端萎缩又没有人买倒闭了还有很多三角欠款"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2126914567255347490",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 191,
+          "like_count": 12762,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1198
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-12T05:50:48.000Z",
+        "description": "",
+        "id": "1999356193421361152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126900049837961727",
+        "name": "明天放假吗",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999356379648393217/1XiZlVeM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 110,
+          "like_count": 20,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 599
+        },
+        "url": "",
+        "username": "Dolllar1159462",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T17:49:46.000Z",
+        "description": "以前是“欢迎理性友好平等交流(｡•̀ᴗ-)ok😸”\n原则上会这样，但是现在见了太多傻逼以后不想再这样了……该骂就骂回去",
+        "id": "2068390546192879617",
+        "is_identity_verified": true,
+        "location": "巨婴国",
+        "most_recent_tweet_id": "2126906248108876215",
+        "name": "森屿",
+        "pinned_tweet_id": "2122647331736785205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068390546192879617/1791220859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103188144908816384/Wcq_Y4X6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8344,
+          "following_count": 6433,
+          "like_count": 7878,
+          "listed_count": 2,
+          "media_count": 380,
+          "tweet_count": 6639
+        },
+        "url": "",
+        "username": "TranquilityQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2122300083756814708",
+    "created_at": "2026-11-16T12:05:45.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:05:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122300083756814708"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1262101142235947009",
+          "start": 3,
+          "username": "sartsicle"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122300083756814708",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121981039262261757",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sartsicle: psiquiatria é muito fácil ser charlatão \n\nabre o whitebook, escolhe um combo de ISRS, antipsicótico e benzo \nestabilizador d…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2122300083756814708",
+        "created_at": "2026-11-16T12:05:45.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:05:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122300083756814708"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1262101142235947009",
+              "start": 3,
+              "username": "sartsicle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122300083756814708",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121981039262261757",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sartsicle: psiquiatria é muito fácil ser charlatão \n\nabre o whitebook, escolhe um combo de ISRS, antipsicótico e benzo \nestabilizador d…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1262101142235947009",
+        "conversation_id": "2121981039262261757",
+        "created_at": "2026-11-15T14:57:58.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121981039262261757"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/NecivaldoJunio…",
+              "end": 300,
+              "expanded_url": "https://twitter.com/NecivaldoJunior/status/2121743882673111329",
+              "start": 277,
+              "url": "https://t.co/ACorlZoln5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121981039262261757",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 71,
+          "impression_count": 26012,
+          "like_count": 687,
+          "quote_count": 17,
+          "reply_count": 15,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121743882673111329",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "psiquiatria é muito fácil ser charlatão \n\nabre o whitebook, escolhe um combo de ISRS, antipsicótico e benzo \nestabilizador de humor e anticonvulsivante eventuais \n\nou melhora\nou não acontece nada\nou piora e procura alguém pra consertar a cagada\nou morre \n\nlucre muito dinheiro https://t.co/ACorlZoln5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2122300083756814708",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 317,
+          "following_count": 191,
+          "like_count": 12179,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 1149
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-17T19:22:24.000Z",
+        "description": "médico residente de fotografia de interiores humanos (radiologia)",
+        "id": "1262101142235947009",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122117319199686986",
+        "name": "reynolds woodcock",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1262101142235947009/1788210444",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090593633292468225/xX_9QduN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146,
+          "following_count": 883,
+          "like_count": 73009,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 583
+        },
+        "url": "",
+        "username": "sartsicle",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2126100231146414352",
+    "created_at": "2026-11-26T23:46:10.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T00:46:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126100231146414352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1824714023637585920",
+          "start": 3,
+          "username": "psyche666666"
+        },
+        {
+          "end": 28,
+          "id": "1586938679703982081",
+          "start": 18,
+          "username": "TianCai67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126100231146414352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125414013798580393",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @psyche666666: @TianCai67 以后被别人骂死妈就死这个妈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2126100231146414352",
+        "created_at": "2026-11-26T23:46:10.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T00:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126100231146414352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1824714023637585920",
+              "start": 3,
+              "username": "psyche666666"
+            },
+            {
+              "end": 28,
+              "id": "1586938679703982081",
+              "start": 18,
+              "username": "TianCai67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126100231146414352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125414013798580393",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @psyche666666: @TianCai67 以后被别人骂死妈就死这个妈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1824714023637585920",
+        "conversation_id": "2125185144575471697",
+        "created_at": "2026-11-25T02:19:23.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:19:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125414013798580393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1586938679703982081",
+              "start": 0,
+              "username": "TianCai67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125414013798580393",
+        "in_reply_to_user_id": "1586938679703982081",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 54448,
+          "like_count": 1032,
+          "quote_count": 4,
+          "reply_count": 15,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125185144575471697",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TianCai67 以后被别人骂死妈就死这个妈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2126100231146414352",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 194,
+          "like_count": 12678,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1187
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T07:45:15.000Z",
+        "description": "",
+        "id": "1824714023637585920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125965055015719073",
+        "name": "atallcostshoney?",
+        "pinned_tweet_id": "2123652540164419964",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824714023637585920/1787512902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121454296088842240/LrTSJfOG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 0,
+          "like_count": 7181,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 252
+        },
+        "url": "",
+        "username": "psyche666666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-31T04:30:47.000Z",
+        "description": "旷课旅行、自学AI、外语，薄肌持有者\n已独自走过十余国（即将走遍七大洲版）\n反大陆教育、反学生思维第一人\n“要能力崇拜，不学历崇拜”",
+        "id": "1586938679703982081",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2126039500627579168",
+        "name": "💡 天 才 王 子 🫅🏻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586938679703982081/1790619240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459532802301952/3JjVj4D3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9628,
+          "following_count": 7495,
+          "like_count": 5700,
+          "listed_count": 8,
+          "media_count": 479,
+          "tweet_count": 5433
+        },
+        "url": "",
+        "username": "TianCai67",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

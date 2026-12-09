@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2109778913958449347",
+    "created_at": "2026-10-13T10:17:02.000Z",
+    "display_text_range": [
+      10,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:17:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109951538101928001"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3308395221",
+          "start": 0,
+          "username": "simeumsm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109951538101928001",
+    "in_reply_to_user_id": "3308395221",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109778913958449347",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@simeumsm 巴勒斯坦人除了放火恐怖袭击随机杀人扰乱治安还会干什么"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2109778913958449347",
+        "created_at": "2026-10-13T10:17:02.000Z",
+        "display_text_range": [
+          10,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:17:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109951538101928001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3308395221",
+              "start": 0,
+              "username": "simeumsm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109951538101928001",
+        "in_reply_to_user_id": "3308395221",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109778913958449347",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@simeumsm 巴勒斯坦人除了放火恐怖袭击随机杀人扰乱治安还会干什么"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3308395221",
+        "conversation_id": "2109778913958449347",
+        "created_at": "2026-10-12T22:51:05.000Z",
+        "display_text_range": [
+          0,
+          225
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T23:51:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109778913958449347"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109778913958449347",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 415,
+          "impression_count": 113830,
+          "like_count": 6818,
+          "quote_count": 94,
+          "reply_count": 93,
+          "retweet_count": 673
+        },
+        "reply_settings": "everyone",
+        "text": "vamos discutir a industrialização do pais? \n- mas os transgêneros?\nBrasil precisa de um plano de desenvolvimento para os próximos 40 anos\n- mas e os gays?\nprecisamos melhorar a qualidade da escolaridade \n- vou poder dar o cu?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2109951538101928001",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 294,
+          "following_count": 187,
+          "like_count": 10570,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 997
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-04T17:28:36.000Z",
+        "description": "Latin-American from Brazil",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gazafunds.com",
+                "end": 23,
+                "expanded_url": "http://gazafunds.com",
+                "start": 0,
+                "url": "https://t.co/prs42V7fzX"
+              }
+            ]
+          }
+        },
+        "id": "3308395221",
+        "is_identity_verified": false,
+        "location": "Brasil",
+        "most_recent_tweet_id": "2109819904773984396",
+        "name": "claudia ‏كلوديا 🇵🇸",
+        "pinned_tweet_id": "2009769516805275785",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3308395221/1713448358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1892377841183903744/XnDISz1C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 720,
+          "following_count": 1023,
+          "like_count": 157283,
+          "listed_count": 7,
+          "media_count": 6283,
+          "tweet_count": 53650
+        },
+        "url": "https://t.co/prs42V7fzX",
+        "username": "simeumsm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043745937298792448",
+    "conversation_id": "2120124155068842089",
+    "created_at": "2026-11-11T04:15:03.000Z",
+    "display_text_range": [
+      28,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T05:15:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120369689478255086"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2059590895360458753",
+          "start": 0,
+          "username": "sldmoyydfibvyj"
+        },
+        {
+          "end": 27,
+          "id": "1013526829",
+          "start": 16,
+          "username": "TGbabycost"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120369689478255086",
+    "in_reply_to_user_id": "2059590895360458753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120163633640755238",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sldmoyydfibvyj @TGbabycost 这是李君豪啊，你理他干嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043745937298792448",
+        "conversation_id": "2120124155068842089",
+        "created_at": "2026-11-11T04:15:03.000Z",
+        "display_text_range": [
+          28,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T05:15:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120369689478255086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2059590895360458753",
+              "start": 0,
+              "username": "sldmoyydfibvyj"
+            },
+            {
+              "end": 27,
+              "id": "1013526829",
+              "start": 16,
+              "username": "TGbabycost"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120369689478255086",
+        "in_reply_to_user_id": "2059590895360458753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120163633640755238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sldmoyydfibvyj @TGbabycost 这是李君豪啊，你理他干嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059590895360458753",
+        "conversation_id": "2120124155068842089",
+        "created_at": "2026-11-10T14:36:15.000Z",
+        "display_text_range": [
+          12,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:36:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120163633640755238"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1013526829",
+              "start": 0,
+              "username": "TGbabycost"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120163633640755238",
+        "in_reply_to_user_id": "1013526829",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 283,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120157641997492568",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TGbabycost Win-1161-3（美沙酮衍生物）二丙基色胺Pcpy噻奈普汀ISO（麦司卡林衍生物）普瑞巴林哌甲酯DXM唑吡坦阿普唑仑地西泮氯硝西泮曲马多双氢可待因捏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T17:39:53.000Z",
+        "description": "戒药戒毒戒推❌💊💉\n三戒保平安🙏🏻🙏🏻🙏🏻\n减害大法好🗿🗿🌞",
+        "id": "2043745937298792448",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2120369689478255086",
+        "name": "超级伊伊伊万#忒伊亚",
+        "pinned_tweet_id": "2070001259625779694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043745937298792448/1787226273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052144771750301696/N6iJMxi6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 188,
+          "like_count": 11991,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1128
+        },
+        "url": "",
+        "username": "ivan20221126",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T11:03:01.000Z",
+        "description": "临床医学和精神活性物质爱好者/盐酸司来吉兰重度依赖/GAHT.2026.5.31/Autism×ADHD×双相情感障碍I型/theory-fiction思辩小说/ProjectMoon/欲肉教徒与大术士亚恩的追随者",
+        "id": "2059590895360458753",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2120369018515403126",
+        "name": "モルヒナン",
+        "pinned_tweet_id": "2108958959101170000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059590895360458753/1791650824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100011999988187136/YHQ6lT6b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160,
+          "following_count": 46,
+          "like_count": 2001,
+          "listed_count": 2,
+          "media_count": 11,
+          "tweet_count": 520
+        },
+        "url": "",
+        "username": "sldmoyydfibvyj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "兴趣使然的老鼠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "valence.top/ask/j7tqvkqer",
+                "end": 23,
+                "expanded_url": "https://valence.top/ask/j7tqvkqer",
+                "start": 0,
+                "url": "https://t.co/an8ErEPxQr"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "难民营",
+        "most_recent_tweet_id": "2120253985886278028",
+        "name": "裴仕璇",
+        "pinned_tweet_id": "2120140134234333194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1790689310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115089798972997632/oHUt5duJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2806,
+          "following_count": 114,
+          "like_count": 215,
+          "listed_count": 2,
+          "media_count": 455,
+          "tweet_count": 42416
+        },
+        "url": "https://t.co/an8ErEPxQr",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
